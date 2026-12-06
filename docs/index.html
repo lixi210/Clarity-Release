@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="试用 Clarity 的数据清洗、统计、图表和报告。合成数据在浏览器内操作，浏览真实智能体任务记录。">
+  <meta name="theme-color" content="#28766a">
+  <meta property="og:title" content="Clarity · 在线体验">
+  <meta property="og:description" content="动手试用数据清洗、统计、图表和报告，浏览真实智能体任务记录。">
+  <meta property="og:image" content="https://lixi210.github.io/Clarity-Release/assets/cover.png">
+  <meta property="og:url" content="https://lixi210.github.io/Clarity-Release/">
+  <meta property="og:type" content="website">
+  <title>Clarity · 在线体验</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">C</span><strong>Clarity</strong><span class="online-label">在线体验</span></a>
+    <nav aria-label="网站导航"><button id="screenshots-button">实际界面</button><a href="https://github.com/lixi210/Clarity-Release" target="_blank" rel="noreferrer">GitHub ↗</a><a class="download-link" href="https://github.com/lixi210/Clarity-Release/releases/latest">下载 Windows 版 ↓</a></nav>
+  </header>
+  <main>
+    <section class="intro"><div><h1>从一份数据，到一份有依据的报告。</h1><p>自己动手清洗、编辑、统计，再看看图表和报告如何一起变化。</p></div><p class="demo-note">合成数据 · 操作在浏览器内完成<br>智能体展示真实任务回放</p></section>
+    <section class="workspace" aria-label="Clarity 交互演示">
+      <aside class="sidebar">
+        <div class="project-label">演示项目</div><h2>多源销售分析</h2>
+        <nav class="main-nav" aria-label="演示功能"><button data-tab="data" class="active"><span aria-hidden="true">▦</span>数据工作台</button><button data-tab="charts"><span aria-hidden="true">▥</span>图表可视化</button><button data-tab="report"><span aria-hidden="true">▤</span>分析报告</button><button data-tab="import"><span aria-hidden="true">＋</span>多格式导入</button></nav>
+        <div class="sidebar-divider"></div><div class="project-label">项目数据</div><button class="source-item active" data-source="sales">销售流水 <small>CSV</small></button><div id="imported-sources"></div>
+        <div class="sidebar-bottom"><button id="reset-button">↻ 重置演示</button><p>修改只在本页保留。<br>桌面版支持模型执行与本机文件。</p></div>
+      </aside>
+      <section class="agent-panel" aria-label="智能体真实任务回放">
+        <header class="panel-title"><h2>智能体</h2><span class="replay-label">真实任务回放</span></header>
+        <div class="agent-body"><div class="chat-role">你的任务</div><p id="task-question" class="question"></p><div class="chat-role assistant-name"><span class="mini-mark">C</span>Clarity <small>已完成 · 1 分 45 秒</small></div><p>这条记录来自Clarity 的实际演示任务。可以展开工具记录，或直接打开相关成果。</p><details class="tool-group"><summary>查看清洗、统计与生成记录 <span>↗</span></summary><ul><li>检查销售流水的重复与缺失</li><li>删除 1 行重复，规范区域名称</li><li>保留缺失评分，生成 12 个月汇总</li><li>生成各区域趋势图与分析简报</li></ul><p>以上为已完成任务的过程摘要。</p></details><div id="agent-answer" class="agent-answer"></div><div class="agent-artifacts"><button data-tab="data">▦ 查看数据</button><button data-tab="charts">▥ 查看图表</button><button data-tab="report">▤ 查看报告</button></div></div>
+        <div class="replay-footnote">在线页可体验右侧操作。自由对话与真实模型执行请使用桌面版。</div>
+      </section>
+      <section class="work-panel" aria-label="工作台"><header class="panel-title work-title"><div><h2 id="view-title">销售流水</h2><span id="view-subtitle">统一表格 · 可直接编辑</span></div><span class="local-indicator"><i></i> 浏览器演示</span></header><div id="view-content"></div></section>
+    </section>
+    <section class="try-guide"><p><strong>试着操作</strong> 在数据工作台点击“一键清洗”，双击单元格修改数据，再切换图表和报告。</p><button data-tab="import">看看多格式统一导入 →</button></section>
+    <footer><span>Clarity · 智能体与人工共用的多源数据处理系统</span><span>本页数据仅在浏览器内操作，不调用模型。桌面版支持本机文件与真实模型执行。</span></footer>
+  </main>
+  <dialog id="screenshots-dialog"><div class="dialog-header"><div><h2>桌面版实际界面</h2><p>独立合成数据项目的真实截图</p></div><button id="close-screenshots" aria-label="关闭实际界面">×</button></div><nav class="gallery-tabs" aria-label="选择实际截图"><button data-shot="cover" class="active">智能体与图表</button><button data-shot="agent-workspace">数据工作台</button><button data-shot="agent-report">独立报告编辑</button><button data-shot="agent-tools">工具记录</button></nav><img id="actual-screenshot" src="./assets/cover.png" alt="Clarity 实际智能体与图表同屏界面" width="1600" height="1000"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>本演示需要 JavaScript。你也可以前往 GitHub 查看真实界面截图或下载桌面版。</noscript>
+</body>
+</html>
