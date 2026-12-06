@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5f0"><title>轻量待办</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#24352e;background:#f6f5f0;font-synthesis:none}*{box-sizing:border-box}body{margin:0}main{max-width:720px;margin:64px auto;padding:0 24px}header{margin-bottom:30px}.eyebrow{font-size:12px;letter-spacing:3px;color:#65766b;font-weight:700}h1{font-size:36px;letter-spacing:-1px;margin:12px 0}header p{color:#657269;line-height:1.7;margin:0}.panel{background:white;border:1px solid #e0e5dd;border-radius:22px;box-shadow:0 12px 40px #24352e06;overflow:hidden}form{display:flex;gap:10px;padding:24px;border-bottom:1px solid #edf0e9}input[type=text]{min-width:0;flex:1;border:1px solid #cbd4ca;border-radius:10px;padding:13px;font:inherit;background:#fbfcf9}button{font:inherit;cursor:pointer;border:0;border-radius:9px;min-height:44px}button:focus-visible,input:focus-visible{outline:3px solid #88bfa6;outline-offset:3px}.add{background:#285d47;color:white;padding:0 20px;font-weight:600}.add:hover{background:#194832}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px}.filters{display:flex;gap:4px;background:#f1f4ed;border-radius:10px;padding:4px}.filters button{background:transparent;color:#5d6d60;padding:0 12px;min-height:36px;font-size:14px}.filters button[aria-pressed=true]{background:white;color:#285d47;box-shadow:0 1px 5px #24352e15;font-weight:600}#count{font-size:13px;color:#657269;white-space:nowrap}ul{list-style:none;padding:0 24px;margin:0}li{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:1px solid #edf0e9}.task-label{display:flex;align-items:center;gap:12px;flex:1;min-width:0;cursor:pointer;min-height:44px}.task-label input{width:21px;height:21px;flex-shrink:0;accent-color:#285d47;margin:0}.task-text{overflow-wrap:anywhere;line-height:1.6}.done .task-text{text-decoration:line-through;color:#89948b}.delete{color:#8b5147;background:transparent;padding:0 10px;font-size:13px;flex-shrink:0}.delete:hover{background:#faf0ec}#empty{padding:42px 20px 50px;text-align:center;color:#748075}#empty strong{display:block;color:#405849;font-size:18px;margin:14px 0 8px}.empty-icon{font-size:27px;color:#769780}#empty p{font-size:14px;margin:0;line-height:1.7}footer{font-size:12px;color:#748075;line-height:1.8;padding:20px 3px}#message{color:#8b5147;margin:0;padding:0 24px;font-size:13px}#message:not(:empty){padding-top:12px;padding-bottom:4px}[hidden]{display:none!important}@media(max-width:520px){main{margin:32px auto;padding:0 16px}h1{font-size:30px}form{padding:18px;gap:8px}.add{padding:0 14px}.toolbar{padding:16px 18px;flex-wrap:wrap}ul{padding:0 18px}.filters button{padding:0 10px}header{margin-bottom:24px}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">LESS, BUT BETTER</div><h1>轻量待办<span style="color:#7e9a78">。</span></h1><p>把事情写下来，一件一件慢慢完成。</p></header>
+<section class="panel" aria-label="任务管理">
+<form id="add-form"><input id="task-input" type="text" maxlength="200" placeholder="接下来，想做些什么？" aria-label="新任务" autocomplete="off" required><button class="add" type="submit">添加</button></form>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="toolbar"><nav class="filters" aria-label="任务筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="active" aria-pressed="false">未完成</button><button type="button" data-filter="done" aria-pressed="false">已完成</button></nav><span id="count" aria-live="polite"></span></div>
+<ul id="tasks" aria-label="任务列表"></ul><div id="empty"><div class="empty-icon" aria-hidden="true">☷</div><strong id="empty-title">留一点空间给新的计划</strong><p id="empty-text">在上方写下第一件小事，开始今天吧。</p></div>
+</section><footer><span id="storage-status" role="status">正在检查本地存储…</span><br>无需登录 · 无需联网 · 只在此设备保存</footer>
+</main>
+<script id="todo-core">
+(function(root){
+'use strict';
+const KEY='light-todo.v1';
+function clean(value){if(!Array.isArray(value))throw new Error('无效数据');const ids=new Set();return value.filter(t=>t&&typeof t.id==='string'&&t.id&&!ids.has(t.id)&&typeof t.text==='string'&&t.text.trim()&&t.text.length<=200&&typeof t.done==='boolean'&&ids.add(t.id)).map(t=>({id:t.id,text:t.text.trim(),done:t.done}));}
+function createStore(storage,idFactory){let tasks=[],persistent=true;try{const raw=storage.getItem(KEY);if(raw!==null)tasks=clean(JSON.parse(raw));storage.setItem(KEY,JSON.stringify(tasks));}catch(e){persistent=false;}
+function save(){try{storage.setItem(KEY,JSON.stringify(tasks));persistent=true;}catch(e){persistent=false;}}
+return {get tasks(){return tasks.map(t=>({...t}));},get persistent(){return persistent;},add(text){text=String(text).trim();if(!text||text.length>200)return false;let id=idFactory();while(tasks.some(t=>t.id===id))id+='x';tasks.push({id,text,done:false});save();return true;},toggle(id){const t=tasks.find(t=>t.id===id);if(t){t.done=!t.done;save();}},remove(id){tasks=tasks.filter(t=>t.id!==id);save();},visible(filter){return tasks.filter(t=>filter==='active'?!t.done:filter==='done'?t.done:true).map(t=>({...t}));}};
+}
+root.TodoCore={createStore,KEY};
+})(globalThis);
+</script>
+<script>
+(()=>{'use strict';let storage;try{storage=window.localStorage;}catch(e){storage=null;}
+const store=TodoCore.createStore(storage,()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2));
+let filter='all';const $=id=>document.getElementById(id);const list=$('tasks');
+function render(){list.replaceChildren();const tasks=store.tasks;for(const task of store.visible(filter)){const li=document.createElement('li');li.className=task.done?'done':'';const label=document.createElement('label');label.className='task-label';const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.checked=task.done;checkbox.addEventListener('change',()=>{store.toggle(task.id);render();});const text=document.createElement('span');text.className='task-text';text.textContent=task.text;label.append(checkbox,text);const del=document.createElement('button');del.type='button';del.className='delete';del.textContent='删除';del.setAttribute('aria-label','删除任务：'+task.text);del.addEventListener('click',()=>{const next=li.nextElementSibling||li.previousElementSibling;const nextIndex=next?Array.from(list.children).indexOf(next):null;store.remove(task.id);render();if(nextIndex!==null&&list.children.length)list.children[Math.min(nextIndex,list.children.length-1)].querySelector('button').focus();else $('task-input').focus();});li.append(label,del);list.append(li);}
+$('count').textContent=tasks.filter(t=>!t.done).length+' 项待完成';$('empty').hidden=list.children.length>0;$('empty-title').textContent=filter==='done'?'完成的小事，会出现在这里':filter==='active'&&tasks.length?'待办都完成了，真不错':'留一点空间给新的计划';$('empty-text').textContent=filter==='done'?'勾选任务，就能记录你的每一步。':filter==='active'&&tasks.length?'休息一下，或者写下新的计划。':'在上方写下第一件小事，开始今天吧。';$('storage-status').textContent=store.persistent?'已自动保存在此浏览器 · 可离线使用':'本地存储不可用或数据异常 · 当前仍可使用，刷新后可能丢失';document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));}
+$('add-form').addEventListener('submit',e=>{e.preventDefault();if(!store.add($('task-input').value)){$('message').textContent='请输入 1–200 字的任务，不能只有空格。';return;}$('message').textContent=filter==='done'?'已添加任务，可在「全部」或「未完成」中查看。':'';$('task-input').value='';render();$('task-input').focus();});document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;$('message').textContent='';render();}));render();
+})();
+</script></body></html>

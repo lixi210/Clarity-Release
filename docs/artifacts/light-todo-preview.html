@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><script data-clarity-preview-fit>
+(() => {
+  const root = document.documentElement;
+  const saved = new Map();
+  const ownedStyles = new WeakMap();
+  let configuration;
+  let scheduled = 0;
+  let fallback = 0;
+  let previous = '';
+  const maximum = 1000000;
+  const finite = value => typeof value === 'number' && Number.isFinite(value);
+  const dimension = value => finite(value) && value > 0 && value <= maximum;
+
+  function rememberRoot() {
+    if (saved.size) return;
+    for (const property of ['transform', 'transform-origin', 'translate']) {
+      saved.set(property, [root.style.getPropertyValue(property), root.style.getPropertyPriority(property)]);
+    }
+  }
+
+  function restoreRoot() {
+    for (const [property, value] of saved) {
+      if (value[0]) root.style.setProperty(property, value[0], value[1]);
+      else root.style.removeProperty(property);
+    }
+  }
+
+  function bounds() {
+    let left = 0, top = 0, right = 1, bottom = 1;
+    for (const element of [root, document.body, ...document.body.querySelectorAll('*')]) {
+      if (!element || element.closest('script, style, template') || !element.getClientRects().length) continue;
+      if (element.ownerSVGElement) continue;
+      const style = getComputedStyle(element);
+      if (style.visibility === 'hidden' || style.visibility === 'collapse') continue;
+      const rect = element.getBoundingClientRect();
+      let x1 = rect.left, y1 = rect.top, x2 = rect.right, y2 = rect.bottom;
+      // Include long text and overflowing descendants without expanding
+      // deliberately clipped scenes, SVG viewports or animation masks.
+      if (element !== root) {
+        if (style.overflowX === 'visible' && element.scrollWidth > element.clientWidth) {
+          x2 = Math.max(x2, rect.left + element.scrollWidth * (rect.width / (element.offsetWidth || rect.width || 1)));
+        }
+        if (style.overflowY === 'visible' && element.scrollHeight > element.clientHeight) {
+          y2 = Math.max(y2, rect.top + element.scrollHeight * (rect.height / (element.offsetHeight || rect.height || 1)));
+        }
+      }
+      for (let parent = element.parentElement; parent && parent !== root; parent = parent.parentElement) {
+        const clipping = getComputedStyle(parent), clip = parent.getBoundingClientRect();
+        if (clipping.overflowX === 'hidden' || clipping.overflowX === 'clip') {
+          x1 = Math.max(x1, clip.left); x2 = Math.min(x2, clip.right);
+        }
+        if (clipping.overflowY === 'hidden' || clipping.overflowY === 'clip') {
+          y1 = Math.max(y1, clip.top); y2 = Math.min(y2, clip.bottom);
+        }
+      }
+      if (x2 < x1 || y2 < y1) continue;
+      left = Math.min(left, x1); top = Math.min(top, y1);
+      right = Math.max(right, x2); bottom = Math.max(bottom, y2);
+    }
+    return {left, top, right, bottom};
+  }
+
+  function revealScrollableContent() {
+    for (const element of [document.body, ...document.body.querySelectorAll('*')]) {
+      if (!element || element.matches('textarea, input, select, canvas, svg') || element.ownerSVGElement) continue;
+      const style = getComputedStyle(element);
+      const horizontal = /^(auto|scroll)$/.test(style.overflowX) && element.scrollWidth > element.clientWidth + 1;
+      const vertical = /^(auto|scroll)$/.test(style.overflowY) && element.scrollHeight > element.clientHeight + 1;
+      if (!horizontal && !vertical) continue;
+      for (const axis of ['x', 'y']) {
+        const value = axis === 'x' ? style.overflowX : style.overflowY;
+        if (/^(auto|scroll)$/.test(value)) element.style.setProperty('overflow-' + axis, 'visible', 'important');
+        else if (value === 'hidden') element.style.setProperty('overflow-' + axis, 'clip', 'important');
+      }
+      if (vertical) {
+        element.style.setProperty('overflow-y', 'visible', 'important');
+        element.style.setProperty('height', 'auto', 'important');
+        element.style.setProperty('max-height', 'none', 'important');
+      }
+      ownedStyles.set(element, element.getAttribute('style'));
+    }
+  }
+
+  function measure() {
+    if (scheduled) cancelAnimationFrame(scheduled);
+    if (fallback) clearTimeout(fallback);
+    scheduled = 0;
+    fallback = 0;
+    if (!configuration || !document.body) return;
+    rememberRoot();
+    restoreRoot();
+    revealScrollableContent();
+    root.style.setProperty('overflow', 'hidden', 'important');
+    const natural = bounds();
+    const width = Math.max(1, natural.right - natural.left);
+    const height = Math.max(1, natural.bottom - natural.top);
+    if (!dimension(width) || !dimension(height)) return;
+    const scale = Math.min(1, innerWidth / width, innerHeight / height);
+    const transform = getComputedStyle(root).transform;
+    root.style.setProperty('transform-origin', '0 0', 'important');
+    root.style.setProperty('translate', 'none', 'important');
+    root.style.setProperty('transform', 'scale(' + scale + ')' + (transform === 'none' ? '' : ' ' + transform), 'important');
+    const fitted = bounds();
+    root.style.setProperty('translate', (-fitted.left) + 'px ' + (-fitted.top) + 'px', 'important');
+    ownedStyles.set(root, root.getAttribute('style'));
+    const message = {type:'clarity.preview.geometry', nonce:configuration.nonce, generation:configuration.generation,
+      width, height, scale, left:0, top:0, viewportWidth:innerWidth, viewportHeight:innerHeight};
+    const signature = JSON.stringify(message);
+    if (signature !== previous) {previous = signature; parent.postMessage(message, '*');}
+  }
+
+  function schedule() {
+    if (scheduled || fallback) return;
+    scheduled = requestAnimationFrame(measure);
+    // Chromium can suspend animation frames for offscreen opaque iframes.
+    // They still need an initial geometry before the user scrolls to them.
+    fallback = setTimeout(measure, 100);
+  }
+  addEventListener('message', event => {
+    const value = event.data;
+    if (event.source !== parent || !value || value.type !== 'clarity.preview.configure'
+        || typeof value.nonce !== 'string' || value.nonce.length < 8 || value.nonce.length > 128
+        || !Number.isSafeInteger(value.generation) || value.generation < 1
+        || !dimension(value.width) || !dimension(value.height)) return;
+    configuration = value;
+    schedule();
+  });
+  function start() {
+    if (!document.body) return;
+    if (typeof ResizeObserver !== 'undefined') {
+      const observer = new ResizeObserver(schedule);
+      observer.observe(root); observer.observe(document.body);
+    }
+    new MutationObserver(records => {
+      if (records.some(record => record.type !== 'attributes' || record.attributeName !== 'style'
+          || ownedStyles.get(record.target) !== record.target.getAttribute('style'))) schedule();
+    }).observe(root, {subtree:true, childList:true, characterData:true, attributes:true});
+    if (document.fonts) document.fonts.ready.then(schedule);
+    parent.postMessage({type:'clarity.preview.ready'}, '*');
+    schedule();
+  }
+  addEventListener('resize', schedule);
+  addEventListener('load', schedule, true);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true});
+  else start();
+})();
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5f0"><title>轻量待办</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#24352e;background:#f6f5f0;font-synthesis:none}*{box-sizing:border-box}body{margin:0}main{max-width:720px;margin:64px auto;padding:0 24px}header{margin-bottom:30px}.eyebrow{font-size:12px;letter-spacing:3px;color:#65766b;font-weight:700}h1{font-size:36px;letter-spacing:-1px;margin:12px 0}header p{color:#657269;line-height:1.7;margin:0}.panel{background:white;border:1px solid #e0e5dd;border-radius:22px;box-shadow:0 12px 40px #24352e06;overflow:hidden}form{display:flex;gap:10px;padding:24px;border-bottom:1px solid #edf0e9}input[type=text]{min-width:0;flex:1;border:1px solid #cbd4ca;border-radius:10px;padding:13px;font:inherit;background:#fbfcf9}button{font:inherit;cursor:pointer;border:0;border-radius:9px;min-height:44px}button:focus-visible,input:focus-visible{outline:3px solid #88bfa6;outline-offset:3px}.add{background:#285d47;color:white;padding:0 20px;font-weight:600}.add:hover{background:#194832}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px}.filters{display:flex;gap:4px;background:#f1f4ed;border-radius:10px;padding:4px}.filters button{background:transparent;color:#5d6d60;padding:0 12px;min-height:36px;font-size:14px}.filters button[aria-pressed=true]{background:white;color:#285d47;box-shadow:0 1px 5px #24352e15;font-weight:600}#count{font-size:13px;color:#657269;white-space:nowrap}ul{list-style:none;padding:0 24px;margin:0}li{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:1px solid #edf0e9}.task-label{display:flex;align-items:center;gap:12px;flex:1;min-width:0;cursor:pointer;min-height:44px}.task-label input{width:21px;height:21px;flex-shrink:0;accent-color:#285d47;margin:0}.task-text{overflow-wrap:anywhere;line-height:1.6}.done .task-text{text-decoration:line-through;color:#89948b}.delete{color:#8b5147;background:transparent;padding:0 10px;font-size:13px;flex-shrink:0}.delete:hover{background:#faf0ec}#empty{padding:42px 20px 50px;text-align:center;color:#748075}#empty strong{display:block;color:#405849;font-size:18px;margin:14px 0 8px}.empty-icon{font-size:27px;color:#769780}#empty p{font-size:14px;margin:0;line-height:1.7}footer{font-size:12px;color:#748075;line-height:1.8;padding:20px 3px}#message{color:#8b5147;margin:0;padding:0 24px;font-size:13px}#message:not(:empty){padding-top:12px;padding-bottom:4px}[hidden]{display:none!important}@media(max-width:520px){main{margin:32px auto;padding:0 16px}h1{font-size:30px}form{padding:18px;gap:8px}.add{padding:0 14px}.toolbar{padding:16px 18px;flex-wrap:wrap}ul{padding:0 18px}.filters button{padding:0 10px}header{margin-bottom:24px}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">LESS, BUT BETTER</div><h1>轻量待办<span style="color:#7e9a78">。</span></h1><p>把事情写下来，一件一件慢慢完成。</p></header>
+<section class="panel" aria-label="任务管理">
+<form id="add-form"><input id="task-input" type="text" maxlength="200" placeholder="接下来，想做些什么？" aria-label="新任务" autocomplete="off" required><button class="add" type="submit">添加</button></form>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="toolbar"><nav class="filters" aria-label="任务筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="active" aria-pressed="false">未完成</button><button type="button" data-filter="done" aria-pressed="false">已完成</button></nav><span id="count" aria-live="polite"></span></div>
+<ul id="tasks" aria-label="任务列表"></ul><div id="empty"><div class="empty-icon" aria-hidden="true">☷</div><strong id="empty-title">留一点空间给新的计划</strong><p id="empty-text">在上方写下第一件小事，开始今天吧。</p></div>
+</section><footer><span id="storage-status" role="status">正在检查本地存储…</span><br>无需登录 · 无需联网 · 只在此设备保存</footer>
+</main>
+<script id="todo-core">
+(function(root){
+'use strict';
+const KEY='light-todo.v1';
+function clean(value){if(!Array.isArray(value))throw new Error('无效数据');const ids=new Set();return value.filter(t=>t&&typeof t.id==='string'&&t.id&&!ids.has(t.id)&&typeof t.text==='string'&&t.text.trim()&&t.text.length<=200&&typeof t.done==='boolean'&&ids.add(t.id)).map(t=>({id:t.id,text:t.text.trim(),done:t.done}));}
+function createStore(storage,idFactory){let tasks=[],persistent=true;try{const raw=storage.getItem(KEY);if(raw!==null)tasks=clean(JSON.parse(raw));storage.setItem(KEY,JSON.stringify(tasks));}catch(e){persistent=false;}
+function save(){try{storage.setItem(KEY,JSON.stringify(tasks));persistent=true;}catch(e){persistent=false;}}
+return {get tasks(){return tasks.map(t=>({...t}));},get persistent(){return persistent;},add(text){text=String(text).trim();if(!text||text.length>200)return false;let id=idFactory();while(tasks.some(t=>t.id===id))id+='x';tasks.push({id,text,done:false});save();return true;},toggle(id){const t=tasks.find(t=>t.id===id);if(t){t.done=!t.done;save();}},remove(id){tasks=tasks.filter(t=>t.id!==id);save();},visible(filter){return tasks.filter(t=>filter==='active'?!t.done:filter==='done'?t.done:true).map(t=>({...t}));}};
+}
+root.TodoCore={createStore,KEY};
+})(globalThis);
+</script>
+<script>
+(()=>{'use strict';let storage;try{storage=window.localStorage;}catch(e){storage=null;}
+const store=TodoCore.createStore(storage,()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2));
+let filter='all';const $=id=>document.getElementById(id);const list=$('tasks');
+function render(){list.replaceChildren();const tasks=store.tasks;for(const task of store.visible(filter)){const li=document.createElement('li');li.className=task.done?'done':'';const label=document.createElement('label');label.className='task-label';const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.checked=task.done;checkbox.addEventListener('change',()=>{store.toggle(task.id);render();});const text=document.createElement('span');text.className='task-text';text.textContent=task.text;label.append(checkbox,text);const del=document.createElement('button');del.type='button';del.className='delete';del.textContent='删除';del.setAttribute('aria-label','删除任务：'+task.text);del.addEventListener('click',()=>{const next=li.nextElementSibling||li.previousElementSibling;const nextIndex=next?Array.from(list.children).indexOf(next):null;store.remove(task.id);render();if(nextIndex!==null&&list.children.length)list.children[Math.min(nextIndex,list.children.length-1)].querySelector('button').focus();else $('task-input').focus();});li.append(label,del);list.append(li);}
+$('count').textContent=tasks.filter(t=>!t.done).length+' 项待完成';$('empty').hidden=list.children.length>0;$('empty-title').textContent=filter==='done'?'完成的小事，会出现在这里':filter==='active'&&tasks.length?'待办都完成了，真不错':'留一点空间给新的计划';$('empty-text').textContent=filter==='done'?'勾选任务，就能记录你的每一步。':filter==='active'&&tasks.length?'休息一下，或者写下新的计划。':'在上方写下第一件小事，开始今天吧。';$('storage-status').textContent=store.persistent?'已自动保存在此浏览器 · 可离线使用':'本地存储不可用或数据异常 · 当前仍可使用，刷新后可能丢失';document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));}
+$('add-form').addEventListener('submit',e=>{e.preventDefault();if(!store.add($('task-input').value)){$('message').textContent='请输入 1–200 字的任务，不能只有空格。';return;}$('message').textContent=filter==='done'?'已添加任务，可在「全部」或「未完成」中查看。':'';$('task-input').value='';render();$('task-input').focus();});document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;$('message').textContent='';render();}));render();
+})();
+</script></body></html>
