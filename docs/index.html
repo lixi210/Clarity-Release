@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-initial-theme="dark" data-initial-palette="teal" data-initial-workspace="__CLARITY_WORKSPACE__"><head><base href="./"><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#f7f8f9"/><style>html{background:#f7f8f9;color:#25312f;color-scheme:light}html[data-theme="dark"]{background:#151c1d;color:#e3ece9;color-scheme:dark}</style><script>
+<html lang="zh-CN" data-initial-theme="dark" data-initial-palette="teal" data-initial-workspace="__CLARITY_WORKSPACE__"><head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:; form-action 'none'; object-src 'none'; base-uri 'self'; frame-src 'self' blob: data:;"><base href="./"><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#f7f8f9"/><style>html{background:#f7f8f9;color:#25312f;color-scheme:light}html[data-theme="dark"]{background:#151c1d;color:#e3ece9;color-scheme:dark}</style><script>
 (() => {
   const root = document.documentElement;
   const themes = ["light", "dark", "system"];
@@ -30,9 +30,10 @@
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", media.matches ? "#151c1d" : "#f7f8f9");
   });
 })();
-</script><title>Clarity · 项目开发与数据分析在线体验</title><meta name="description" content="在 Clarity 实际界面中查看项目开发、文件处理、数据清洗、图表和报告的真实智能体任务，操作已交付成果。"><meta property="og:title" content="Clarity · 把需求做成项目、文件和分析成果"><meta property="og:description" content="复用实际软件界面，免配置查看真实任务并操作项目与成果。"><meta property="og:image" content="https://raw.githubusercontent.com/lixi210/Clarity-Release/main/assets/cover.png"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./demo-adapter.js"></script>
+</script><title>Clarity 0.6.0 · 交互预览</title><meta name="description" content="Clarity 的实际界面在线预览，使用合成数据和真实智能体任务回放。"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./demo-adapter.js"></script>
   <script src="./demo-report.js"></script>
   <script src="./demo-artifacts.js"></script>
+  <script src="./showcase.js"></script>
   <script type="module">
     try {
       const initialized = await window.clarityDemoReady;
@@ -40,7 +41,7 @@
       if (!workspaceId) throw new Error('在线演示缺少项目身份');
       document.documentElement.dataset.initialWorkspace = workspaceId;
       localStorage.setItem('campus-workspace', workspaceId);
-      await import('./assets/app-BtDT6JOC.js');
+      await import('./assets/app-Qr-mQu4Q.js');
     } catch (error) {
       console.error('Clarity 在线演示初始化失败', error);
       document.getElementById('root').textContent = '在线演示暂时无法加载，请刷新后重试。';
@@ -50,5 +51,5 @@
   <link rel="modulepreload" crossorigin href="./assets/editor-DqbUVtAQ.js">
   <link rel="modulepreload" crossorigin href="./assets/visualizations-CZpZDVAr.js">
   <link rel="modulepreload" crossorigin href="./assets/legacyCharts-kqm3Puk1.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-DeZ0BlW-.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-BMOZFujq.css">
 </head><body><div id="root"></div></body></html>

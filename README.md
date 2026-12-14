@@ -2,136 +2,97 @@
 
 # Clarity
 
-### 把需求做成项目、文件和分析成果
+**让智能体和你在同一份项目里工作**
 
-**通用智能体，与人工共用的数据、图表和报告工作台**
+[打开交互预览](https://lixi210.github.io/Clarity-Release/)　·　[下载 Windows x64 安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe)　·　[发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.0)　·　[反馈问题](https://github.com/lixi210/Clarity-Release/issues)
 
-用对话开发可运行的小项目、处理文件与资料，也能在同一工作台修改数据、调整图表和编辑报告。
-
-**多格式导入 → 统一数据 → 清洗统计 → 图表分析 → 报告 → 导出**
-
-**Windows x64 · 0.5.13 · 自备兼容模型 API**
-
-[在线体验](https://lixi210.github.io/Clarity-Release/) · [下载完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.5.13/Clarity_0.5.13_Setup_x64.exe) · [查看发行页](https://github.com/lixi210/Clarity-Release/releases/tag/v0.5.13) · [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
+[![Clarity 工作台，左侧为项目目录和任务对话，右侧为四区销售复盘演示文稿](assets/0.6.0/cover.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 </div>
 
-![以真实应用界面展示 Clarity 智能体与数据工作台](assets/cover.png)
+Clarity 是一个 Windows 桌面智能体。你可以交给它一个小型开发项目，也可以把几份来源不同的表格变成图表、报告和演示文稿。项目留在本机，聊天、表格和文稿可以来回切换。
 
-## 直接体验软件界面
+### 先用一分钟试试
 
-[体验项目开发任务](https://lixi210.github.io/Clarity-Release/?demo=project) · [体验数据与报告任务](https://lixi210.github.io/Clarity-Release/?demo=data)
+| 想体验什么 | 打开后试一试 |
+|---|---|
+| [做一套销售汇报](https://lixi210.github.io/Clarity-Release/?demo=slides) | 选第 3 页，点「放映」，按方向键翻页，用 Esc 退出。 |
+| [管理多个账号](https://lixi210.github.io/Clarity-Release/?demo=accounts) | 比较两张账号卡的 5 小时和每周额度，切换示例账号，点「详情」查看工作空间。 |
+| [检查数据质量](https://lixi210.github.io/Clarity-Release/?demo=quality) | 找出哪个字段少了一条记录，再打开「处理规则」。 |
+| [查看月度趋势](https://lixi210.github.io/Clarity-Release/?demo=chart) | 将鼠标放到折线上，对比四个区域的月销售额。 |
+| [编辑经营报告](https://lixi210.github.io/Clarity-Release/?demo=report) | 在正文里选中文字，试试字号、段落和页面缩放。 |
+| [试用智能体做的小应用](https://lixi210.github.io/Clarity-Release/?demo=agent) | 在待办网页里添加一项工作，再把它标为完成。 |
 
-在线页复用桌面版实际前端，保留原对话、工具分组、文件变更、数据工作台、图表设计和独立 DOCX 编辑器。免配置查看真实任务原文与成果，打开智能体完成的网页项目，也可以修改合成数据和报告。任务执行记录为已完成回放，自由执行新任务通过桌面版使用。
+在线预览复用桌面前端，展示示例数据、任务回放和可操作的成果。账号和额度是演示值，刷新会重置本页更改。网页不连接你的电脑，不接收真实登录凭据。运行新任务、保存到项目和原生导出请使用桌面版。
 
-## 从一句需求，开发一个可运行的小项目
+## 一份数据，四种工作方式
 
-> 做一个离线待办网页，支持添加、完成、删除与筛选，保存任务，并附上说明和关键逻辑检查脚本。
+### 01　把不同来源的数据放在一起
 
-智能体实际创建了 `index.html`、`README.md` 和 `check.cjs`，执行 Node 检查与页面预览后交付网页入口和完整 ZIP。8 项关键逻辑检查通过，375px 和 1280px 宽度均未出现横向溢出。在线页保留原回复、工具调用与文件变更，可以打开项目并实际添加和完成待办。
+把 CSV 销售流水、Excel 渠道表、JSON 月度目标和 Parquet 结算字典放进同一个项目。打开任意一张表，可以直接改数、筛选，也可以把选中的数据交给智能体。
 
-![在 Clarity 实际界面中打开智能体交付的离线待办网页项目](assets/agent-project.png)
-
-## 说出需求，看到数据和成果一起变化
-
-> 检查销售流水中的重复和缺失，清洗后按月份、区域统计销售额，生成趋势图，并把三条主要发现写成简报。
-
-下面是这次实际智能体演示的完成界面。49 行销售流水去重为 48 行，得到月度区域汇总、趋势图和可继续编辑的报告。演示使用合成数据。
-
-![真实应用中的项目资料、智能体对话与数据工作台同屏展示](assets/agent-workspace.png)
-
-同一项目的新对话继续使用已交付成果。调整已有数据、图表和报告时沿用原对象并保存新修订，来源与历史可以回看。
-
-## 多种格式，进入同一个工作台
-
-从一个入口选择 CSV、TSV、Excel、JSON、Parquet 等资料，预览后导入。Word、PDF、文本与图片也能作为项目资料保留。
-
-![实际导入窗口同时选择 CSV、Excel、JSON 和 Parquet 文件](assets/workflow-01-multi-format-import.png)
-
-下面用一组合成经营数据展示完整流程。销售流水、区域渠道、月度目标和结算字典通过关联字段形成统一总表，继续用于清洗、统计和报告。
-
-## 检查质量，清洗并关联数据
-
-查看缺失、重复和字段质量，组合去空格、填补、类型转换与去重等步骤。先预览处理结果，再保存当前数据的新版本。也可以把检查与处理交给智能体。
-
-![数据质量检查展示缺失、重复和字段完整性](assets/workflow-04-data-quality.png)
-
-![在真实工作台中设置清洗规则和处理步骤](assets/workflow-05-clean-and-join.png)
-
-需要合并资料时，选择目标表与两边的关联字段，继续补齐数据。演示销售流水由 49 行整理为 48 行，再衔接渠道、目标和结算信息。
+[![实际工作台，左侧按来源列出四种文件，右侧显示销售流水](assets/0.6.0/data.png)](https://lixi210.github.io/Clarity-Release/?demo=data)
 
 <details>
-<summary>查看多表关联与来源历史</summary>
+<summary><b>展开看清洗、统计和来源追溯</b></summary>
 
-![选择另一张表、关联字段与关联方式](assets/workflow-05b-link-sources.png)
+48 条销售记录里，有一条缺少客户评分。先检查字段完整性，决定这条记录怎么处理，再汇总销售额。你可以对比处理规则和原始记录。
 
-![查看数据来源、处理步骤和历史修订](assets/workflow-03-source-lineage.png)
+[![检查字段完整性和缺失值](assets/0.6.0/quality.png)](https://lixi210.github.io/Clarity-Release/?demo=quality)
+[![处理规则及结果预览](assets/0.6.0/process.png)](https://lixi210.github.io/Clarity-Release/?demo=process)
+[![查看数据历史、来源和修改详情](assets/0.6.0/lineage.png)](https://lixi210.github.io/Clarity-Release/?demo=lineage)
 
 </details>
 
-## 从明细到统计，再到可编辑的图表
+### 02　看清变化发生在哪个月
 
-按区域汇总、按月份透视，把明细整理成可比较的结果。SQL 与 Python 入口支持进一步处理，并将结果保存为项目数据。
+> 按月份和区域汇总销售额，做一张能对照四个区域的趋势图。
 
-![按月份和区域生成经营数据的透视统计](assets/workflow-06-pivot-statistics.png)
+图表可以由智能体创建，也可以在设计页手动调整字段、颜色和图形。展示时回到看板，继续查看数据点和趋势。
 
-让智能体制作图表，或直接选择字段与图型，调整标题、颜色和样式，加入看板。已有图表可以继续修改。
+[![四区销售趋势图与智能体工作区](assets/0.6.0/chart.png)](https://lixi210.github.io/Clarity-Release/?demo=chart)
 
-![趋势图与图表设计面板同屏展示，可继续调整字段和样式](assets/workflow-07-chart-analysis.png)
+### 03　把分析写进可编辑的报告
 
-<details>
-<summary>查看三维分析图表</summary>
+在内置编辑器里直接修改标题、正文、图片、表格和段落。选中需要修改的地方，再让智能体接着改同一份报告。支持导出 DOCX、PDF、HTML 和 Markdown。
 
-![以三维图表查看销售、成本与订单的关系](assets/workflow-08-3d-analysis.png)
+[![内置报告编辑器，展示正文和按月统计表格](assets/0.6.0/report.png)](https://lixi210.github.io/Clarity-Release/?demo=report)
 
-</details>
+### 04　把关键数字变成一场演示
 
-## 生成报告，直接继续编辑
+示例里，四个区域全年销售额合计 **11,861.2 万元**，12 月最高。打开演示文稿，试着从总览翻到月度趋势和区域占比。桌面版可以编辑文本和图形、调整配色、设置动效并导出 PPTX。
 
-把分析结论、统计表和图表整理成报告，在应用内继续编辑正文、字体、段落和页面布局。随包独立 DOCX 编辑器提供分页显示，无需另装 Word 或 WPS。
+[![同一份销售数据生成的第三页月度趋势演示文稿](assets/0.6.0/studio.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
-![智能体已保存分析简报，右侧打开独立 DOCX 编辑器继续修改](assets/agent-report.png)
+## 也可以交给它一个小项目
 
-<details>
-<summary>查看包含图表和统计表的报告示例</summary>
+> 做一个离线待办网页，支持添加、完成、删除和筛选，附上说明和检查脚本。
 
-![在报告页编辑含统计表与图表的 DOCX 文档](assets/workflow-09-report.png)
+展开工具记录能看到执行步骤。在成果卡片里直接试用页面，桌面版还能打开实际文件或进入所在目录。图片、音频和视频也能作为任务资料，读取方式取决于模型和接口能力。
 
-</details>
+[![智能体开发任务与可交互的待办网页](assets/0.6.0/agent.png)](https://lixi210.github.io/Clarity-Release/?demo=agent)
 
-人工与智能体接续修改同一份成果，保存为新的修订。需要回看数据依据或继续调整内容时，可以留在当前项目中处理。
+## ChatGPT 官方登录与多账号管理
 
-## 文件保存在本机，按需要导出
+打开「模型配置 → ChatGPT 账号 → 添加账号」，在官方授权页面完成登录。也可以选择「API / 兼容服务」填写自己的服务地址、密钥和模型。
 
-表格可导出 CSV、TSV、Excel、JSON、Parquet，选择范围、字段与保存位置。报告支持 DOCX、PDF、HTML、Markdown，图表可导出图片或配置。成果可以直接打开，也可以定位所在文件夹。
+- **账号卡片**　查看套餐、服务返回的额度窗口和重置时间，为不同账号添加备注。
+- **全局切换**　选择账号或官方工作空间后，正在处理的请求先收尾，后续请求跟随新选择。项目、原稿和已完成的工具操作保留。
+- **启动保护**　绑定的账号默认隔离。使用前请确认当前连接，浏览器登录需要可用的 Windows 系统代理。
+- **按模型选择**　推理档位、Fast 和持续模式按模型及账号实际支持情况提供，消耗以服务商为准。
 
-![从当前项目选择数据范围、字段与导出格式](assets/workflow-11-export.png)
+[![账号管理，两个虚构示例账号分别展示套餐、额度与重置时间](assets/0.6.0/accounts.png)](https://lixi210.github.io/Clarity-Release/?demo=accounts)
 
-## 工具怎么执行，展开就能看见
+Clarity 是独立开发的客户端。登录与模型调用受账号权限、工作空间策略和服务可用性影响。切换前请确认目标空间适合处理当前任务。使用在线模型时，请求所需的内容会发送给所选服务。
 
-![展开实际任务的工具活动，查看数据处理、图表生成和报告操作](assets/agent-tools.png)
+## 安装和更新
 
-- 连续工具活动折叠归组，按需展开命令、参数和结果。文本文件修改提供红删绿增与前后对照。
-- 切换模型，按支持情况选择低、中、高、更高、Max、Ultra 六档推理。Ultra 需要在当前对话明确确认完全访问。
-- 使用本机环境与按需启动的工具，任务保留执行断点，可恢复连接故障最多自动重试五次。
-- 设置底部可导出单个 JSON 诊断文件，便于反馈执行、连接和用量问题。
+Windows 10 2004 及以上或 Windows 11，x64。
 
-## 也能处理网页与视觉文件任务
+1. [下载完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe)。已有安装版也可在设置中点「检查更新」，下载后退出替换，再启动生效。
+2. 选定账号或配置 API，创建项目，导入资料，或直接发起一项任务。
+3. 如遇问题，可在设置底部导出诊断日志。分享前请先检查内容并隐去个人信息。
 
-通过对话制作 HTML、SVG 动画等文件，在项目中预览、打开并继续提出修改。
+[发行文件与校验值](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.0) · [第三方组件说明](docs/THIRD_PARTY_NOTICES.md) · [媒体库源码与构建资料](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip)
 
-![用户提供的鹈鹕骑自行车 SVG 任务实际界面](assets/pelican-demo.png)
-
-*鹈鹕骑自行车任务的实际界面，展示 SVG 动画的制作与预览。*
-
-## 三步开始
-
-1. 下载 `Clarity_0.5.13_Setup_x64.exe`，按提示安装。
-2. 在设置中填写自己的兼容模型 API 地址、模型名称与密钥。
-3. 新建项目，导入资料，在对话中提出任务，或直接使用数据、图表与报告工作台。
-
-支持 Windows 10 2004 及以上或 Windows 11，x64。模型服务由你配置，调用费用按所选服务商规则产生。应用内支持检查更新，下载后正常退出替换，重启生效。
-
-[下载 Windows 完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.5.13/Clarity_0.5.13_Setup_x64.exe) · [通过 Issues 反馈问题](https://github.com/lixi210/Clarity-Release/issues)
-
-> 智能体同屏截图来自本次实际模型任务，使用合成经营数据。导入、规则、透视等操作截图来自独立合成项目的真实工作台演示。鹈鹕图片来自用户提供的实际任务截图。
+本软件使用 [FFmpeg](https://ffmpeg.org/legal.html) 共享库。对应源码和构建资料可单独获取，日常安装只需要运行 Windows 安装包。

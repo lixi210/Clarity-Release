@@ -1,11 +1,8 @@
-Clarity online preview - bundled JavaScript third-party notices
+Clarity 0.6.0 - JavaScript license and attribution files
 
-The following upstream license and attribution files are retained verbatim.
-
-
-========================================================================
+================================================================
 node_modules/@asamuzakjp/css-color/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2024 asamuzaK (Kazz)
@@ -29,9 +26,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@asamuzakjp/dom-selector/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2023 asamuzaK (Kazz)
@@ -55,9 +52,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@asamuzakjp/generational-cache/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 asamuzaK (Kazz)
@@ -81,9 +78,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@asamuzakjp/nwsapi/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2007-2019 Diego Perini (http://www.iport.it/)
 
 Permission is hereby granted, free of charge, to any person
@@ -108,9 +105,9 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@bramus/specificity/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -132,9 +129,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/color-helpers/LICENSE.md
-========================================================================
+================================================================
 MIT No Attribution (MIT-0)
 
 Copyright © CSSTools Contributors
@@ -155,9 +152,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/css-calc/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2022 Romain Menke, Antonio Laguna <antonio@laguna.es>
@@ -180,9 +177,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/css-color-parser/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2022 Romain Menke, Antonio Laguna <antonio@laguna.es>
@@ -205,9 +202,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/css-parser-algorithms/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2022 Romain Menke, Antonio Laguna <antonio@laguna.es>
@@ -230,9 +227,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/css-syntax-patches-for-csstree/LICENSE.md
-========================================================================
+================================================================
 MIT No Attribution (MIT-0)
 
 Copyright © CSSTools Contributors
@@ -253,9 +250,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@csstools/css-tokenizer/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2022 Romain Menke, Antonio Laguna <antonio@laguna.es>
@@ -278,9 +275,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/LICENSE
-========================================================================
+================================================================
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -484,9 +481,9 @@ node_modules/@docx-editor.dev/core/LICENSE
    limitations under the License.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/licenses/ECMA-376.md
-========================================================================
+================================================================
 # ECMA-376 derived tables
 
 `src/store/package/drawing-preset-table.ts` is generated from `presetShapeDefinitions.xml` in the electronic annex of ECMA-376 Part 1, _Office Open XML File Formats — Fundamentals and Markup Language Reference_ (https://ecma-international.org/publications-and-standards/standards/ecma-376/). The generator, `scripts/generate-drawing-presets.mjs`, re-encodes each preset's adjust values, guide formulas, text rectangle and paths in a compact form, and omits adjust handles and connection sites. The table implements the preset geometry functionality of the standard in a standard-conformant product, as permitted by clause (iv) of the notice below.
@@ -523,9 +520,9 @@ The limited permissions granted above are perpetual and will not be revoked by E
 This document and the information contained herein is provided on an "AS IS" basis and ECMA INTERNATIONAL DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY OWNERSHIP RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/licenses/HarfBuzz-COPYING.txt
-========================================================================
+================================================================
 HarfBuzz is licensed under the so-called "Old MIT" license.  Details follow.
 For parts of HarfBuzz that are licensed under different licenses see individual
 files names COPYING in subdirectories where applicable.
@@ -570,9 +567,9 @@ ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
 PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/licenses/MaterialSymbols-NOTICE.md
-========================================================================
+================================================================
 # Material Symbols
 
 This package contains SVG path data of Material Symbols icons (viewBox `0 -960 960 960`).
@@ -761,9 +758,9 @@ This package contains SVG path data of Material Symbols icons (viewBox `0 -960 9
 ```
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/node_modules/prosemirror-view/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -785,9 +782,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/core/THIRD_PARTY_NOTICES.md
-========================================================================
+================================================================
 # Third-party notices
 
 `@docx-editor.dev/core` is distributed under Apache-2.0. Its published bundles also contain
@@ -848,9 +845,9 @@ SOFTWARE.
 ```
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/i18n/LICENSE
-========================================================================
+================================================================
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -1054,9 +1051,9 @@ node_modules/@docx-editor.dev/i18n/LICENSE
    limitations under the License.
 
 
-========================================================================
+================================================================
 node_modules/@docx-editor.dev/i18n/THIRD_PARTY_NOTICES.md
-========================================================================
+================================================================
 # Third-party notices
 
 `@docx-editor.dev/i18n` is distributed under Apache-2.0. Its published bundles also contain
@@ -1077,9 +1074,9 @@ Do not edit by hand.
 No third-party code is bundled into this package.
 
 
-========================================================================
+================================================================
 node_modules/@exodus/bytes/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2024-2025 Exodus Movement
@@ -1103,9 +1100,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@floating-ui/core/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2021-present Floating UI contributors
@@ -1128,9 +1125,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@floating-ui/dom/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2021-present Floating UI contributors
@@ -1153,9 +1150,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@floating-ui/utils/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2021-present Floating UI contributors
@@ -1178,9 +1175,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/core/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1204,9 +1201,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-blockquote/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1230,9 +1227,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-bold/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1256,9 +1253,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-bubble-menu/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1282,9 +1279,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-bullet-list/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1308,9 +1305,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-code/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1334,9 +1331,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-code-block/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1360,9 +1357,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-document/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1386,9 +1383,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-dropcursor/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1412,9 +1409,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-floating-menu/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1438,9 +1435,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-gapcursor/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1464,9 +1461,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-hard-break/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1490,9 +1487,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-heading/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1516,9 +1513,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-horizontal-rule/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1542,9 +1539,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-image/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1568,9 +1565,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-italic/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1594,9 +1591,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-link/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1620,9 +1617,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-list/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1646,9 +1643,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-list-item/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1672,9 +1669,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-list-keymap/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1698,9 +1695,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-ordered-list/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1724,9 +1721,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-paragraph/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1750,9 +1747,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-strike/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1776,9 +1773,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-table/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1802,9 +1799,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-table-cell/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1828,9 +1825,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-table-header/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1854,9 +1851,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-table-row/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1880,9 +1877,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-text/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1906,9 +1903,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extension-underline/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1932,9 +1929,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/extensions/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1958,9 +1955,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/pm/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -1984,9 +1981,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/pm/THIRD_PARTY_LICENSES.md
-========================================================================
+================================================================
 # Third-party licenses
 
 This package re-exports packages from the [ProseMirror](https://prosemirror.net) project.
@@ -2036,9 +2033,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/react/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -2062,9 +2059,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@tiptap/starter-kit/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025, Tiptap GmbH
@@ -2088,9 +2085,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/@types/estree/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2114,9 +2111,9 @@ node_modules/@types/estree/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/geojson/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2140,9 +2137,9 @@ node_modules/@types/geojson/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/prop-types/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2166,9 +2163,9 @@ node_modules/@types/prop-types/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/react/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2192,9 +2189,9 @@ node_modules/@types/react/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/react-dom/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2218,9 +2215,9 @@ node_modules/@types/react-dom/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/trusted-types/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2244,9 +2241,9 @@ node_modules/@types/trusted-types/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/@types/use-sync-external-store/LICENSE
-========================================================================
+================================================================
     MIT License
 
     Copyright (c) Microsoft Corporation.
@@ -2270,9 +2267,9 @@ node_modules/@types/use-sync-external-store/LICENSE
     SOFTWARE
 
 
-========================================================================
+================================================================
 node_modules/ansi-regex/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -2284,9 +2281,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/ansi-styles/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -2298,9 +2295,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/anynum/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 Natural Intelligence
@@ -2324,9 +2321,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/bidi-js/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) 2021 Jason Johnston
 
 MIT License
@@ -2351,9 +2348,9 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/claygl/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2014, Yi Shen
 All rights reserved.
 
@@ -2378,9 +2375,9 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-========================================================================
+================================================================
 node_modules/cliui/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) 2015, Contributors
 
 Permission to use, copy, modify, and/or distribute this software
@@ -2397,9 +2394,9 @@ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/commander/LICENSE
-========================================================================
+================================================================
 (The MIT License)
 
 Copyright (c) 2011 TJ Holowaychuk <tj@vision-media.ca>
@@ -2424,9 +2421,9 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/css-tree/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2016-2026 by Roman Dvornov
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -2448,9 +2445,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/csstype/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2017-2018 Fredrik Nicol
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -2472,9 +2469,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-array/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2023 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2490,9 +2487,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-color/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2508,9 +2505,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-delaunay/LICENSE
-========================================================================
+================================================================
 Copyright 2018-2021 Observable, Inc.
 Copyright 2021 Mapbox
 
@@ -2527,9 +2524,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-dispatch/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2545,9 +2542,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-dsv/LICENSE
-========================================================================
+================================================================
 Copyright 2013-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2563,9 +2560,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-ease/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 Copyright 2001 Robert Penner
 All rights reserved.
@@ -2596,9 +2593,9 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/d3-force/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2614,9 +2611,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-format/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2632,9 +2629,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-geo/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2024 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2671,9 +2668,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-geo-projection/LICENSE
-========================================================================
+================================================================
 Copyright 2013-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2713,9 +2710,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-hierarchy/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2731,9 +2728,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-interpolate/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2749,9 +2746,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-path/LICENSE
-========================================================================
+================================================================
 Copyright 2015-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2767,9 +2764,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-quadtree/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2785,9 +2782,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-scale/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2803,9 +2800,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-scale-chromatic/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2024 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2836,9 +2833,9 @@ CONDITIONS OF ANY KIND, either express or implied. See the License for the
 specific language governing permissions and limitations under the License.
 
 
-========================================================================
+================================================================
 node_modules/d3-shape/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2854,9 +2851,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-time/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2872,9 +2869,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-time-format/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2890,9 +2887,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/d3-timer/LICENSE
-========================================================================
+================================================================
 Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -2908,9 +2905,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/data-urls/LICENSE.txt
-========================================================================
+================================================================
 Copyright © Domenic Denicola <d@domenic.me>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -2920,9 +2917,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/decimal.js/LICENCE.md
-========================================================================
+================================================================
 The MIT Licence.
 
 Copyright (c) 2025 Michael Mclaughlin
@@ -2948,9 +2945,9 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 
-========================================================================
+================================================================
 node_modules/delaunator/LICENSE
-========================================================================
+================================================================
 ISC License
 
 Copyright (c) 2026, Mapbox
@@ -2968,9 +2965,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/dompurify/LICENSE
-========================================================================
+================================================================
 DOMPurify
 Copyright 2025-2026 Dr.-Ing. Mario Heiderich, Cure53
 
@@ -3541,15 +3538,15 @@ Exhibit B - “Incompatible With Secondary Licenses” Notice
 
 
 
-========================================================================
+================================================================
 node_modules/dompurify/src/license_header
-========================================================================
+================================================================
 /*! @license DOMPurify VERSION | (c) Cure53 and other contributors | Released under the Apache license 2.0 and Mozilla Public License 2.0 | github.com/cure53/DOMPurify/blob/VERSION/LICENSE */
 
 
-========================================================================
+================================================================
 node_modules/echarts/LICENSE
-========================================================================
+================================================================
 
                                  Apache License
                            Version 2.0, January 2004
@@ -3774,9 +3771,9 @@ The following files embed [d3.js](https://github.com/d3/d3) BSD 3-Clause:
 See `/licenses/LICENSE-d3` for details of the license.
 
 
-========================================================================
+================================================================
 node_modules/echarts/licenses/LICENSE-d3
-========================================================================
+================================================================
 Copyright 2010-2016 Mike Bostock
 All rights reserved.
 
@@ -3806,18 +3803,18 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/echarts/NOTICE
-========================================================================
+================================================================
 Apache ECharts
 Copyright 2017-2025 The Apache Software Foundation
 
 This product includes software developed at
 The Apache Software Foundation (https://www.apache.org/).
 
-========================================================================
+================================================================
 node_modules/echarts-gl/dist/echarts-gl.min.js.LICENSE.txt
-========================================================================
+================================================================
 /*! *****************************************************************************
 Copyright (c) Microsoft Corporation. All rights reserved.
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use
@@ -3834,9 +3831,9 @@ and limitations under the License.
 ***************************************************************************** */
 
 
-========================================================================
+================================================================
 node_modules/echarts-gl/LICENSE
-========================================================================
+================================================================
 BSD 3-Clause License
 
 Copyright (c) 2017, Baidu Inc.
@@ -3868,9 +3865,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/emf-converter/LICENSE
-========================================================================
+================================================================
 
                                  Apache License
                            Version 2.0, January 2004
@@ -4075,9 +4072,9 @@ node_modules/emf-converter/LICENSE
    limitations under the License.
 
 
-========================================================================
+================================================================
 node_modules/emf-converter/THIRD_PARTY_NOTICES
-========================================================================
+================================================================
 Bundled image decoders and their dependencies. These notices apply to the bundled third-party code.
 
 ===== jpeg-js =====
@@ -4420,9 +4417,9 @@ Comments in the source cite the Wine project's gdi32 tests (gdi32/tests/path.c)
 as evidence of GDI's behaviour. No Wine code or data is copied.
 
 
-========================================================================
+================================================================
 node_modules/emoji-regex/LICENSE-MIT.txt
-========================================================================
+================================================================
 Copyright Mathias Bynens <https://mathiasbynens.be/>
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -4445,9 +4442,9 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/entities/LICENSE
-========================================================================
+================================================================
 Copyright (c) Felix Böhm
 All rights reserved.
 
@@ -4461,9 +4458,9 @@ THIS IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRE
 EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/esbuild/LICENSE.md
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2020 Evan Wallace
@@ -4487,9 +4484,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/escalade/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
@@ -4501,9 +4498,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/fast-equals/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2025 Tony Quetano
@@ -4527,9 +4524,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/fast-xml-builder/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 Natural Intelligence
@@ -4553,9 +4550,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/fast-xml-parser/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2017 Amit Kumar Gupta
@@ -4579,9 +4576,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/fdir/LICENSE
-========================================================================
+================================================================
 Copyright 2023 Abdullah Atta
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -4591,9 +4588,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/fflate/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 Arjun Barrett
@@ -4616,9 +4613,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-========================================================================
+================================================================
 node_modules/flint-chart/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Microsoft Corporation.
@@ -4642,9 +4639,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/get-caller-file/LICENSE.md
-========================================================================
+================================================================
 ISC License (ISC)
 Copyright 2018 Stefan Penner
 
@@ -4653,9 +4650,9 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/get-east-asian-width/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -4667,9 +4664,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/harfbuzzjs/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2019-2026 The harfbuzzjs project authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -4691,9 +4688,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/html-encoding-sniffer/LICENSE.txt
-========================================================================
+================================================================
 Copyright © Domenic Denicola <d@domenic.me>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -4703,9 +4700,35 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
+node_modules/html-to-image/LICENSE
+================================================================
+MIT License
+
+Copyright (c) 2017-2025 W.Y.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================
 node_modules/iconv-lite/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2011 Alexander Shtuchkin
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -4729,9 +4752,9 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 
-========================================================================
+================================================================
 node_modules/internmap/LICENSE
-========================================================================
+================================================================
 Copyright 2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -4747,9 +4770,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/is-potential-custom-element-name/LICENSE-MIT.txt
-========================================================================
+================================================================
 Copyright Mathias Bynens <https://mathiasbynens.be/>
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -4772,9 +4795,9 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/is-unsafe/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 Natural Intelligence
@@ -4798,9 +4821,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/js-tokens/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) 2014, 2015, 2016, 2017, 2018 Simon Lydell
@@ -4824,9 +4847,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/jsdom/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) 2010 Elijah Insua
 
 Permission is hereby granted, free of charge, to any person
@@ -4851,9 +4874,9 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/json-stringify-pretty-compact/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) 2014, 2016, 2017, 2019, 2021, 2022 Simon Lydell
@@ -4877,9 +4900,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/linkifyjs/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2024 Nick Frasser
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -4901,9 +4924,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/loose-envify/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) 2015 Andres Suarez <zertosh@gmail.com>
@@ -4927,9 +4950,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/lru-cache/LICENSE.md
-========================================================================
+================================================================
 # Blue Oak Model License
 
 Version 1.0.0
@@ -4987,9 +5010,9 @@ will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim.***
 
 
-========================================================================
+================================================================
 node_modules/lucide-react/LICENSE
-========================================================================
+================================================================
 ISC License
 
 Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
@@ -5007,9 +5030,9 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/marked/LICENSE
-========================================================================
+================================================================
 # License information
 
 ## Contribution License Agreement
@@ -5056,9 +5079,9 @@ Redistribution and use in source and binary forms, with or without modification,
 This software is provided by the copyright holders and contributors “as is” and any express or implied warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose are disclaimed. In no event shall the copyright owner or contributors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this software, even if advised of the possibility of such damage.
 
 
-========================================================================
+================================================================
 node_modules/mdn-data/LICENSE
-========================================================================
+================================================================
 CC0 1.0 Universal
 
 Statement of Purpose
@@ -5177,9 +5200,9 @@ For more information, please see
 <http://creativecommons.org/publicdomain/zero/1.0/>
 
 
-========================================================================
+================================================================
 node_modules/nanoid/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2017 Andrey Sitnik <andrey@sitnik.ru>
@@ -5202,9 +5225,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/orderedmap/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5226,9 +5249,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/pako/LICENSE
-========================================================================
+================================================================
 (The MIT License)
 
 Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
@@ -5252,9 +5275,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/parse5/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2013-2019 Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5276,9 +5299,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/path-expression-matcher/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2024
@@ -5302,9 +5325,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/picocolors/LICENSE
-========================================================================
+================================================================
 ISC License
 
 Copyright (c) 2021-2024 Oleksii Raspopov, Kostiantyn Denysov, Anton Verinov
@@ -5322,9 +5345,9 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/picomatch/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) 2017-present, Jon Schlinkert.
@@ -5348,9 +5371,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/postcss/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright 2013 Andrey Sitnik <andrey@sitnik.es>
@@ -5373,9 +5396,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-changeset/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5397,9 +5420,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-commands/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5421,9 +5444,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-dropcursor/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5445,9 +5468,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-gapcursor/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5469,9 +5492,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-history/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5493,9 +5516,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-inputrules/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5517,9 +5540,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-keymap/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5541,9 +5564,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-model/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5565,9 +5588,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-schema-list/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5589,9 +5612,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-state/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5613,9 +5636,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-tables/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2016 by Marijn Haverbeke <marijnh@gmail.com> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5637,9 +5660,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-transform/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5661,9 +5684,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/prosemirror-view/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5685,9 +5708,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/punycode/LICENSE-MIT.txt
-========================================================================
+================================================================
 Copyright Mathias Bynens <https://mathiasbynens.be/>
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -5710,9 +5733,9 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/react/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -5736,9 +5759,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/react-dom/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -5762,9 +5785,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/require-from-string/license
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) Vsevolod Strukchinsky <floatdrop@gmail.com> (github.com/floatdrop)
@@ -5788,9 +5811,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/robust-predicates/LICENSE
-========================================================================
+================================================================
 This is free and unencumbered software released into the public domain.
 
 Anyone is free to copy, modify, publish, use, compile, sell, or
@@ -5817,9 +5840,9 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <http://unlicense.org>
 
 
-========================================================================
+================================================================
 node_modules/rollup/LICENSE.md
-========================================================================
+================================================================
 # Rollup core license
 Rollup is released under the MIT license:
 
@@ -6501,9 +6524,9 @@ Repository: https://github.com/yargs/yargs-parser.git
 > ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/rope-sequence/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -6525,9 +6548,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/rw/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2014-2016, Michael Bostock
 All rights reserved.
 
@@ -6556,9 +6579,9 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
 EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/safer-buffer/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2018 Nikita Skovoroda <chalkerx@gmail.com>
@@ -6582,9 +6605,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/scheduler/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -6608,9 +6631,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/source-map-js/LICENSE
-========================================================================
+================================================================
 
 Copyright (c) 2009-2011, Mozilla Foundation and contributors
 All rights reserved.
@@ -6641,9 +6664,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/string-width/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -6655,9 +6678,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/strip-ansi/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -6669,9 +6692,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/strnum/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2021 Natural Intelligence
@@ -6695,9 +6718,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/symbol-tree/LICENSE
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) 2015 Joris van der Wel
@@ -6721,9 +6744,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/tinyglobby/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2024 Madeline Gurriarán
@@ -6747,9 +6770,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/tldts/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2017 Thomas Parisot, 2018 Rémi Berson
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
@@ -6765,9 +6788,9 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTH
  WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/tldts-core/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2017 Thomas Parisot, 2018 Rémi Berson
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
@@ -6783,9 +6806,9 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTH
  WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/topojson-client/LICENSE
-========================================================================
+================================================================
 Copyright 2012-2019 Michael Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -6801,9 +6824,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/topojson-client/node_modules/commander/LICENSE
-========================================================================
+================================================================
 (The MIT License)
 
 Copyright (c) 2011 TJ Holowaychuk <tj@vision-media.ca>
@@ -6828,9 +6851,9 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/tough-cookie/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015, Salesforce.com, Inc.
 All rights reserved.
 
@@ -6845,9 +6868,9 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/tr46/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) Sebastian Mayr
@@ -6871,9 +6894,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/tslib/CopyrightNotice.txt
-========================================================================
+================================================================
 /*! *****************************************************************************
 Copyright (c) Microsoft Corporation.
 
@@ -6891,9 +6914,9 @@ PERFORMANCE OF THIS SOFTWARE.
 
 
 
-========================================================================
+================================================================
 node_modules/tslib/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) Microsoft Corporation.
 
 Permission to use, copy, modify, and/or distribute this software for any
@@ -6907,9 +6930,9 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-========================================================================
+================================================================
 node_modules/typescript/LICENSE.txt
-========================================================================
+================================================================
 Apache License
 
 Version 2.0, January 2004
@@ -6967,9 +6990,9 @@ If the Work includes a "NOTICE" text file as part of its distribution, then any 
 END OF TERMS AND CONDITIONS
 
 
-========================================================================
+================================================================
 node_modules/typescript/ThirdPartyNoticeText.txt
-========================================================================
+================================================================
 /*!----------------- TypeScript ThirdPartyNotices -------------------------------------------------------
 
 The TypeScript software incorporates third party material from the projects listed below. The original copyright notice and the license under which Microsoft received such third party material are set forth below. Microsoft reserves all other rights not expressly granted, whether by implication, estoppel or otherwise.
@@ -7165,9 +7188,9 @@ MATERIALS OR THE USE OR OTHER DEALINGS IN THE MATERIALS.
 
 
 
-========================================================================
+================================================================
 node_modules/undici/lib/web/fetch/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2020 Ethan Arrowood
@@ -7191,9 +7214,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/undici/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Matteo Collina and Undici contributors
@@ -7217,9 +7240,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/use-sync-external-store/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
@@ -7243,9 +7266,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/utif2/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2017 Photopea
@@ -7269,9 +7292,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/vega/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7301,9 +7324,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-canvas/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7333,9 +7356,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-crossfilter/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7365,9 +7388,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-dataflow/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7397,9 +7420,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-encode/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7429,9 +7452,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-event-selector/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7461,9 +7484,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-expression/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7493,9 +7516,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-force/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7525,9 +7548,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-format/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7557,9 +7580,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-format/node_modules/vega-time/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7589,9 +7612,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-functions/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7621,9 +7644,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-functions/node_modules/vega-expression/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7653,9 +7676,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-functions/node_modules/vega-scenegraph/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7685,9 +7708,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-functions/node_modules/vega-time/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7717,9 +7740,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-geo/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7749,9 +7772,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-hierarchy/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7781,9 +7804,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-label/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7813,9 +7836,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-label/node_modules/vega-scenegraph/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7845,9 +7868,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-lite/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015, University of Washington Interactive Data Lab.
 All rights reserved.
 
@@ -7877,9 +7900,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-lite/node_modules/tslib/CopyrightNotice.txt
-========================================================================
+================================================================
 /******************************************************************************
 Copyright (c) Microsoft Corporation.
 
@@ -7897,9 +7920,9 @@ PERFORMANCE OF THIS SOFTWARE.
 
 
 
-========================================================================
+================================================================
 node_modules/vega-lite/node_modules/tslib/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) Microsoft Corporation.
 
 Permission to use, copy, modify, and/or distribute this software for any
@@ -7913,9 +7936,9 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-========================================================================
+================================================================
 node_modules/vega-loader/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7945,9 +7968,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-parser/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -7977,9 +8000,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-parser/node_modules/vega-expression/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8009,9 +8032,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-parser/node_modules/vega-functions/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8041,9 +8064,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-parser/node_modules/vega-scenegraph/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8073,9 +8096,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-parser/node_modules/vega-time/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8105,9 +8128,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-projection/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8137,9 +8160,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-regression/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8169,9 +8192,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-runtime/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8201,9 +8224,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-scale/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8233,9 +8256,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-scale/node_modules/vega-time/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8265,9 +8288,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-scenegraph/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8297,9 +8320,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-selections/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8329,9 +8352,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-selections/node_modules/vega-expression/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8361,9 +8384,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-statistics/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8393,9 +8416,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-time/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8425,9 +8448,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-transforms/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8457,9 +8480,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-typings/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8489,9 +8512,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-util/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8521,9 +8544,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-view/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8553,9 +8576,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-view/node_modules/vega-scenegraph/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8585,9 +8608,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-view-transforms/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8617,9 +8640,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-voronoi/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8649,9 +8672,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vega-wordcloud/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015-2023, University of Washington Interactive Data Lab
 All rights reserved.
 
@@ -8681,9 +8704,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/vite/LICENSE.md
-========================================================================
+================================================================
 # Vite core license
 Vite is released under the MIT license:
 
@@ -10806,9 +10829,9 @@ Repository: https://github.com/websockets/ws
 > CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/w3c-keyname/LICENSE
-========================================================================
+================================================================
 Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -10830,9 +10853,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/w3c-xmlserializer/LICENSE.md
-========================================================================
+================================================================
 The MIT License (MIT)
 =====================
 
@@ -10860,9 +10883,9 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/webidl-conversions/LICENSE.md
-========================================================================
+================================================================
 # The BSD 2-Clause License
 
 Copyright (c) 2014, Domenic Denicola
@@ -10877,9 +10900,9 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-========================================================================
+================================================================
 node_modules/whatwg-mimetype/LICENSE.txt
-========================================================================
+================================================================
 Copyright © Domenic Denicola <d@domenic.me>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -10889,9 +10912,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/whatwg-url/LICENSE.txt
-========================================================================
+================================================================
 The MIT License (MIT)
 
 Copyright (c) Sebastian Mayr
@@ -10915,9 +10938,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/wrap-ansi/license
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
@@ -10929,9 +10952,9 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/xml-name-validator/LICENSE.txt
-========================================================================
+================================================================
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -11110,9 +11133,9 @@ node_modules/xml-name-validator/LICENSE.txt
    END OF TERMS AND CONDITIONS
 
 
-========================================================================
+================================================================
 node_modules/xml-naming/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright (c) 2026 Natural Intelligence
@@ -11136,9 +11159,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/xmlchars/LICENSE
-========================================================================
+================================================================
 Copyright Louis-Dominique Dubeau and contributors to xmlchars
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -11159,9 +11182,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/y18n/LICENSE
-========================================================================
+================================================================
 Copyright (c) 2015, Contributors
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -11177,9 +11200,9 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/yargs/LICENSE
-========================================================================
+================================================================
 MIT License
 
 Copyright 2010 James Halliday (mail@substack.net); Modified work Copyright 2014 Contributors (ben@npmjs.com)
@@ -11203,9 +11226,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/yargs-parser/LICENSE.txt
-========================================================================
+================================================================
 Copyright (c) 2016, Contributors
 
 Permission to use, copy, modify, and/or distribute this software
@@ -11222,9 +11245,9 @@ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-========================================================================
+================================================================
 node_modules/zrender/LICENSE
-========================================================================
+================================================================
 BSD 3-Clause License
 
 Copyright (c) 2017, Baidu Inc.

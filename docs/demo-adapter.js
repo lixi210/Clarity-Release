@@ -421,6 +421,10 @@
   async function handle(path, method, body) {
     const url = new URL(path, location.origin);
     const route = url.pathname;
+    if(window.clarityShowcase) {
+      const answer=await window.clarityShowcase({route, url, method, body, state, json});
+      if(answer!==undefined) return answer;
+    }
     if (window.clarityDemoHandleReport) {
       const report = await window.clarityDemoHandleReport(path, method, body);
       if (report !== void 0) return report;
@@ -544,7 +548,7 @@
     state.view_state ||= {};
     state.live_revision ||= "online-0";
     state.running = false;
-    const requestedSession = new URLSearchParams(location.search).get("demo") === "data" ? "s_47b77533fa04" : "s_d018cf294509";
+    const requestedSession = new URLSearchParams(location.search).get("demo") !== "agent" ? "s_47b77533fa04" : "s_d018cf294509";
     if (state.sessions?.some((session) => session.id === requestedSession)) {
       state.view_state["nav:session"] = requestedSession;
       try {

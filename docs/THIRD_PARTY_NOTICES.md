@@ -116,3 +116,79 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## Retired task environments
 
 Historical QEMU, Linux/Docker and Word integration descriptions are kept in migration records and prior delivery receipts. They do not authorize bundling those retired assets into a current native-task or independent-editor package. User-owned historical writable virtual disks are preserved as user data, not collected into release archives. Remaining protocol libraries, if present in the actual Python dependency closure, retain their own distribution license metadata; optional remote-execution and credential-auditing examples are excluded by `scripts/runtime_security.py`.
+
+## 可视化文稿的直接引入源码与技能
+
+2026-12-06 先锋源码内测增加以下直接复制内容。每份 `upstream.json` 记录实际复制的固定提交和文件列表，原始许可保留在对应目录。
+
+- Deckium 的 `rules.ts`、`messages.ts`、相关类型与画布常量原始源码，MIT，Copyright (c) 2025 Deckium，并保留 Electron React Boilerplate 的原声明。来源为 https://github.com/sleipner42/Deckium ，文件位于 `server/vendor/deckium`。实际运行包由原规则与 Clarity 的薄数据适配层生成，供 PPT 按需版式检查使用。
+- open-slide 的 `slide-authoring` 技能原文及其排版节选，MIT，Copyright (c) 2026 Yiwei Ho。来源为 https://github.com/open-slide/open-slide ，原件位于 `server/vendor/open-slide`，适配技能及许可位于 `server/builtin_skills/ppt-visual`。
+- python-docx 的 Quickstart 和 Working with Styles 原文，MIT，Copyright (c) 2013 Steve Canny。来源为 https://github.com/python-openxml/python-docx ，原件位于 `server/vendor/python-docx`，可按需加载的制作资料与许可位于 `server/builtin_skills/word-visual`。随包 python-docx 库继续保留其自身的安装元数据与许可。
+
+
+## 本机代理与账号授权
+
+源码内测随包 OpenAI Codex app-server 0.177.3（Apache-2.0），只作为本机 stdio 账号、额度和模型决策运行时。原始 LICENSE、NOTICE 及版本与摘要保存在 runtime/codex；来源为 https://github.com/openai/codex/tree/rust-v0.177.3 。应用使用独立账号目录及官方凭据存储，不读取用户其他应用的登录资料，不运行反向代理监听。正式商用或托管分发仍须遵守官方账号接入规则，不能把本机源码内测当作商用接入授权。
+
+本机代理使用 PySocks 1.7.1（BSD）；OAuth 身份令牌验证使用 PyJWT 2.14.0（MIT）及 cryptography 50.0.1（Apache-2.0 / BSD-3-Clause），跨进程刷新互斥使用 filelock 4.0.0（MIT）。版本固定在 requirements.txt 与 requirements-runtime.lock；发行依赖复制流程保留各依赖的原始安装元数据和许可文件。本实现没有引入 Cockpit Tools 源码，也不启动其反向代理服务。
+
+## 应用内框选的浏览器兼容组件
+
+html-to-image 1.11.13 采用MIT许可，仅在浏览器缺少桌面宿主的应用内画面捕获接口时按需加载，用于把用户框选的应用DOM渲染为图片。依赖版本与发行摘要固定在package-lock.json。原始许可如下。
+
+MIT License
+
+Copyright (c) 2017-2025 W.Y.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+## PyAV 19.1.0
+
+Clarity uses [PyAV 19.1.0](https://github.com/PyAV-Org/PyAV/tree/v19.1.0) for local media decoding. The Windows installer links this module to the separate, replaceable FFmpeg n9.1-34-g0cad0744d7 shared libraries from [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-14-12-45). The dependency names in the staged PyAV extension were adjusted with delvewheel 1.13.4. The wheel's original codec DLL set is not distributed with the installer.
+
+FFmpeg is copyright the FFmpeg developers and is supplied under LGPL v3 or later. See licenses/ffmpeg for library configuration and license texts. Compatible DLLs may be substituted in runtime/python/Lib/site-packages/av.libs. Modification of these libraries and reverse engineering for debugging such changes are permitted. No warranty is provided. The [corresponding sources and build files](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip) accompany this release. See [FFmpeg licensing](https://ffmpeg.org/legal.html). The following license applies to PyAV.
+
+```
+Copyright retained by original committers. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of the project nor the names of its contributors may be
+      used to endorse or promote products derived from this software without
+      specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+```
