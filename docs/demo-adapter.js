@@ -548,7 +548,7 @@
     state.view_state ||= {};
     state.live_revision ||= "online-0";
     state.running = false;
-    const requestedSession = new URLSearchParams(location.search).get("demo") !== "agent" ? "s_47b77533fa04" : "s_d018cf294509";
+    const requestedSession = !["agent","project"].includes(new URLSearchParams(location.search).get("demo")) ? "s_47b77533fa04" : "s_d018cf294509";
     if (state.sessions?.some((session) => session.id === requestedSession)) {
       state.view_state["nav:session"] = requestedSession;
       try {

@@ -60,6 +60,42 @@ window.clarityDemoReady.then(({state})=>{
  document.head.append(style);
  const bar=document.createElement('nav');bar.id='showcase';bar.innerHTML='<b>Clarity 0.6.0　/　交互预览 · 示例数据</b>'+Object.entries(names).map(([id,name])=>'<a href="?demo='+id+'" '+(mode===id?'aria-current="page"':'')+'>'+name+'</a>').join('')+'<a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.0" target="_blank" rel="noopener">Windows 桌面版 ↗</a>';
  const start=()=>{if(!document.body){requestAnimationFrame(start);return}document.body.prepend(bar);
+ // The last message is below the live artifact. When opened from the gallery,
+ // position the example once after layout without moving the whole page.
+ function centerExample(){
+   const listener=new AbortController(), signal=listener.signal;
+   let deadline, settle, frame;
+   const watch=new MutationObserver(find);
+   function stop(){
+     clearTimeout(deadline);clearTimeout(settle);watch.disconnect();listener.abort();
+   }
+   function place(){
+     if(signal.aborted || !frame?.isConnected)return;
+     const panel=frame.closest('.thread-scroll');
+     if(!panel || !panel.clientHeight)return;
+     const box=frame.getBoundingClientRect(), view=panel.getBoundingClientRect();
+     if(box.height<=0 || view.height<=0)return;
+     panel.scrollTop+=(box.top+box.height/2-view.top-view.height/2)*panel.clientHeight/view.height;
+   }
+   function ready(){
+     requestAnimationFrame(()=>requestAnimationFrame(()=>{
+       place();
+       clearTimeout(settle);settle=setTimeout(()=>{place();stop()},300);
+     }));
+   }
+   function find(){
+     frame=document.querySelector('.thread-scroll .resource-html-frame');
+     if(!frame)return;
+     watch.disconnect();
+     frame.addEventListener('load',ready,{once:true,signal});
+     requestAnimationFrame(()=>requestAnimationFrame(place));
+   }
+   for(const type of ['wheel','pointerdown','keydown','touchstart'])window.addEventListener(type,stop,{capture:true,passive:true,signal});
+   deadline=setTimeout(stop,30000);
+   watch.observe(document.body,{childList:true,subtree:true});
+   find();
+ }
+ if(mode==='agent')centerExample();
  const action=({quality:'数据质量',process:'处理规则',lineage:'历史与来源'})[query.get('demo')];
  if(action){let i=0;const id=setInterval(()=>{const b=[...document.querySelectorAll('.subtabs button')].find(b=>b.textContent===action);if(b){b.click();clearInterval(id)}if(++i>80)clearInterval(id)},150)}
  if(mode==='accounts'){
