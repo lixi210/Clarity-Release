@@ -4,8 +4,8 @@
   "channel": "stable",
   "platform": "windows-x64",
   "version": "0.6.1",
-  "published_at": "2026-12-15T01:43:00Z",
-  "notes": "**新用户**　[下载 Windows x64 完整安装包（471.9 MB）](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe)\n\n**已安装 Clarity**　打开「设置 → 检查更新」，下载后点「重启安装」。匹配的 0.6.0 会自动选用约 12.1 MB 的增量包，其他受支持的版本使用完整包。文件名带 `_from_` 的附件仅供对应版本更新使用。\n\n### API 模型也能选择持续推理和 Fast\n\n- 兼容接口使用 GPT-6.3 Astra、6.3a 等名称时，在发送框点开推理程度即可查看可用开关。保留服务商给出的原模型 ID。\n- 模型名称特殊，或想核对中转站是否支持时，打开「模型配置 → API / 兼容服务 → 检测模型能力」。持续与 Fast 可以分别检测，每次手动检测会发送一条简短请求，服务商可能计费。\n- 持续推理需要服务商支持 Responses、持续推理和相关后台能力。Fast 请求优先处理，实际速度与费用由服务商决定。检测结果只能说明接口返回了什么，无法鉴定上游真实型号。\n\n### 重启更新时能看到进度\n\n更新器会显示核对文件、安装和复核进度，完成后自动重启。从 0.6.0 首次升级时，旧程序退出到新安装器启动之间仍可能短暂等待。\n\n[查看设置步骤和检测结果说明](https://lixi210.github.io/Clarity-Release/updates/0.6.1/) · [文件校验值](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/SHA256SUMS.txt) · [第三方媒体组件对应源码](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip)\n\n更新清单已签名。安装程序暂未附 Windows 发行者签名。\n",
+  "published_at": "2026-12-15T01:55:53Z",
+  "notes": "兼容 API 新增持续推理和 Fast，可在发送框的推理程度菜单中开启。支持识别 GPT-6.3 Astra、6.3a 等模型 ID。在模型配置中可单独检测两项能力，每次手动检测可能计费。\n\n重启安装时将显示文件校验和安装进度。匹配的 0.6.0 只需下载约 12.1 MB。首次升级时，旧程序退出后可能需要稍等片刻才会出现进度窗口。",
   "package": {
     "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe",
     "size": 471941213,
@@ -14,6 +14,6 @@
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "7XiYsLnsDkMqVHAr1fJH7jK5Mr+TXVb08aeYeIr2KO9tWBbO0gu4ZWx0lW8QOl3EPQXe2Y6t0uXNLpsfs94GAQ=="
+    "value": "ErJAhGChErlOz7lxEMQoc/Is59/5GglAtuX1qyCbMeSQW6Y1MUEFTuMIWGWhr3Z0uAN6MjYDf3Na3Wcz/E1QDA=="
   }
 }
