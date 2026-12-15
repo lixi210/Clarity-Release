@@ -3,29 +3,29 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.1",
-  "published_at": "2026-12-15T01:55:53Z",
-  "notes": "兼容 API 新增持续推理和 Fast，可在发送框的推理程度菜单中开启。支持识别 GPT-6.3 Astra、6.3a 等模型 ID。在模型配置中可单独检测两项能力，每次手动检测可能计费。\n\n重启安装时将显示文件校验和安装进度。匹配的 0.6.0 只需下载约 12.1 MB。首次升级时，旧程序退出后可能需要稍等片刻才会出现进度窗口。",
+  "version": "0.6.2",
+  "published_at": "2026-12-15T14:11:29Z",
+  "notes": "修复部分兼容 API 持续推理报错、任务续作与工具状态异常。减少重复上下文，改进缓存统计、本地成果打开和单项删除。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe",
-    "size": 471941213,
-    "sha256": "c29fbafa32f2eb069a8b147fcf9b44620c96f542a79a184bb641b84bd105e0ac"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_Setup_x64.exe",
+    "size": 468244087,
+    "sha256": "1458928cdaad3a2548a6e0bfd9f85b5458030d7e514181b470801652445cb761"
   },
-  "release_manifest_sha256": "24d7f97d6d8c661e6ca7e709389b1d69cf4d1dcd03db37f23355d7b63dcf9937",
+  "release_manifest_sha256": "4676c9207bada2dc5db393a737bbba84b6aca127a734324697eb8673880d2956",
   "incrementals": [
     {
-      "base_version": "0.6.0",
-      "base_manifest_sha256": "fb8e34ef2823abf30e32da27472aa25dd2bc2d85a33fb7a760c95157b886e168",
+      "base_version": "0.6.1",
+      "base_manifest_sha256": "24d7f97d6d8c661e6ca7e709389b1d69cf4d1dcd03db37f23355d7b63dcf9937",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_from_0.6.0_fb8e34ef2823abf30e32da27472aa25dd2bc2d85a33fb7a760c95157b886e168_Setup_x64.exe",
-        "size": 12088582,
-        "sha256": "632fd53704bd0d30fa9a9c9492d1437c9dca0247cf35536c90c47c2ace405530"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_from_0.6.1_24d7f97d6d8c661e6ca7e709389b1d69cf4d1dcd03db37f23355d7b63dcf9937_Setup_x64.exe",
+        "size": 12161389,
+        "sha256": "5fdb3c78875d477d75428fcd79845b97802d2e231773d0d114751d89303ec684"
       }
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "h0GkCup0GOm3T2pmw7AiRa4iQj5DNTK/wiZIhqekruK8Y7Do4aWimBQZozvtpRFosckYOWYhERBC4q5PkjkcBg=="
+    "value": "ck9KIBNcFL2BKRffMmvjhVO4eyAM5UD3g34MHlyxbTjoWjxnUMBHoeWMjeWfYmBInZiFSm8MhVGECzGSdPbcAg=="
   }
 }

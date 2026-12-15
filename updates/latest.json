@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.1",
-  "published_at": "2026-12-15T01:55:53Z",
-  "notes": "兼容 API 新增持续推理和 Fast，可在发送框的推理程度菜单中开启。支持识别 GPT-6.3 Astra、6.3a 等模型 ID。在模型配置中可单独检测两项能力，每次手动检测可能计费。\n\n重启安装时将显示文件校验和安装进度。匹配的 0.6.0 只需下载约 12.1 MB。首次升级时，旧程序退出后可能需要稍等片刻才会出现进度窗口。",
+  "version": "0.6.2",
+  "published_at": "2026-12-15T14:11:29Z",
+  "notes": "修复部分兼容 API 持续推理报错、任务续作与工具状态异常。减少重复上下文，改进缓存统计、本地成果打开和单项删除。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe",
-    "size": 471941213,
-    "sha256": "c29fbafa32f2eb069a8b147fcf9b44620c96f542a79a184bb641b84bd105e0ac"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_Setup_x64.exe",
+    "size": 468244087,
+    "sha256": "1458928cdaad3a2548a6e0bfd9f85b5458030d7e514181b470801652445cb761"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "ErJAhGChErlOz7lxEMQoc/Is59/5GglAtuX1qyCbMeSQW6Y1MUEFTuMIWGWhr3Z0uAN6MjYDf3Na3Wcz/E1QDA=="
+    "value": "AxxrkqPb0zTHpI8/Kfh8BKqf/TAvr8QhN7gcEs1kCj9EhozaQQL/kbFFZ8v/8Pio7gWIvbK9IoxBrZGpWUyrBw=="
   }
 }
