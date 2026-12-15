@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.0",
-  "published_at": "2026-12-14T16:34:40Z",
-  "notes": "# Clarity 0.6.0 · Windows x64\n\n在同一个项目里，和智能体一起整理数据、制作图表、撰写报告和编辑 PPT。也可以交给它一个文件处理任务，或者让它写一个能直接打开的小应用。\n\n[在线体验](https://lixi210.github.io/Clarity-Release/) · [查看示例账号管理](https://lixi210.github.io/Clarity-Release/?demo=accounts) · [试用待办应用](https://lixi210.github.io/Clarity-Release/?demo=agent) · [完整功能介绍](https://github.com/lixi210/Clarity-Release#readme)\n\n![Clarity 0.6.0 实际前端与示例演示文稿](https://raw.githubusercontent.com/lixi210/Clarity-Release/v0.6.0/assets/0.6.0/cover.png)\n\n## 从这里开始\n\n- **连接模型**　通过 ChatGPT 官方授权页登录，或配置兼容 API。管理多个账号、切换工作空间，查看服务返回的额度与重置时间。模型与套餐可用性取决于授权。\n- **编辑原稿**　用内置报告和 PPT 工作台修改内容、设置样式、放映并导出。开启可视化操作，跟随智能体查看正在编辑的位置。\n- **分析数据**　导入多种格式，检查缺失值，设置清洗、关联与汇总规则，再用图表和报告展示结果。\n- **继续工作**　保留项目、对话和任务断点。选择账号或工作空间后，下一次请求跟随全局选择。可在设置底部导出诊断日志。\n\n## 安装与更新\n\nWindows 10 2004 及以上或 Windows 11，x64。首次安装请只下载 [Clarity_0.6.0_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe)。已有安装版可在设置中检查更新，下载完成后退出替换，再启动生效。\n\n启动时已绑定账号默认隔离，使用前请确认当前连接。浏览器登录需要可用的 Windows 系统代理。在线演示使用示例账号，不收集登录信息。Clarity 为独立客户端。\n\n安装程序未附 Windows 发行者签名。可将安装包的 SHA-256 与本页校验文件比对。媒体库源码包供查阅和重新构建共享库，安装应用无需下载。",
+  "version": "0.6.1",
+  "published_at": "2026-12-15T01:43:00Z",
+  "notes": "**新用户**　[下载 Windows x64 完整安装包（471.9 MB）](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe)\n\n**已安装 Clarity**　打开「设置 → 检查更新」，下载后点「重启安装」。匹配的 0.6.0 会自动选用约 12.1 MB 的增量包，其他受支持的版本使用完整包。文件名带 `_from_` 的附件仅供对应版本更新使用。\n\n### API 模型也能选择持续推理和 Fast\n\n- 兼容接口使用 GPT-6.3 Astra、6.3a 等名称时，在发送框点开推理程度即可查看可用开关。保留服务商给出的原模型 ID。\n- 模型名称特殊，或想核对中转站是否支持时，打开「模型配置 → API / 兼容服务 → 检测模型能力」。持续与 Fast 可以分别检测，每次手动检测会发送一条简短请求，服务商可能计费。\n- 持续推理需要服务商支持 Responses、持续推理和相关后台能力。Fast 请求优先处理，实际速度与费用由服务商决定。检测结果只能说明接口返回了什么，无法鉴定上游真实型号。\n\n### 重启更新时能看到进度\n\n更新器会显示核对文件、安装和复核进度，完成后自动重启。从 0.6.0 首次升级时，旧程序退出到新安装器启动之间仍可能短暂等待。\n\n[查看设置步骤和检测结果说明](https://lixi210.github.io/Clarity-Release/updates/0.6.1/) · [文件校验值](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/SHA256SUMS.txt) · [第三方媒体组件对应源码](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip)\n\n更新清单已签名。安装程序暂未附 Windows 发行者签名。\n",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe",
-    "size": 468149239,
-    "sha256": "f45008c4dfeec79cf7337441d92ab0ba612d257f1cf451aaef49d8199179481b"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe",
+    "size": 471941213,
+    "sha256": "c29fbafa32f2eb069a8b147fcf9b44620c96f542a79a184bb641b84bd105e0ac"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "i4VHmOVmjsr75oevIR+j/5x+QkIQu3Ib8fcd9nho5skxxKFwh0Gf/06wVGYcosexY68UXxNVzhg8BBTfUTOQAw=="
+    "value": "7XiYsLnsDkMqVHAr1fJH7jK5Mr+TXVb08aeYeIr2KO9tWBbO0gu4ZWx0lW8QOl3EPQXe2Y6t0uXNLpsfs94GAQ=="
   }
 }

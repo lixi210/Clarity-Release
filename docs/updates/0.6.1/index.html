@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Clarity 0.6.1 更新说明。查看兼容 API 如何开启持续推理与 Fast，如何判断服务商是否支持，以及怎样安装增量更新。">
+<meta name="theme-color" content="#112926">
+<title>Clarity 0.6.1 · API 持续推理与更新进度</title>
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#172e2b;background:#f7f9f7;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+a{color:#116b5d;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #efaa46;outline-offset:5px}
+main,nav,footer{width:min(980px,90%);margin:auto}
+nav,.brand,.links{display:flex;align-items:center;gap:14px}
+nav,footer{justify-content:space-between;padding:24px 0}
+.brand{font-weight:760;color:inherit;text-decoration:none;font-size:21px;gap:9px}
+.links{flex-wrap:wrap;gap:12px 22px;font-size:14px}
+header{background:radial-gradient(ellipse at 100% -15%,#276358,transparent 67%),#102725;color:#f9fffc;border-radius:24px;padding:clamp(24px,6vw,60px);overflow-wrap:anywhere}
+.eyebrow{font:600 13px/1.7 ui-monospace,monospace;letter-spacing:.09em;color:#89dac8}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(29px,5vw,51px);margin:.42em 0}
+h2{font-size:clamp(23px,3vw,32px)}
+h3{font-size:19px}
+p{margin:0 0 1em}
+header p{color:#d4e6e0;font-size:17px;max-width:38em}
+header a{color:#e2fffa}
+.download{display:inline-block;text-decoration:none;background:#99e2d1;color:#072b25;padding:12px 20px;border-radius:10px;font-weight:700}
+.download:hover{background:#bcf3e7}
+section{padding:36px 0;border-bottom:1px solid #d5e1dc}
+.grid{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+article{background:#fff;border:1px solid #dee8e3;padding:23px;border-radius:16px;min-width:0}
+article p:last-child,section>p:last-child{margin-bottom:0}
+ol{padding-left:1.6em}li{padding-left:.4em;margin-bottom:10px}
+li::marker{color:#116b5d;font-weight:760}
+strong{color:#134f46}
+code{background:#e4eeea;border-radius:5px;padding:2px 5px;font-size:.93em;overflow-wrap:anywhere}
+small,footer,.meta{font-size:14px;color:#516862}
+.meta{margin-top:1em}
+.note{padding:8px 16px;border-left:3px solid #409c86;color:#385b52}
+footer{padding-bottom:48px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}nav .links{gap:10px;font-size:13px}nav{padding:16px 0}.brand{font-size:18px}header{border-radius:16px}article{padding:19px}section{padding:28px 0}header .links{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<nav aria-label="站点导航"><a class="brand" href="../../"><img src="../../mark.svg" width="30" height="30" alt="">Clarity</a><div class="links"><a href="../../">交互预览</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.1">GitHub 发行页</a></div></nav>
+<main>
+<header>
+<div class="eyebrow">CLARITY &nbsp; / &nbsp; 0.6.1 &nbsp; / &nbsp; WINDOWS X64</div>
+<h1>用兼容 API 开启持续推理</h1>
+<p>在发送框切换持续推理与 Fast，或先用一条简短请求，看看服务商实际返回了哪些能力。</p>
+<div class="links"><a class="download" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe">下载完整版 · 471.9 MB</a><a href="#update">已有 0.6.0？查看增量更新 ↓</a></div>
+</header>
+<section>
+<h2>从发送框打开两个开关</h2>
+<ol>
+<li>在「模型配置」选择「API / 兼容服务」，填写服务地址、密钥和服务商给出的模型 ID，保存配置。若已配置，直接选用原模型即可。</li>
+<li>点击发送框右下角的推理程度。Clarity 能识别 <code>gpt-6.3-astra</code>、<code>6.3a</code> 和 <code>relay/gpt-6.3a</code> 等写法，发送请求时仍使用你填写的 ID。服务商明确标为不支持的能力会受限。</li>
+<li>根据任务选择「持续」或「Fast」。两项可以独立设置，服务商同时支持时也能一起使用。</li>
+</ol>
+<div class="grid">
+<article><h3>持续推理</h3><p>适合需要多步分析、反复编辑的工作。开启后使用同一服务地址下的 Responses 接口，申请最长 24 小时的推理期限。实际时长由任务和服务商决定。</p><p>仅支持 Chat Completions 的服务无法执行持续任务。服务端还需要支持持续推理、时钟工具、后台运行和流式响应。</p></article>
+<article><h3>Fast</h3><p>适合希望更快得到回复的任务。Clarity 请求优先处理，仍使用原模型 ID。服务商可能按优先档计费，也可能按普通档处理。</p><p>多种模型都可以支持 Fast。看到闪电图标，无法据此判断模型是哪一代。</p></article>
+</div>
+</section>
+<section>
+<h2>中转站改了模型名称，怎样判断？</h2>
+<p>在「模型配置 → API / 兼容服务」的模型 ID 下展开「检测模型能力」，点击「检测持续模式」或「检测 Fast」。每次手动检测只发送一条简短测试，不附带聊天或项目内容，可能计费。</p>
+<div class="grid">
+<article><h3>持续模式的回执</h3><p>返回持续推理期限和时钟调用，说明本次请求收到了两项对应记录。只返回期限时，仍需确认时钟和后台任务能否正常工作。</p></article>
+<article><h3>Fast 的回执</h3><p>返回优先档，说明服务商报告本次请求按优先档处理。返回普通档或没有提供档位信息时，不能确认已加速。</p></article>
+</div>
+<p class="note meta">如果服务商把 6.2 标为 6.3，客户端无法仅凭名称、HTTP 200 或模型的自述鉴定真实型号。检测结果会列出接口返回的型号和能力证据，供你比较。短测试也不能保证长期运行稳定。</p>
+<div class="links"><a href="https://developers.openai.com/api/docs/guides/persistent-reasoning">OpenAI 持续推理文档</a><a href="https://developers.openai.com/api/docs/guides/fast-mode">OpenAI Fast 文档</a></div>
+</section>
+<section id="update">
+<h2>旧版用户从设置更新</h2>
+<p>进入「设置 → 检查更新」，选择「下载更新」。保存手头工作后点击「重启安装」并确认。安装器会显示文件校验、安装和复核进度，完成后重新打开 Clarity。</p>
+<div class="grid">
+<article><h3>已安装 0.6.0 · 约 12.1 MB</h3><p>基准清单匹配时自动下载增量包，沿用本机的账号运行组件和音视频库。首次从 0.6.0 升级时，原程序退出到新进度窗口出现之间仍可能短暂等待。</p></article>
+<article><h3>首次安装 · 约 471.9 MB</h3><p>下载上方完整包。其他受支持的旧版本或基准清单不匹配时也会选用完整包。附件名带 <code>_from_</code> 的文件仅适用于指定版本的增量更新。</p></article>
+</div>
+<p class="meta">适用于 Windows 10 2004 及以上或 Windows 11 x64。应用内更新清单已签名。安装程序暂未附 Windows 发行者签名，可核对 <a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/SHA256SUMS.txt">SHA-256 校验值</a>。</p>
+</section>
+</main>
+<footer class="links"><span>Clarity 0.6.1 · 2026 年 12 月 15 日</span><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题</a></footer>
+</body>
+</html>

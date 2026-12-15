@@ -1,16 +1,24 @@
 <div align="center">
 
-# Clarity 0.6.0
+# Clarity 0.6.1
 
 **在 Windows 上，和智能体一起整理数据、修改报告、制作 PPT，也能从零开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.0)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.1)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
 
 [![Clarity 0.6.0 原稿编辑。对话和 PPT 并排，右边是四区销售复盘第 3 页。](assets/0.6.0/highlights/hero.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 </div>
 
-## 0.6.0 有哪些新变化？
+## 0.6.1 更新了什么？
+
+**兼容 API 也能使用持续推理和 Fast。** 保存服务商给出的模型 ID，在发送框打开「推理程度」。Clarity 会识别 GPT-6.3 Astra、6.3a 等常见写法，也会读取服务商声明的能力。接口使用自定义名称时，可在「模型配置」里单独检测两项能力。每次手动检测发送一次简短请求，可能计费。回执不能证明上游真实型号。
+
+**更新时能看到进度。** 匹配的 0.6.0 可自动下载约 12.1 MB 的增量包，安装器会显示校验和替换进度。新用户直接下载完整安装包。
+
+[查看设置步骤、能力检测示例和更新说明 →](https://lixi210.github.io/Clarity-Release/updates/0.6.1/)
+
+## 在 Clarity 里可以做什么？
 
 | 你想做什么 | 在 Clarity 里这样做 |
 |---|---|
@@ -59,7 +67,7 @@ Clarity 是独立开发的客户端。账号权限、工作空间策略和模型
 
 ![同一推理菜单的两种状态，左图开启 Fast，右图选择持续模式，均为示例配置](assets/0.6.0/highlights/modes.png)
 
-点击发送框右下角的**推理程度**。六档推理仍然可选。支持 Fast 的 ChatGPT 模型可打开闪电开关，请求更快生成，可能消耗更多额度。「持续」是单独的推理选项，适合需要多步分析和编辑的任务。实际可用选项取决于模型和接入方式。
+点击发送框右下角的**推理程度**。六档推理仍然可选。支持 Fast 的 ChatGPT 或 API 模型可打开闪电开关，请求优先处理，可能消耗更多额度或产生额外费用。「持续」是单独的推理选项，适合需要多步分析和编辑的任务。实际可用选项取决于模型和接入方式。
 
 ### 也可以把录音和视频交给智能体
 
@@ -106,8 +114,8 @@ Clarity 是独立开发的客户端。账号权限、工作空间策略和模型
 
 适用于 Windows 10 2004 及以上或 Windows 11，x64。
 
-- **首次安装**　只需下载 [Clarity_0.6.0_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity_0.6.0_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/SHA256SUMS.txt) 核对文件。
-- **已有安装版**　在「设置 → 检查更新」下载，退出后替换，重新启动生效。
+- **首次安装**　只需下载 [Clarity_0.6.1_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/Clarity_0.6.1_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.1/SHA256SUMS.txt) 核对文件。
+- **已有安装版**　在「设置 → 检查更新」下载，选择「重启安装」。程序自动选择增量或完整包。首次从 0.6.0 升级时，退出到进度窗口出现之间仍可能短暂等待。
 - **遇到问题**　在设置底部导出诊断日志，分享前先检查并隐去个人信息。
 
 本软件使用 [FFmpeg](https://ffmpeg.org/legal.html) 共享库，按 LGPL v3 或更高版本提供。[第三方组件说明](docs/THIRD_PARTY_NOTICES.md) · [媒体依赖的对应源码与构建资料](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip)
