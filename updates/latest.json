@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.2",
-  "published_at": "2026-12-15T14:11:29Z",
-  "notes": "修复部分兼容 API 持续推理报错、任务续作与工具状态异常。减少重复上下文，改进缓存统计、本地成果打开和单项删除。",
+  "version": "0.6.3",
+  "published_at": "2026-12-18T08:53:19Z",
+  "notes": "修复持续推理提前结束、任务恢复和账号占用误报。新增额度重置与切换规则、任务栏状态提醒，改进小窗布局和文件对比。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_Setup_x64.exe",
-    "size": 468244087,
-    "sha256": "1458928cdaad3a2548a6e0bfd9f85b5458030d7e514181b470801652445cb761"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_Setup_x64.exe",
+    "size": 468431100,
+    "sha256": "2d9840bc78872fabb8d97acfe4afcbbbf4ad859ee41c9929a9d77806e4472b1f"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "AxxrkqPb0zTHpI8/Kfh8BKqf/TAvr8QhN7gcEs1kCj9EhozaQQL/kbFFZ8v/8Pio7gWIvbK9IoxBrZGpWUyrBw=="
+    "value": "aGAwGlxQ+3cYZ0IYGMYkG9n12mX27CqxBKcMquFpoxKX368S9t1pz4bbTbx2lasgqFaoYEuefF6o7V7j5ghECQ=="
   }
 }

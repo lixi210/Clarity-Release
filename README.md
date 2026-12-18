@@ -1,22 +1,23 @@
 <div align="center">
 
-# Clarity 0.6.2
+# Clarity 0.6.3
 
 **在 Windows 上，和智能体一起整理数据、修改报告、制作 PPT，也能从零开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.2)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.3)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
 
 [![Clarity 0.6.0 原稿编辑。对话和 PPT 并排，右边是四区销售复盘第 3 页。](assets/0.6.0/highlights/hero.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 </div>
 
-## 0.6.2 修复与改进
+## 0.6.3 修复与改进
 
-- 修复部分兼容 API 开启持续推理时报错，Fast 检测可区分实际档位和未返回档位。
-- 修复任务暂停、补充要求和继续时的进度异常，减少重复发送的文件内容。
-- 改善上下文和缓存读数，修复聊天切换、看板显示及单份 PPT 回收问题。
+- 修复持续模式把中途回复当成最终答案、重启后部分排队任务无法恢复的问题。
+- 账号卡片显示可用重置次数。可分别设置额度重置和账号切换条件，自动重置默认关闭。
+- 合并模型和推理面板，改进 Fast 检测、上下文用量和缓存读数。
+- 新增后台任务栏提醒，改善小窗发送区、聊天隔离和文件改动对比。
 
-[查看本次更新说明 →](https://lixi210.github.io/Clarity-Release/updates/0.6.2/)
+[查看本次更新说明 →](https://lixi210.github.io/Clarity-Release/updates/0.6.3/)
 
 ## 在 Clarity 里可以做什么？
 
@@ -114,8 +115,8 @@ Clarity 是独立开发的客户端。账号权限、工作空间策略和模型
 
 适用于 Windows 10 2004 及以上或 Windows 11，x64。
 
-- **首次安装**　只需下载 [Clarity_0.6.2_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/Clarity_0.6.2_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.2/SHA256SUMS.txt) 核对文件。
-- **已有安装版**　在「设置 → 检查更新」下载，选择「重启安装」。程序会为匹配的 0.6.1 自动选择增量包，其他版本使用完整包。
+- **首次安装**　只需下载 [Clarity_0.6.3_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/SHA256SUMS.txt) 核对文件。
+- **已有安装版**　在「设置 → 检查更新」下载，选择「重启安装」。程序会为匹配的 0.6.2 自动选择增量包，其他版本使用完整包。
 - **遇到问题**　在设置底部导出诊断日志，分享前先检查并隐去个人信息。
 
 本软件使用 [FFmpeg](https://ffmpeg.org/legal.html) 共享库，按 LGPL v3 或更高版本提供。[第三方组件说明](docs/THIRD_PARTY_NOTICES.md) · [媒体依赖的对应源码与构建资料](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip)
