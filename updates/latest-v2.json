@@ -3,29 +3,29 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.3",
-  "published_at": "2026-12-18T08:53:19Z",
-  "notes": "修复持续推理提前结束、任务恢复和账号占用误报。新增额度重置与切换规则、任务栏状态提醒，改进小窗布局和文件对比。",
+  "version": "0.6.4",
+  "published_at": "2026-12-19T14:30:13Z",
+  "notes": "子 Agent 支持独立查看和定向补充要求。表格文本可直接导入工作表，优化图表筛选与空闲刷新。修复追加消息遗漏、重复读取、同名模型切换提示和账号卡片错位。设置新增更新红点。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_Setup_x64.exe",
-    "size": 468431100,
-    "sha256": "2d9840bc78872fabb8d97acfe4afcbbbf4ad859ee41c9929a9d77806e4472b1f"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.4/Clarity_0.6.4_Setup_x64.exe",
+    "size": 472007114,
+    "sha256": "b4ee3735b76f737ab31c55f140bc9922a3baae32f26ca5fa791a30d2c1f02463"
   },
-  "release_manifest_sha256": "7d7ece9e224a766e136ed3c5e3692079dbb866964216761568eba4ff1df0c4eb",
+  "release_manifest_sha256": "78a756a7deeb2744a43812080c3a515e208ec64bb98bc4eca5471bb51b9cafd2",
   "incrementals": [
     {
-      "base_version": "0.6.2",
-      "base_manifest_sha256": "4676c9207bada2dc5db393a737bbba84b6aca127a734324697eb8673880d2956",
+      "base_version": "0.6.3",
+      "base_manifest_sha256": "7d7ece9e224a766e136ed3c5e3692079dbb866964216761568eba4ff1df0c4eb",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_from_0.6.2_4676c9207bada2dc5db393a737bbba84b6aca127a734324697eb8673880d2956_Setup_x64.exe",
-        "size": 12382366,
-        "sha256": "f64ab8a29eca8375b4eea134e3cdcb6fff18e5582747f912be43eea1e25fca6c"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.4/Clarity_0.6.4_from_0.6.3_7d7ece9e224a766e136ed3c5e3692079dbb866964216761568eba4ff1df0c4eb_Setup_x64.exe",
+        "size": 12552176,
+        "sha256": "3e3edcd3b37347aa74e0fd426263c7e0c1b449086cc11ebdd669ad4f752271fb"
       }
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "dkESVTSpepqHihXfBZNmacaPSAbOBuuVCgDUX/K1VIb8FwsvPUGzxvReMrrsTNJNkWt8G6P5drc89Uk4OCroDQ=="
+    "value": "fsi5/wLNqZtSTFgmOr5Ytke1ji2uUuuprONKrSHfXL5A41mEzHglhe1/zMQV6+zCKdmeB5jrdmvJT1MqR9+oCQ=="
   }
 }

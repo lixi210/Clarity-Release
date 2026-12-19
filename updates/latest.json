@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.3",
-  "published_at": "2026-12-18T08:53:19Z",
-  "notes": "修复持续推理提前结束、任务恢复和账号占用误报。新增额度重置与切换规则、任务栏状态提醒，改进小窗布局和文件对比。",
+  "version": "0.6.4",
+  "published_at": "2026-12-19T14:30:13Z",
+  "notes": "子 Agent 支持独立查看和定向补充要求。表格文本可直接导入工作表，优化图表筛选与空闲刷新。修复追加消息遗漏、重复读取、同名模型切换提示和账号卡片错位。设置新增更新红点。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.3/Clarity_0.6.3_Setup_x64.exe",
-    "size": 468431100,
-    "sha256": "2d9840bc78872fabb8d97acfe4afcbbbf4ad859ee41c9929a9d77806e4472b1f"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.4/Clarity_0.6.4_Setup_x64.exe",
+    "size": 472007114,
+    "sha256": "b4ee3735b76f737ab31c55f140bc9922a3baae32f26ca5fa791a30d2c1f02463"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "aGAwGlxQ+3cYZ0IYGMYkG9n12mX27CqxBKcMquFpoxKX368S9t1pz4bbTbx2lasgqFaoYEuefF6o7V7j5ghECQ=="
+    "value": "mH0gNlsc6LKOZ4z5u5H+bLFGR6q/qhMLrmt2Ta6uPYOwpxv9ynrKO8V0fF/yve6lwb98yDup2rV39mrmrCySDA=="
   }
 }
