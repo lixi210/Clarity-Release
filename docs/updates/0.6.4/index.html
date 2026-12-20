@@ -1,69 +1,8 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="Clarity 0.6.4 子 Agent、工作表导入与 Windows 更新指南。">
-<title>Clarity 0.6.4 · 子 Agent 协作、表格导入与任务恢复</title>
-<link rel="icon" href="../../mark.svg" type="image/svg+xml">
-<style>
-*{box-sizing:border-box}
-body{margin:0;color:#172e2b;background:#f7f9f7;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
-a{color:#116b5d;text-underline-offset:4px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid #efaa46;outline-offset:5px}
-main,nav,footer{width:min(980px,90%);margin:auto}
-nav,.brand,.links{display:flex;align-items:center;gap:14px}
-nav,footer{justify-content:space-between;padding:24px 0}
-.brand{font-weight:760;color:inherit;text-decoration:none;font-size:21px;gap:9px}
-.links{flex-wrap:wrap;gap:12px 22px;font-size:14px}
-header{background:radial-gradient(ellipse at 100% -15%,#276358,transparent 67%),#102725;color:#f9fffc;border-radius:24px;padding:clamp(24px,6vw,60px);overflow-wrap:anywhere}
-.eyebrow{font:600 13px/1.7 ui-monospace,monospace;letter-spacing:.09em;color:#89dac8}
-h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(29px,5vw,51px);margin:.42em 0}
-h2{font-size:clamp(23px,3vw,32px)}
-h3{font-size:19px}
-p{margin:0 0 1em}
-header p{color:#d4e6e0;font-size:17px;max-width:38em}
-header a{color:#e2fffa}
-.download{display:inline-block;text-decoration:none;background:#99e2d1;color:#072b25;padding:12px 20px;border-radius:10px;font-weight:700}
-.download:hover{background:#bcf3e7}
-section{padding:36px 0;border-bottom:1px solid #d5e1dc}
-main,nav,footer{max-width:820px}section p:last-child{margin-bottom:0}footer{display:flex;flex-wrap:wrap;gap:1rem}section p{max-width:43em}section strong{font-size:14px;color:#176957}footer a{overflow-wrap:anywhere} @media(max-width:520px){section{padding:26px 0}body{font-size:15px}}</style>
-</head>
-<body>
-<nav aria-label="站点导航"><a class="brand" href="../../">Clarity</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.4">GitHub 发行页</a></nav>
-<main><header><div class="eyebrow">WINDOWS X64 · 0.6.4</div>
-<h1>Clarity 0.6.4 更新说明</h1>
-<p>和不同的子 Agent 单独沟通，把文本里的表格拖进工作台，直接从数据开始做图。这次还修复了运行中补充要求可能遗漏、恢复后重复读取和账号卡片错位等问题。</p>
-<a class="download" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.4/Clarity_0.6.4_Setup_x64.exe">下载 Windows x64 完整包</a>
-</header>
-<section><strong>01 / 05</strong><h2>点开成员，直接补充要求</h2>
-<p>主智能体会根据任务自行决定是否分工。创建子 Agent 后，成员名称和状态会在对话里排成一行。点击名称，就能查看主智能体交代的任务、公开进度、工具记录和回复。</p>
-<p>比如整理一份月报时，你可以单独提醒负责核对数据的成员「退货单要剔除」。成员仍在运行时可以直接接收消息。成员已经结束时，可以把补充要求放回主对话的草稿，再决定是否发送。</p>
-<p>连续工具记录合并到可展开的一组里。展开后可以查看每次操作、失败原因和上下文压缩信息。正文、代码块、成员回复和文档预览都能直接复制。</p>
-</section>
-<section><strong>02 / 05</strong><h2>把表格拖进来，接着做图</h2>
-<p>试着拖入一个用制表符隔开的 TXT 订单文件。Clarity 识别出表头和数据列后，会把它打开为可编辑工作表。像 00128 这样的编号会保留前导零。</p>
-<p>自动识别范围还包括 CSV、TSV、Excel、JSON 行数据、Parquet，以及只包含表格的 Word 或 Markdown 文档。自动导入工作簿时跳过空白页。普通文章和图文混排文档仍按报告处理。</p>
-<p>从工作表进入图表设计，选择推荐图表，再保存到看板。修改单元格后预览随数据更新。连续输入筛选条件时减少重复计算，工作台空闲时也会减少重复读取。</p>
-<p>预览期间切到其他标签，回来后仍能看到这次的结果。如果预览失败，可以查看原因并点「重试预览」，切换标签不会重复发出请求。</p>
-</section>
-<section><strong>03 / 05</strong><h2>任务中途有新要求，继续时不丢进度</h2>
-<p>修复持续任务执行工具时，后续补充的消息可能混在工具返回值中被忽略的问题。恢复后会核对文件状态，减少对未变化内容的重复读取。</p>
-<p>多条独立命令、查询或读取可以一次提交，每一项分别核对权限，同批内相同的操作和参数只执行一次。模型可以根据任务依赖选择分批执行。</p>
-<p>账号重新启用后，会向模型说明当前工具授权。网络连接、文件权限和子 Agent 的只读范围分别处理，减少把单个操作受限误判为整个会话只读的情况。</p>
-</section>
-<section><strong>04 / 05</strong><h2>账号状态和窗口提示更清楚</h2>
-<p>修复连接状态不同的账号卡片上下错位、切换成功后偶尔仍显示旧选择的问题。账号交接单独记录，模型名称没变时不再提示切换到同名模型。</p>
-<p>改进启动、打开文件、定位成果和日志时的前台显示。Windows 限制前台切换时，留意任务栏提示。</p>
-<p>运行中点关闭按钮，安装版会收起到托盘。托盘不可用时，有任务运行会最小化窗口。选择退出或关闭系统仍会结束程序。</p>
-</section>
-<section><strong>05 / 05</strong><h2>怎样升级</h2>
-<p>已有安装版请进入「设置 → 检查更新」，下载后选择「重启安装」。与原版 0.6.3 匹配的安装自动使用增量包，其他版本使用完整包。首次安装请使用页面上方的完整包。</p>
-<p>升级到 0.6.4 后，未来有新版可用时，设置齿轮会显示红点。打开设置后，在「检查更新」处查看版本和说明，再自行选择是否下载。</p>
-<p>应用内更新清单已签名。安装程序尚未附 Windows 发行者签名，可用下方的 SHA-256 校验文件核对下载内容。</p>
-</section>
-</main>
-<footer><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.4/SHA256SUMS.txt">SHA-256 校验文件</a><a href="../0.6.3/">上一版说明</a><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题</a></footer>
-</body></html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clarity 0.6.7 · 合并更新说明</title>
+<link rel="canonical" href="https://lixi210.github.io/Clarity-Release/updates/0.6.7/">
+<meta http-equiv="refresh" content="0; url=../0.6.7/">
+</head><body><p>本次改动已合并到 <a href="../0.6.7/">Clarity 0.6.7 更新说明</a>。</p></body></html>

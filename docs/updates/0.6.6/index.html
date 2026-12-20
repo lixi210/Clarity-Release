@@ -1,82 +1,8 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
+<html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Clarity 0.6.6 修复长任务继续时的中断、压缩后重复输入和推理选项恢复。提供 Windows 全量包与 0.6.5 增量更新。">
-<title>Clarity 0.6.6 · 从原对话继续长任务</title>
-<link rel="icon" href="../../mark.svg" type="image/svg+xml">
-<style>
-:root{--bg:#f6f8f6;--ink:#142f2e;--sub:#546a67;--muted:#e6f0ec;--paper:#fff;--accent:#006b5c;--line:#d6e3dd;--dark:#122c2c;--mint:#a4ebd6;color-scheme:light dark}
-*{box-sizing:border-box}html{scroll-padding:24px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}::selection{background:#a4ebd6;color:#122c2c}a{color:var(--accent);text-underline-offset:.24em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}p,h1,h2,h3,ul,ol,blockquote{margin:0}p{color:var(--sub)}h1,h2,h3{line-height:1.32;letter-spacing:-.025em;text-wrap:balance}h2{font-size:clamp(24px,3vw,34px);margin:.38em 0 .58em}h3{font-size:18px}main,nav,footer{width:min(1016px,calc(100% - 48px));margin-inline:auto}nav,footer,.links,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}nav,footer{justify-content:space-between;padding:23px 0;font-size:14px}nav a,.links a,.brand{font-weight:600;text-decoration:none}.brand{font-size:21px;color:var(--ink);gap:9px;letter-spacing:-.04em}.brand img{width:31px;height:31px}nav a:hover,.links a:hover{text-decoration:underline}
-header{position:relative;isolation:isolate;background:var(--dark);color:#f6fcfa;padding:clamp(28px,6vw,72px);border-radius:24px;overflow:hidden}header:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 97% 10%,#2d66604f,transparent 56%)}header p{color:#c2d9d2;max-width:36em;font-size:17px}header .eyebrow{color:var(--mint)}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--accent)}h1{font-size:clamp(34px,5.5vw,58px);margin:16px 0}.lead{font-size:clamp(21px,3vw,32px);line-height:1.35;font-weight:650;color:#e5fff7;margin-bottom:18px}.links{margin-top:28px}.links a{color:#e8fffa}.links a.download{background:var(--mint);color:#103931;padding:11px 21px;border-radius:11px}.links a.download:hover{text-decoration:none;background:#c5f8ea}.jumpto{font-size:14px}
-section{padding:50px 20px;border-bottom:1px solid var(--line)}section:last-child{border:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,48px);align-items:center}section>*{min-width:0}blockquote{border-radius:16px;background:var(--paper);border:1px solid var(--line);padding:24px;font-size:16px;box-shadow:0 9px 26px #0c302906}blockquote p{color:var(--ink)}.tag{display:inline-block;color:var(--accent);font-size:13px;font-weight:650;border-radius:6px;background:var(--muted);padding:4px 10px;margin-bottom:14px}.small{font-size:14px;color:var(--sub)}blockquote .small{margin-top:15px;border-top:1px solid var(--line);padding-top:14px}
-table{width:100%;border-spacing:0;line-height:1.55;margin:22px 0 16px;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--paper);font-size:15px}th,td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:right}thead th{font-size:14px;color:var(--sub);background:var(--muted)}th:first-child{text-align:left}tbody th{font-weight:550}td{white-space:nowrap}td:last-child{color:var(--accent);font-weight:750}tr:last-child>*{border-bottom:0}thead tr:last-child>*{border-bottom:1px solid var(--line)}th span{display:block;color:var(--sub);font-size:13px;font-weight:400}
-ul{list-style:none;padding:0;display:grid;gap:22px 36px;grid-template-columns:1fr 1fr;margin-top:23px}li{position:relative;padding-left:18px}li:before{content:"";position:absolute;left:0;top:.53em;width:7px;height:7px;border-radius:100%;background:var(--accent)}li p{margin-top:6px;font-size:15px}#download{background:var(--muted);border-radius:20px;padding:clamp(24px,4vw,42px);margin:32px 0}#download p+p{margin-top:10px}#download a{font-weight:650}footer{border-top:1px solid var(--line);padding-bottom:40px}
-@media(prefers-color-scheme:dark){:root{--ink:#eaf6f2;--bg:#101b1b;--sub:#b0c5c0;--muted:#223834;--paper:#192929;--line:#36504c;--accent:#92dfcd;--dark:#183431}}
-@media(max-width:740px){main,nav,footer{width:calc(100% - 32px)}section{padding:34px 4px}.split,ul{grid-template-columns:1fr;gap:20px}nav,footer{gap:10px 14px;padding-block:16px}.brand{margin-right:auto}.links{gap:16px}header{border-radius:16px}header p{font-size:15px}th,td{padding:12px 9px;font-size:14px}th span{font-size:12px}}
-@media(max-width:440px){body{font-size:15px}.brand{font-size:18px}.brand img{width:26px;height:26px}nav{font-size:13px}header,blockquote{padding:22px 18px}.links{display:grid;gap:14px;text-align:center}.links a.download{padding-inline:12px}.eyebrow{font-size:12px}.lead{font-size:20px}table{border-radius:12px}th,td,thead th{font-size:13px;padding:12px 6px}td:last-child{padding-right:9px}tbody th{padding-left:10px}#download{padding:22px 16px}.small{font-size:13px}}
-p{text-wrap:pretty}nav .brand{margin-right:auto}.sample{display:none}
-@media(min-width:940px){header{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:32px;align-items:center}.sample{display:block;padding:24px 0 24px 28px;border-left:1px solid #ffffff2b}.sample div{font-size:13px;color:#b4d0ca}.sample strong{display:block;font-size:17px;font-weight:600;margin-bottom:20px}.sample b{display:block;width:100%;height:5px;background:#759593;border-radius:10px;margin:5px 0 14px}.sample .new{background:var(--mint);width:100%}.sample em{font-style:normal;color:var(--mint);font-size:24px;font-weight:650}.sample small{display:block;color:#c3d5ce;font-size:12px}}
-</style>
-</head>
-<body>
-<nav aria-label="站点导航"><a class="brand" href="../../"><img src="../../mark.svg" width="31" height="31" alt="">Clarity</a><a href="../../">在线体验</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.6">GitHub 发行页 ↗</a></nav>
-<main>
-
-<header>
-<div>
-<p class="eyebrow">版本更新　/　2026.12.20</p>
-<h1>Clarity 0.6.6</h1>
-<p class="lead">长任务中断后，从原对话接着做</p>
-<p>修复了部分长对话点击「继续」后仍立即中断的问题。模型压缩上下文后，Clarity 也会减少重复提交旧文字和图片。</p>
-<div class="links"><a class="download" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.6/Clarity_0.6.6_Setup_x64.exe">下载 Windows x64 ↓</a><a class="jumpto" href="#download">从 0.6.5 更新</a><a class="jumpto" href="#performance">查看验证方法</a></div>
-</div>
-<aside class="sample" aria-label="升级指引">
-<div>已经安装 0.6.5？</div><strong>设置 → 检查更新</strong>
-<div>重启安装后</div><div><em>回原聊天继续</em></div>
-<small>保留聊天和项目文件</small>
-</aside>
-</header>
-<section class="split" aria-labelledby="resume">
-<div>
-<p class="eyebrow">01　/　恢复任务</p>
-<h2 id="resume">为什么只补了一句话，也会超限？</h2>
-<p>恢复长任务时，Clarity 有时需要把此前的工具结果、文件内容和对话重新交给模型。即使还有上下文空间，这一批文字也可能超过账号运行时的单次输入限制。</p>
-<p>新版会先按顺序载入较早的记录，再提交当前要求。对于明确没有启动的请求，Clarity 不再反复等待停止确认。仍在运行或状态不明的请求会继续核实，避免重复操作。</p>
-</div>
-<blockquote>
-<span class="tag">遇到过这个提示？</span>
-<p>「原账号模型请求的停止状态尚未确认」</p>
-<p class="small">更新后回到原聊天，确认账号和推理选项，再点一次「继续」。无需删除聊天或重建项目。若出现真实的额度或网络提示，请按提示处理。</p>
-</blockquote>
-</section>
-<section id="performance" aria-labelledby="bench">
-<p class="eyebrow">02　/　上下文</p>
-<h2 id="bench">保留原记录，减少重复输入</h2>
-<ul>
-<li><strong>模型压缩后</strong><p>同一线程内，先核对已经发送的记录。前面的内容没变时，只补交新的对话、工具结果和必要说明，避免把旧图片重新送回去。</p></li>
-<li><strong>从断点恢复时</strong><p>逐页核对已读过的本次任务历史。确认内容与原记录一致后，用位置和长度代替重复正文。新回执、引用的其他聊天和无法核实的内容仍保留。</p></li>
-</ul>
-<p class="small">使用随包运行时与本机模拟服务，验证了超过 100 万字符、包含 28 张图片的长输入。分别检查持续、Ultra 和默认档位，核对最新要求的次数和顺序。模拟测试不代表实际费用、速度或服务商接受的上下文上限。</p>
-</section>
-<section aria-labelledby="settings">
-<p class="eyebrow">03　/　聊天设置</p><h2 id="settings">按当前选择继续</h2>
-<ul>
-<li><strong>推理档位</strong><p>继续前先应用聊天里刚选的档位，修复旧任务设置覆盖新选择的问题。</p></li>
-<li><strong>上下文容量</strong><p>手动选择后，Clarity 按当前聊天的设置安排输入。选择「默认」时跟随模型。服务端仍有独立限制，可能提前压缩。</p></li>
-<li><strong>简短消息</strong><p>工作区规则与用户输入分开传递，减少新聊天只发一个标点就收到一大段无关说明的情况。</p></li>
-<li><strong>用量记录</strong><p>区分本地估算、未发出的请求和服务端回报的输入用量。上下文容量按 token 计，单次输入的字符数限制另算。</p></li>
-</ul>
-</section>
-<section id="download" aria-labelledby="get">
-<p class="eyebrow">04　/　Windows x64</p><h2 id="get">选择更新方式</h2>
-<p><strong>已安装 0.6.5</strong>　打开「设置 → 检查更新」，下载后选择「重启安装」。版本清单匹配时会自动使用<a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.6/Clarity_0.6.6_from_0.6.5_5df7dfe74329e95c11cded7fa69aa246960edcf4b4a9c9ac4a92f9c630ba9dad_Setup_x64.exe">增量包（12.7 MB）</a>，无需再下载全量包。</p>
-<p><strong>首次安装或使用其他版本</strong>　下载<a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.6/Clarity_0.6.6_Setup_x64.exe">全量安装包（472.2 MB）</a>。适用于 Windows 10 2004 及以上版本或 Windows 11 的 x64 设备。</p>
-<p class="small">应用内更新会验证更新清单和文件。安装程序尚无 Windows 发行者签名。手动下载后可用 <a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.6/SHA256SUMS.txt">SHA256SUMS.txt</a> 核对文件。</p>
-</section>
-</main>
-<footer><span class="small">Clarity 0.6.6　·　Windows 0.6.6.0</span><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题 ↗</a></footer>
-</body>
-</html>
+<title>Clarity 0.6.7 · 合并更新说明</title>
+<link rel="canonical" href="https://lixi210.github.io/Clarity-Release/updates/0.6.7/">
+<meta http-equiv="refresh" content="0; url=../0.6.7/">
+</head><body><p>本次改动已合并到 <a href="../0.6.7/">Clarity 0.6.7 更新说明</a>。</p></body></html>

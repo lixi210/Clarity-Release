@@ -6,18 +6,18 @@
 
 [**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.7)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
 
-[![Clarity 0.6.0 原稿编辑。对话和 PPT 并排，右边是四区销售复盘第 3 页。](assets/0.6.0/highlights/hero.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
+[![Clarity 原稿编辑示例。对话和 PPT 并排，右边是四区销售复盘第 3 页。](assets/0.6.0/highlights/hero.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 </div>
 
 ## 0.6.7 更新内容
 
-- **换号续作。** 保留当前任务要求和近期进度，较早的工具记录和画面按需查回，减少重复输入。
-- **用量显示。** 修复空白统计导致读数突然归零、上一轮数据迟到后覆盖当前读数的问题。
-- **长任务恢复。** 修复中断后反复等待停止确认、恢复时推理档位被覆盖的问题。压缩后减少重复发送文字和图片。
-- **协作和工作台。** 改进子 Agent 对话、历史成果引用、表格自动导入、大表翻页和文稿编辑。
+- **在新聊天里修改上次的成果**　打开聊天标题旁的菜单，点目标对话旁的「引用」。只想改一份文件，也可以直接说出文件名。
+- **直接和子 Agent 对话**　点成员名称查看分工和操作结果，工作中也能追加要求。批量工具记录可以展开查看，回复、代码和文档预览支持一键复制。
+- **长任务接着做**　切换账号或工作空间后保留当前进度，较早的工具结果按需查回。修复中断后反复等待、推理档位被覆盖和用量突然归零的问题。
+- **大表和长聊天打开更快**　表格文件拖进工作台即可识别。长聊天先显示最近的消息，文件对比按需加载。优化图表预览、报告统计和 PPT 保存。
 
-[查看完整更新说明 →](https://lixi210.github.io/Clarity-Release/updates/0.6.7/)
+[查看改动与实测数据 →](https://lixi210.github.io/Clarity-Release/updates/0.6.7/)　·　[体验数据工作台](https://lixi210.github.io/Clarity-Release/?demo=data)　·　[试用 PPT 编辑器](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 ## 在 Clarity 里可以做什么？
 
