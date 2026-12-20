@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Clarity 0.6.5 更新说明。直接引用同项目的历史聊天与文件，了解长聊天、大表格和子 Agent 提速实测，下载 Windows x64 版本。">
+<title>Clarity 0.6.5 更新说明 · 让新对话接得上旧工作</title>
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f6f8f6;--ink:#142f2e;--sub:#546a67;--muted:#e6f0ec;--paper:#fff;--accent:#006b5c;--line:#d6e3dd;--dark:#122c2c;--mint:#a4ebd6;color-scheme:light dark}
+*{box-sizing:border-box}html{scroll-padding:24px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}::selection{background:#a4ebd6;color:#122c2c}a{color:var(--accent);text-underline-offset:.24em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}p,h1,h2,h3,ul,ol,blockquote{margin:0}p{color:var(--sub)}h1,h2,h3{line-height:1.32;letter-spacing:-.025em;text-wrap:balance}h2{font-size:clamp(24px,3vw,34px);margin:.38em 0 .58em}h3{font-size:18px}main,nav,footer{width:min(1016px,calc(100% - 48px));margin-inline:auto}nav,footer,.links,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}nav,footer{justify-content:space-between;padding:23px 0;font-size:14px}nav a,.links a,.brand{font-weight:600;text-decoration:none}.brand{font-size:21px;color:var(--ink);gap:9px;letter-spacing:-.04em}.brand img{width:31px;height:31px}nav a:hover,.links a:hover{text-decoration:underline}
+header{position:relative;isolation:isolate;background:var(--dark);color:#f6fcfa;padding:clamp(28px,6vw,72px);border-radius:24px;overflow:hidden}header:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 97% 10%,#2d66604f,transparent 56%)}header p{color:#c2d9d2;max-width:36em;font-size:17px}header .eyebrow{color:var(--mint)}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--accent)}h1{font-size:clamp(34px,5.5vw,58px);margin:16px 0}.lead{font-size:clamp(21px,3vw,32px);line-height:1.35;font-weight:650;color:#e5fff7;margin-bottom:18px}.links{margin-top:28px}.links a{color:#e8fffa}.links a.download{background:var(--mint);color:#103931;padding:11px 21px;border-radius:11px}.links a.download:hover{text-decoration:none;background:#c5f8ea}.jumpto{font-size:14px}
+section{padding:50px 20px;border-bottom:1px solid var(--line)}section:last-child{border:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,48px);align-items:center}section>*{min-width:0}blockquote{border-radius:16px;background:var(--paper);border:1px solid var(--line);padding:24px;font-size:16px;box-shadow:0 9px 26px #0c302906}blockquote p{color:var(--ink)}.tag{display:inline-block;color:var(--accent);font-size:13px;font-weight:650;border-radius:6px;background:var(--muted);padding:4px 10px;margin-bottom:14px}.small{font-size:14px;color:var(--sub)}blockquote .small{margin-top:15px;border-top:1px solid var(--line);padding-top:14px}
+table{width:100%;border-spacing:0;line-height:1.55;margin:22px 0 16px;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--paper);font-size:15px}th,td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:right}thead th{font-size:14px;color:var(--sub);background:var(--muted)}th:first-child{text-align:left}tbody th{font-weight:550}td{white-space:nowrap}td:last-child{color:var(--accent);font-weight:750}tr:last-child>*{border-bottom:0}thead tr:last-child>*{border-bottom:1px solid var(--line)}th span{display:block;color:var(--sub);font-size:13px;font-weight:400}
+ul{list-style:none;padding:0;display:grid;gap:22px 36px;grid-template-columns:1fr 1fr;margin-top:23px}li{position:relative;padding-left:18px}li:before{content:"";position:absolute;left:0;top:.53em;width:7px;height:7px;border-radius:100%;background:var(--accent)}li p{margin-top:6px;font-size:15px}#download{background:var(--muted);border-radius:20px;padding:clamp(24px,4vw,42px);margin:32px 0}#download p+p{margin-top:10px}#download a{font-weight:650}footer{border-top:1px solid var(--line);padding-bottom:40px}
+@media(prefers-color-scheme:dark){:root{--ink:#eaf6f2;--bg:#101b1b;--sub:#b0c5c0;--muted:#223834;--paper:#192929;--line:#36504c;--accent:#92dfcd;--dark:#183431}}
+@media(max-width:740px){main,nav,footer{width:calc(100% - 32px)}section{padding:34px 4px}.split,ul{grid-template-columns:1fr;gap:20px}nav,footer{gap:10px 14px;padding-block:16px}.brand{margin-right:auto}.links{gap:16px}header{border-radius:16px}header p{font-size:15px}th,td{padding:12px 9px;font-size:14px}th span{font-size:12px}}
+@media(max-width:440px){body{font-size:15px}.brand{font-size:18px}.brand img{width:26px;height:26px}nav{font-size:13px}header,blockquote{padding:22px 18px}.links{display:grid;gap:14px;text-align:center}.links a.download{padding-inline:12px}.eyebrow{font-size:12px}.lead{font-size:20px}table{border-radius:12px}th,td,thead th{font-size:13px;padding:12px 6px}td:last-child{padding-right:9px}tbody th{padding-left:10px}#download{padding:22px 16px}.small{font-size:13px}}
+p{text-wrap:pretty}nav .brand{margin-right:auto}.sample{display:none}
+@media(min-width:940px){header{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:32px;align-items:center}.sample{display:block;padding:24px 0 24px 28px;border-left:1px solid #ffffff2b}.sample div{font-size:13px;color:#b4d0ca}.sample strong{display:block;font-size:17px;font-weight:600;margin-bottom:20px}.sample b{display:block;width:100%;height:5px;background:#759593;border-radius:10px;margin:5px 0 14px}.sample .new{background:var(--mint);width:1.55%;min-width:4px}.sample em{font-style:normal;color:var(--mint);font-size:24px;font-weight:650}.sample small{display:block;color:#c3d5ce;font-size:12px}}
+</style>
+</head>
+<body>
+<nav aria-label="站点导航"><a class="brand" href="../../"><img src="../../mark.svg" width="31" height="31" alt="">Clarity</a><a href="../../">在线体验</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.5">GitHub 发行页 ↗</a></nav>
+<main>
+<header>
+<div>
+<p class="eyebrow">版本更新　/　2026.12.20</p>
+<h1>Clarity 0.6.5</h1>
+<p class="lead">在新对话里接着做上次的工作</p>
+<p>选中以前的聊天，或直接说出文件名，就能在同一个项目里继续修改。长聊天打开更快，大表格翻页时也少了等待。</p>
+<div class="links"><a class="download" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.5/Clarity_0.6.5_Setup_x64.exe">下载 Windows x64 ↓</a><a class="jumpto" href="#download">从 0.6.4 更新</a><a class="jumpto" href="#performance">查看性能实测</a></div>
+</div>
+<aside class="sample" aria-label="完整会话读取测试结果">
+<div>本地实测 · 720 条消息</div><strong>读取完整会话</strong>
+<div>优化前　8,009 ms</div><b aria-hidden="true"></b>
+<div>优化后　<em>124 ms</em></div><b class="new" aria-hidden="true"></b>
+<small>同机模拟数据，耗时中位数</small>
+</aside>
+</header>
+<section class="split" aria-labelledby="references">
+<div><p class="eyebrow">01　/　对话引用</p>
+<h2 id="references">选一段对话，或只用一个文件</h2>
+<p>点开聊天标题旁的下拉菜单，在目标对话旁点「引用」。留在当前聊天就能使用原对话的正文和已交付成果。发送前可点 × 取消引用。</p></div>
+<blockquote>
+<div class="tag">只需要旧文件时，可以这样说</div>
+<p>请用之前的《春季销售复盘.html》做一份适合手机看的副本，保留原稿。</p>
+<p class="small">在同一项目中，文件名唯一时可只引用该文件。遇到重名，请从列表指定对话。其他项目和已回收的文件不会随引用开放。</p>
+</blockquote>
+</section>
+<section id="performance" aria-labelledby="bench">
+<p class="eyebrow">02　/　性能实测</p>
+<h2 id="bench">长聊天打开时，少做了哪些工作？</h2>
+<p>先显示最近 40 条，向上滚动加载更早的内容，也可以点「显示全部」。文件对比在展开时才读取。在 720 条消息的测试中，首次打开时的文件审阅请求从 30 次降到 0 次，仍能回看全部历史。</p>
+<table aria-label="同一台电脑上的专项测试，耗时单位为毫秒">
+<thead><tr><th scope="col">测试场景</th><th scope="col">优化前</th><th scope="col">优化后</th></tr></thead>
+<tbody>
+<tr><th scope="row">读取完整会话<span>720 条消息、360 个任务、90 个附件</span></th><td>8,009 ms</td><td>124 ms</td></tr>
+<tr><th scope="row">汇总子 Agent 状态<span>24 个成员、37,200 条记录</span></th><td>2,221 ms</td><td>22.5 ms</td></tr>
+<tr><th scope="row">工作表首屏读取<span>200,001 行</span></th><td>144 ms</td><td>5.4 ms</td></tr>
+<tr><th scope="row">工作表末页读取<span>同一张工作表</span></th><td>160 ms</td><td>3.8 ms</td></tr>
+<tr><th scope="row">查询看板状态<span>看板内容未变化</span></th><td>119 ms</td><td>2.9 ms</td></tr>
+<tr><th scope="row">PPT 渲染期间的其他写入<span>模拟 400 ms 后台渲染</span></th><td>782 ms</td><td>38.9 ms</td></tr>
+</tbody>
+</table>
+<p class="small">同一台电脑、相同模拟数据下的分项耗时中位数。工作表主要改善翻页，首次导入耗时基本持平，约 1.48 秒。实际速度会随设备和数据变化。测试未测量模型生成速度、服务端缓存命中率或额度消耗。</p>
+</section>
+<section aria-labelledby="chat">
+<p class="eyebrow">03　/　聊天和任务</p><h2 id="chat">切换聊天时保留阅读位置</h2>
+<ul>
+<li><h3>更稳的聊天列表</h3><p>修复后台刷新使阅读位置跳动、旧请求返回时收起刚打开的菜单，以及子 Agent 面板偶尔无法点开的问题。</p></li>
+<li><h3>并发任务各自接续</h3><p>批量汇总子 Agent 状态，减少读取完整历史。等待、回复、取消和恢复时核对所属任务，修复 Windows 下同时创建工作目录偶发失败。</p></li>
+<li><h3>账号额度不再被旧读数覆盖</h3><p>处理多个请求先后返回的情况，过滤异常数值。服务没有提供额度时显示未知，避免误读为已经用完。</p></li>
+<li><h3>兼容更多 API 流式返回格式</h3><p>修复跨行事件和带字节顺序标记的响应解析，识别被截断的工具参数，避免迟到的响应影响下一次请求。</p></li>
+</ul></section>
+<section aria-labelledby="work">
+<p class="eyebrow">04　/　工作台和桌面</p><h2 id="work">翻大表、改原稿，减少互相干扰</h2>
+<ul>
+<li><h3>工作表与看板</h3><p>翻页时按需读取数据，改善长整数、前导零和空值的处理。切换数据源后忽略旧查询。看板无变化时，只更新少量状态信息。</p></li>
+<li><h3>报告与 PPT</h3><p>改善移动光标时的字数统计、字体控件与跨稿切换。PPT 在后台根据文稿快照渲染，减少其他保存操作的等待。</p></li>
+<li><h3>文件恢复与导出</h3><p>恢复文件前检查后来的人工修改，防止覆盖新内容。导出时核对实际写入的文件，失败时只撤销本次新建的输出。</p></li>
+<li><h3>桌面通知与更新</h3><p>积压的通知按聊天合并。启动时发现缓存损坏可重新生成。修复重试下载时旧进度干扰当前更新的问题。</p></li>
+</ul></section>
+<section id="download" aria-labelledby="get">
+<p class="eyebrow">05　/　Windows x64</p><h2 id="get">选择更新方式</h2>
+<p><strong>已安装 0.6.4</strong>　打开「设置 → 检查更新」，下载后选择「重启安装」。版本清单匹配时会自动使用<a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.5/Clarity_0.6.5_from_0.6.4_78a756a7deeb2744a43812080c3a515e208ec64bb98bc4eca5471bb51b9cafd2_Setup_x64.exe">增量包（12.7 MB）</a>，无需再下载全量包。</p>
+<p><strong>首次安装或使用其他版本</strong>　下载<a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.5/Clarity_0.6.5_Setup_x64.exe">全量安装包（472.2 MB）</a>。适用于 Windows 10 2004 及以上版本或 Windows 11 的 x64 设备。</p>
+<p class="small">应用内更新会验证更新清单和文件。安装程序尚无 Windows 发行者签名。手动下载后可用 <a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.5/SHA256SUMS.txt">SHA256SUMS.txt</a> 核对文件。</p>
+</section>
+</main>
+<footer><span class="small">Clarity 0.6.5　·　Windows 0.6.5.0</span><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题 ↗</a></footer>
+</body>
+</html>
