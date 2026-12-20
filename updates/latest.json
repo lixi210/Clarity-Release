@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.7",
-  "published_at": "2026-12-20T15:55:39Z",
-  "notes": "减少换号后重复发送的历史记录和图片，修复用量读数突然归零、长任务中断后无法继续和推理档位恢复错误。改进子 Agent 协作、聊天引用和表格导入。",
+  "version": "0.6.8",
+  "published_at": "2026-12-20T17:59:42Z",
+  "notes": "工作中可随时调节上下文容量，下一次请求使用新设置。修复默认窗口误显 32,768、重复汇报进度和工具参数混入回复。换账号后保留任务进度，新聊天可引用旧成果。改进子 Agent 协作、表格导入和长聊天加载。\n",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe",
-    "size": 472117395,
-    "sha256": "2fff3273125d24fe57567ac3946c29068e59b541f9202e6442802136a719d9ef"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.8/Clarity_0.6.8_Setup_x64.exe",
+    "size": 472172178,
+    "sha256": "19612d650f0055cc7136bfd9b66bdd1402205632e90eefa099be0e2b026007f6"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "Gt8WxeClGg31XPI/s+511y5joGXCMAmiVXai0Eh/uXMc6l2io26xf1n9SWfYboNk/ApqoOn+BIC2gt9YtnOrAQ=="
+    "value": "G3lhQCPQFtG1xBTq6kQ76+nMa6YVEC/5/1gz6S1bzX/gpb35sXwZHh5wKbfOM/NO+Z0cqU3U3haf1cZCp0yXAw=="
   }
 }

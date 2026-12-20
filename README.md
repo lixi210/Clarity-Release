@@ -1,23 +1,26 @@
 <div align="center">
 
-# Clarity 0.6.7
+# Clarity 0.6.8
 
 **在 Windows 上，和智能体一起整理数据、修改报告、制作 PPT，也能从零开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.7)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.8/Clarity_0.6.8_Setup_x64.exe)　 ·　 [**打开交互预览**](https://lixi210.github.io/Clarity-Release/)　 ·　 [发行说明](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.8)　 ·　 [反馈问题](https://github.com/lixi210/Clarity-Release/issues)
 
 [![Clarity 原稿编辑示例。对话和 PPT 并排，右边是四区销售复盘第 3 页。](assets/0.6.0/highlights/hero.png)](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 </div>
 
-## 0.6.7 更新内容
+## 0.6.8 更新内容
+
+- **工作中随时调整上下文**　当前回复和工具继续执行，下一次请求采用最后保存的容量。调小保留原记录，调大后可重新取用。
+- **看清模型容量与任务进度**　修复默认窗口误显 32,768、重启后丢失 API 容量、重复汇报计划和工具参数混入正文的问题。
 
 - **在新聊天里修改上次的成果**　打开聊天标题旁的菜单，点目标对话旁的「引用」。只想改一份文件，也可以直接说出文件名。
 - **直接和子 Agent 对话**　点成员名称查看分工和操作结果，工作中也能追加要求。批量工具记录可以展开查看，回复、代码和文档预览支持一键复制。
 - **长任务接着做**　切换账号或工作空间后保留当前进度，较早的工具结果按需查回。修复中断后反复等待、推理档位被覆盖和用量突然归零的问题。
 - **大表和长聊天打开更快**　表格文件拖进工作台即可识别。长聊天先显示最近的消息，文件对比按需加载。优化图表预览、报告统计和 PPT 保存。
 
-[查看改动与实测数据 →](https://lixi210.github.io/Clarity-Release/updates/0.6.7/)　·　[体验数据工作台](https://lixi210.github.io/Clarity-Release/?demo=data)　·　[试用 PPT 编辑器](https://lixi210.github.io/Clarity-Release/?demo=slides)
+[查看改动与实测数据 →](https://lixi210.github.io/Clarity-Release/updates/0.6.8/)　·　[体验数据工作台](https://lixi210.github.io/Clarity-Release/?demo=data)　·　[试用 PPT 编辑器](https://lixi210.github.io/Clarity-Release/?demo=slides)
 
 ## 在 Clarity 里可以做什么？
 
@@ -115,7 +118,7 @@ Clarity 是独立开发的客户端。账号权限、工作空间策略和模型
 
 适用于 Windows 10 2004 及以上或 Windows 11，x64。
 
-- **首次安装**　只需下载 [Clarity_0.6.7_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/SHA256SUMS.txt) 核对文件。
+- **首次安装**　只需下载 [Clarity_0.6.8_Setup_x64.exe](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.8/Clarity_0.6.8_Setup_x64.exe)。安装程序尚未附 Windows 发行者签名，可用 [SHA256SUMS.txt](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.8/SHA256SUMS.txt) 核对文件。
 - **已有安装版**　在「设置 → 检查更新」下载，选择「重启安装」。
 - **遇到问题**　在设置底部导出诊断日志，分享前先检查并隐去个人信息。
 
