@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Clarity 0.6.7 优化换号后的任务续接，修复上下文用量显示、长任务恢复和推理档位问题，改进子 Agent 协作、表格导入及文稿编辑。">
+<title>Clarity 0.6.7 · 换号后从原任务继续</title>
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f6f8f6;--ink:#142f2e;--sub:#546a67;--muted:#e6f0ec;--paper:#fff;--accent:#006b5c;--line:#d6e3dd;--dark:#122c2c;--mint:#a4ebd6;color-scheme:light dark}
+*{box-sizing:border-box}html{scroll-padding:24px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}::selection{background:#a4ebd6;color:#122c2c}a{color:var(--accent);text-underline-offset:.24em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}p,h1,h2,h3,ul,ol,blockquote{margin:0}p{color:var(--sub)}h1,h2,h3{line-height:1.32;letter-spacing:-.025em;text-wrap:balance}h2{font-size:clamp(24px,3vw,34px);margin:.38em 0 .58em}h3{font-size:18px}main,nav,footer{width:min(1016px,calc(100% - 48px));margin-inline:auto}nav,footer,.links,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}nav,footer{justify-content:space-between;padding:23px 0;font-size:14px}nav a,.links a,.brand{font-weight:600;text-decoration:none}.brand{font-size:21px;color:var(--ink);gap:9px;letter-spacing:-.04em}.brand img{width:31px;height:31px}nav a:hover,.links a:hover{text-decoration:underline}
+header{position:relative;isolation:isolate;background:var(--dark);color:#f6fcfa;padding:clamp(28px,6vw,72px);border-radius:24px;overflow:hidden}header:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 97% 10%,#2d66604f,transparent 56%)}header p{color:#c2d9d2;max-width:36em;font-size:17px}header .eyebrow{color:var(--mint)}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--accent)}h1{font-size:clamp(34px,5.5vw,58px);margin:16px 0}.lead{font-size:clamp(21px,3vw,32px);line-height:1.35;font-weight:650;color:#e5fff7;margin-bottom:18px}.links{margin-top:28px}.links a{color:#e8fffa}.links a.download{background:var(--mint);color:#103931;padding:11px 21px;border-radius:11px}.links a.download:hover{text-decoration:none;background:#c5f8ea}.jumpto{font-size:14px}
+section{padding:50px 20px;border-bottom:1px solid var(--line)}section:last-child{border:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,48px);align-items:center}section>*{min-width:0}blockquote{border-radius:16px;background:var(--paper);border:1px solid var(--line);padding:24px;font-size:16px;box-shadow:0 9px 26px #0c302906}blockquote p{color:var(--ink)}.tag{display:inline-block;color:var(--accent);font-size:13px;font-weight:650;border-radius:6px;background:var(--muted);padding:4px 10px;margin-bottom:14px}.small{font-size:14px;color:var(--sub)}blockquote .small{margin-top:15px;border-top:1px solid var(--line);padding-top:14px}
+table{width:100%;border-spacing:0;line-height:1.55;margin:22px 0 16px;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--paper);font-size:15px}th,td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:right}thead th{font-size:14px;color:var(--sub);background:var(--muted)}th:first-child{text-align:left}tbody th{font-weight:550}td{white-space:nowrap}td:last-child{color:var(--accent);font-weight:750}tr:last-child>*{border-bottom:0}thead tr:last-child>*{border-bottom:1px solid var(--line)}th span{display:block;color:var(--sub);font-size:13px;font-weight:400}
+ul{list-style:none;padding:0;display:grid;gap:22px 36px;grid-template-columns:1fr 1fr;margin-top:23px}li{position:relative;padding-left:18px}li:before{content:"";position:absolute;left:0;top:.53em;width:7px;height:7px;border-radius:100%;background:var(--accent)}li p{margin-top:6px;font-size:15px}#download{background:var(--muted);border-radius:20px;padding:clamp(24px,4vw,42px);margin:32px 0}#download p+p{margin-top:10px}#download a{font-weight:650}footer{border-top:1px solid var(--line);padding-bottom:40px}
+@media(prefers-color-scheme:dark){:root{--ink:#eaf6f2;--bg:#101b1b;--sub:#b0c5c0;--muted:#223834;--paper:#192929;--line:#36504c;--accent:#92dfcd;--dark:#183431}}
+@media(max-width:740px){main,nav,footer{width:calc(100% - 32px)}section{padding:34px 4px}.split,ul{grid-template-columns:1fr;gap:20px}nav,footer{gap:10px 14px;padding-block:16px}.brand{margin-right:auto}.links{gap:16px}header{border-radius:16px}header p{font-size:15px}th,td{padding:12px 9px;font-size:14px}th span{font-size:12px}}
+@media(max-width:440px){body{font-size:15px}.brand{font-size:18px}.brand img{width:26px;height:26px}nav{font-size:13px}header,blockquote{padding:22px 18px}.links{display:grid;gap:14px;text-align:center}.links a.download{padding-inline:12px}.eyebrow{font-size:12px}.lead{font-size:20px}table{border-radius:12px}th,td,thead th{font-size:13px;padding:12px 6px}td:last-child{padding-right:9px}tbody th{padding-left:10px}#download{padding:22px 16px}.small{font-size:13px}}
+p{text-wrap:pretty}nav .brand{margin-right:auto}.sample{display:none}
+@media(min-width:940px){header{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:32px;align-items:center}.sample{display:block;padding:24px 0 24px 28px;border-left:1px solid #ffffff2b}.sample div{font-size:13px;color:#b4d0ca}.sample strong{display:block;font-size:17px;font-weight:600;margin-bottom:20px}.sample b{display:block;width:100%;height:5px;background:#759593;border-radius:10px;margin:5px 0 14px}.sample .new{background:var(--mint);width:100%}.sample em{font-style:normal;color:var(--mint);font-size:24px;font-weight:650}.sample small{display:block;color:#c3d5ce;font-size:12px}}
+.sample strong{font-size:clamp(18px,1.8vw,23px)}.sample em{font-size:16px}.sample p{font-size:15px;line-height:1.7}h1{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav aria-label="站点导航"><a class="brand" href="../../"><img src="../../mark.svg" width="31" height="31" alt="">Clarity</a><a href="../../">在线体验</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.7">GitHub 发行页 ↗</a></nav>
+<main>
+
+
+<header>
+<div>
+<p class="eyebrow">版本更新　/　2026.12</p>
+<h1>Clarity 0.6.7</h1>
+<p class="lead">换号后，从原任务接着做</p>
+<p>切换账号或工作空间时，Clarity 会保留你的要求、当前文件状态和近期操作。较早的工具记录和画面按需查阅，减少重复发送。</p>
+<div class="links"><a class="download" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe">下载 Windows x64 ↓</a><a class="jumpto" href="#performance">查看改进</a></div>
+</div>
+<aside class="sample" aria-label="更新重点">
+<div>本次修复</div><strong>上下文用量显示</strong>
+<p>空白统计和上一轮迟到的数据，不再覆盖当前请求的有效读数。</p>
+</aside>
+</header>
+<section class="split" id="performance" aria-labelledby="resume">
+<div><p class="eyebrow">01　/　账号与上下文</p>
+<h2 id="resume">旧记录留在本地，需要时再查</h2>
+<p>长任务换号后，Clarity 会在本地整理下一步需要的内容，无需额外请求模型生成摘要。智能体可以按记录编号查回此前的工具参数、执行结果和画面。</p>
+<p>在同一条长任务的两次本地回放中，换号后首个请求的历史输入估算都减少了约 72%。测量仅涵盖历史部分，实际额度消耗仍取决于任务和服务商。</p></div>
+<blockquote><span class="tag">缓存命中率为什么偶尔仍是零？</span>
+<p>换号后的第一笔请求可能没有可复用的服务端缓存。服务商明确返回零命中时，Clarity 会显示实际值。</p>
+<p class="small">这次修复了另一种情况。用量尚未返回时，原本有效的读数可能被空值覆盖，导致界面突然归零。</p></blockquote>
+</section>
+<section aria-labelledby="tasks">
+<p class="eyebrow">02　/　任务与对话</p><h2 id="tasks">长对话中断后，按当前设置继续</h2>
+<ul>
+<li><h3>任务恢复</h3><p>修复历史内容过长导致的请求中断、点击「继续」后反复等待停止确认，以及旧任务覆盖最新推理档位的问题。</p></li>
+<li><h3>上下文压缩</h3><p>同一线程压缩后，减少重复提交已经发过的文字和图片。手动设置的上下文容量随聊天保留，选「默认」时跟随模型。</p></li>
+<li><h3>子 Agent 协作</h3><p>点开成员可以查看分工、对话和执行结果，也可以直接补充要求。独立操作支持批量执行，同批中相同的操作和参数只执行一次。</p></li>
+<li><h3>引用与追问</h3><p>可单独引用旧聊天或成果。修复任务中途追加的要求可能被忽略、聊天刷新后阅读位置跳动，以及子 Agent 面板偶尔无法打开的问题。</p></li>
+</ul>
+</section>
+<section aria-labelledby="work">
+<p class="eyebrow">03　/　工作台与文稿</p><h2 id="work">从导入表格到编辑原稿</h2>
+<ul>
+<li><h3>工作表与图表</h3><p>拖入 CSV、TSV、表格型 TXT 或 Excel 文件后自动识别数据列。大表按页读取，改善前导零和长编号的处理，减少看板重复刷新。</p></li>
+<li><h3>报告与 PPT</h3><p>优化移动光标时的字数统计和跨文稿切换。PPT 在后台渲染，减少其他保存操作的等待。</p></li>
+<li><h3>文件恢复</h3><p>恢复旧内容前检查之后的人工修改，避免覆盖新内容。导出失败时只撤销本次新建的输出。</p></li>
+<li><h3>API 流式响应</h3><p>兼容跨行响应，识别被截断的工具参数，避免上一轮的迟到结果影响下一次请求。</p></li>
+</ul>
+</section>
+</main>
+<footer><span class="small">Clarity 0.6.7　·　Windows x64</span><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/SHA256SUMS.txt">文件校验</a><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题 ↗</a></footer>
+</body></html>

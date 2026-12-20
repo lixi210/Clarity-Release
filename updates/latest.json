@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.6",
-  "published_at": "2026-12-20T08:05:53Z",
-  "notes": "修复长任务点击继续后反复中断、推理档位未生效的问题。模型端压缩后减少旧记录和图片重复发送，手动上下文容量跨模型保留。升级后可回到原对话点击「继续」。",
+  "version": "0.6.7",
+  "published_at": "2026-12-20T15:55:39Z",
+  "notes": "减少换号后重复发送的历史记录和图片，修复用量读数突然归零、长任务中断后无法继续和推理档位恢复错误。改进子 Agent 协作、聊天引用和表格导入。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.6/Clarity_0.6.6_Setup_x64.exe",
-    "size": 472201231,
-    "sha256": "77ea457ce9965a7e6958cb662b89710ea909a871cbd66f6f34da9fef10279fac"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.7/Clarity_0.6.7_Setup_x64.exe",
+    "size": 472117395,
+    "sha256": "2fff3273125d24fe57567ac3946c29068e59b541f9202e6442802136a719d9ef"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "wlrEpsma7wC5mDv1izH5UB0rMFcqTjaOP9hDkQxg6UEMHpQi1zE6v4XWhOLFj9I62xO5yM+dS6nF2jSiJRH3AQ=="
+    "value": "Gt8WxeClGg31XPI/s+511y5joGXCMAmiVXai0Eh/uXMc6l2io26xf1n9SWfYboNk/ApqoOn+BIC2gt9YtnOrAQ=="
   }
 }
