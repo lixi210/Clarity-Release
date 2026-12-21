@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.9",
-  "published_at": "2026-12-21T14:29:42Z",
-  "notes": "账号卡片可选个人和团队空间，支持按剩余额度与空间顺序自动轮换。修复切换后原聊天的 Ultra 档位误变默认、额度刷新反馈和成果卡片偶发缺失。子 Agent 可并行处理独立工作。长聊天按需加载预览，改善窗口还原时的跳动和拖动聊天分栏时的滚动。",
+  "version": "0.6.10",
+  "published_at": "2026-12-21T17:23:13Z",
+  "notes": "减少长对话追问、重连和切换账号或工作空间时重复发送的大文件、图片和日志。修复持续模式下工具参数异常引起的反复重试、重复回复和任务中断。修正迟到或重复的用量回执，避免重复估算整段上下文。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.9/Clarity_0.6.9_Setup_x64.exe",
-    "size": 472266675,
-    "sha256": "6b3cbd34d0ad838e45a1fb9a1cf276d98048033e4f8b3490043d1623194f954d"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.10/Clarity_0.6.10_Setup_x64.exe",
+    "size": 469006614,
+    "sha256": "4ac1a8a5d418f0034c7458e72b6bb190019d02ce0887ac473ef98fd0c5133237"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "Q79IcmNxOGHSp/AuY3GjhoLhSv6t+D0wqHR4P14b4o//TcVC7R8bivd/OdgZBL9HxHDzLLPpsGL89dvWSKT5Cw=="
+    "value": "OJ64qMKhIOPDl7rCxDLuMJB2UGRbfumLizWgmfiomP/59Er6dTLER8HtrKgzTcS8V9z1frGWI+zwDgW8ULKqBg=="
   }
 }
