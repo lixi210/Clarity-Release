@@ -4,16 +4,16 @@
   "channel": "stable",
   "platform": "windows-x64",
   "version": "0.6.11",
-  "published_at": "2026-12-22T07:10:59Z",
-  "notes": "任务完成后可自动收起执行过程，回复与文件保持可见。新聊天默认 512K。修复解除账号隔离后无法继续、Ultra 重复确认及额度刷新滞后。支持子 Agent 并行、工作空间轮换和表格自动识别，减少长对话与换号时重复发送历史。",
+  "published_at": "2026-12-22T07:42:17Z",
+  "notes": "修复账号和 API 模式下，开启持续模式后退出程序，再次打开并关闭持续模式时，原推理档位丢失的问题。任务完成后可自动收起执行过程，回复与文件保持可见。新聊天默认 512K。修复解除账号隔离后无法继续、Ultra 重复确认及额度刷新滞后。支持子 Agent 并行、工作空间轮换和表格自动识别，减少长对话与换号时重复发送历史。",
   "package": {
     "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.11/Clarity_0.6.11_Setup_x64.exe",
-    "size": 472338639,
-    "sha256": "d05c7354491f569242a9bff512e59930d008ad8db05de73bc932e333181780ac"
+    "size": 472351462,
+    "sha256": "cef127e1220d466455f940102273a60113c08178c761f8ea8137e6a827a770d6"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "tdPfqw6UWJlNhMe7VcG4BtYO0OZ+Nj+5trnyPAKpILLflnLLCE3WV1XBWP9oUxTzXJLdRcWokEi+9f+K9PEbAg=="
+    "value": "4HiBROs8wMz6vdUlUeJarUQqWqQMInnzpLbvfXbzrvi1my+CrKDVZwQQCI0QetK1sJ1p9T3sFOoyxtlomOdHAg=="
   }
 }
