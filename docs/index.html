@@ -30,7 +30,7 @@
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", media.matches ? "#151c1d" : "#f7f8f9");
   });
 })();
-</script><title>Clarity 0.6.10 · 在线体验</title><meta name="description" content="体验 Clarity 0.6.10 工作台，数据与操作仅在当前浏览器中使用。"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./offline-bridge.js?v=069-171"></script>
+</script><title>Clarity 0.6.11 · 在线体验</title><meta name="description" content="体验 Clarity 0.6.11 工作台，数据与操作仅在当前浏览器中使用。"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./offline-bridge.js?v=0611-181"></script>
   <script type="module">
     try {
       const initialized = await window.clarityDemoReady;
@@ -38,7 +38,7 @@
       if (!workspaceId) throw new Error('在线演示缺少项目身份');
       document.documentElement.dataset.initialWorkspace = workspaceId;
       try { localStorage.setItem('campus-workspace', workspaceId); } catch {}
-      await import('./assets/app-C6vJGSuj.js');
+      await import('./assets/app-FIKqTE1q.js');
     } catch (error) {
       console.error('Clarity 在线演示初始化失败', error);
       document.getElementById('root').textContent = '在线演示暂时无法加载，请刷新后重试。';
@@ -48,5 +48,5 @@
   <link rel="modulepreload" crossorigin href="./assets/editor-DqbUVtAQ.js">
   <link rel="modulepreload" crossorigin href="./assets/visualizations-CZpZDVAr.js">
   <link rel="modulepreload" crossorigin href="./assets/legacyCharts-kqm3Puk1.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-BQvgyMDb.css">
+  <link rel="stylesheet" crossorigin href="./assets/app-CX9CJfRK.css">
 </head><body><div id="root"></div></body></html>

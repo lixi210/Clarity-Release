@@ -164,7 +164,7 @@ SOFTWARE.
 
 Clarity uses [PyAV 19.1.0](https://github.com/PyAV-Org/PyAV/tree/v19.1.0) for local media decoding. The Windows installer links this module to the separate, replaceable FFmpeg n9.1-34-g0cad0744d7 shared libraries from [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-14-12-45). The dependency names in the staged PyAV extension were adjusted with delvewheel 1.13.4. The wheel's original codec DLL set is not distributed with the installer.
 
-FFmpeg is copyright the FFmpeg developers and is supplied under LGPL v3 or later. See licenses/ffmpeg for library configuration and license texts. Compatible DLLs may be substituted in runtime/python/Lib/site-packages/av.libs. Modification of these libraries and reverse engineering for debugging such changes are permitted. No warranty is provided. The [corresponding sources and build files](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.0/Clarity-0.6.0-media-sources.zip) accompany this release. See [FFmpeg licensing](https://ffmpeg.org/legal.html). The following license applies to PyAV.
+FFmpeg is copyright the FFmpeg developers and is supplied under LGPL v3 or later. See licenses/ffmpeg for library configuration and license texts. Compatible DLLs may be substituted in runtime/python/Lib/site-packages/av.libs. Modification of these libraries and reverse engineering for debugging such changes are permitted. No warranty is provided. The [corresponding sources and build files](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.11/Clarity-media-sources.zip) accompany this release. See [FFmpeg licensing](https://ffmpeg.org/legal.html). The following license applies to PyAV.
 
 ```
 Copyright retained by original committers. All rights reserved.

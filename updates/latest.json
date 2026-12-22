@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.10",
-  "published_at": "2026-12-21T17:23:13Z",
-  "notes": "减少长对话追问、重连和切换账号或工作空间时重复发送的大文件、图片和日志。修复持续模式下工具参数异常引起的反复重试、重复回复和任务中断。修正迟到或重复的用量回执，避免重复估算整段上下文。",
+  "version": "0.6.11",
+  "published_at": "2026-12-22T07:10:59Z",
+  "notes": "任务完成后可自动收起执行过程，回复与文件保持可见。新聊天默认 512K。修复解除账号隔离后无法继续、Ultra 重复确认及额度刷新滞后。支持子 Agent 并行、工作空间轮换和表格自动识别，减少长对话与换号时重复发送历史。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.10/Clarity_0.6.10_Setup_x64.exe",
-    "size": 469006614,
-    "sha256": "4ac1a8a5d418f0034c7458e72b6bb190019d02ce0887ac473ef98fd0c5133237"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.11/Clarity_0.6.11_Setup_x64.exe",
+    "size": 472338639,
+    "sha256": "d05c7354491f569242a9bff512e59930d008ad8db05de73bc932e333181780ac"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "OJ64qMKhIOPDl7rCxDLuMJB2UGRbfumLizWgmfiomP/59Er6dTLER8HtrKgzTcS8V9z1frGWI+zwDgW8ULKqBg=="
+    "value": "tdPfqw6UWJlNhMe7VcG4BtYO0OZ+Nj+5trnyPAKpILLflnLLCE3WV1XBWP9oUxTzXJLdRcWokEi+9f+K9PEbAg=="
   }
 }
