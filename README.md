@@ -4,7 +4,7 @@
 
 **Windows 桌面工作台　·　用对话做表格、图表、报告和演示稿，也能开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.12)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.13)
 
 </div>
 
@@ -41,7 +41,8 @@
 ## 开始使用
 
 - **桌面版**　支持 Windows 10 / 11 x64。安装后登录 ChatGPT 账号或配置兼容 API。可用模型与额度取决于所选服务。
+- **网络设置**　独立 API 默认直连。使用 ChatGPT 账号时，可在「系统网络与代理」中调整本机代理端口或要求启用 TUN。
 - **在线体验**　使用示例数据和预设对话，可以动手编辑，不调用个人模型。页面图片取自新版界面，任务演示使用本地模拟模型。
-- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe)。
+- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_Setup_x64.exe)。
 
-[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)
+[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)

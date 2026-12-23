@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.12",
-  "published_at": "2026-12-23T06:10:18Z",
-  "notes": "开启聊天框的小眼睛，工作区会跟随智能体切换。表格与报告直接显示，图表与 PPT 展示绘制过程，任务结束时立即显示已保存的内容。\n\n四套配色都支持深浅模式。调整图表设计区、工作表、报告和 PPT 的工具栏，改善窗口缩放和图表线条的可读性。\n\n修复部分账号和 API 对话找不到工作台工具、已有看板误报新表不存在、交付后仍停在旧表，以及重连时重复展示旧操作的问题。\n",
+  "version": "0.6.13",
+  "published_at": "2026-12-23T15:04:48Z",
+  "notes": "修复独立 API 受系统代理开关和失效端口影响的问题。ChatGPT 账号可自定义本机代理端口、一键恢复系统默认，并按需开启 TUN 检测。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe",
-    "size": 469204674,
-    "sha256": "8d94a30c273b897221e4ca022900715d0e1b16d78df728bf271213921a87d68c"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_Setup_x64.exe",
+    "size": 472345802,
+    "sha256": "7091abb757b61b224d36ec904a2be06842dd48585d13f6f354a67c0270d94e10"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "FPlujbzz1QHhOW20CBTfe1fzgzAsGARnlHhjNHzG2HfoXS17jXxm0UqKMD2JIk+MUVclbY4IGmT9FsRZXKP4Cw=="
+    "value": "JiEomGtMwdOerO2qUxhxhPOLsk02dkMHgRVNjpEtS5SWY4R6rOZXosTQQn5VruMCOF4u+GVKUQpcv28KvkoBAw=="
   }
 }
