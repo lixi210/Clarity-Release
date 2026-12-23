@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="在 Clarity 里用对话整理工作表、绘制图表、编辑报告和 PPT。跟随智能体的操作，或随时接手。">
+<title>Clarity 0.6.12 · 从一张表到一场汇报</title>
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{--ink:#102e32;--deep:#09282c;--muted:#4a6666;--mint:#91ebce;--accent:#086e5f;--rule:#ccdbd6;--paper:#f6f8f3}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #ed9742;outline-offset:5px}h1,h2,h3,p,figure{margin:0}img{display:block;max-width:100%}html{scroll-behavior:smooth}.wrap{width:min(1290px,89%);margin:auto}.intro{position:relative;overflow:hidden;color:#f5fcf8;background:radial-gradient(ellipse at 86% 97%,#22635c 0,transparent 57%),radial-gradient(ellipse at 92% -36%,#265755,transparent 60%),#09292e}nav,.brand,.links,.actions,footer .wrap,.eyebrow,.tag{display:flex;align-items:center}nav{height:80px;justify-content:space-between;border-bottom:1px solid #ffffff21;position:relative;z-index:1}.brand{font-size:25px;font-weight:700;letter-spacing:-.8px;gap:11px}.brand img{width:37px;height:37px}.links{gap:34px;font-size:14px}.links a{color:#d3e2e0}.links a:hover,.line:hover{color:var(--mint)}.hero{position:relative;display:grid;grid-template-columns:37fr 63fr;align-items:center;gap:4%;min-height:min(660px,54vw);padding:80px 0 98px}.eyebrow,.tag{font:600 13px/1.5 'Segoe UI',sans-serif;letter-spacing:1.5px;gap:12px;color:var(--accent)}.eyebrow{color:#bee4db}.eyebrow:before,.tag:before{content:"";height:2px;width:26px;background:currentColor}.headline,.product{position:relative;z-index:1}h1{font-size:clamp(46px,4.85vw,74px);letter-spacing:-.048em;line-height:1.2;margin:25px 0 21px}h1 span{color:var(--mint)}.headline p{font-size:clamp(16px,1.2vw,19px);color:#c4d9d8;line-height:1.9;max-width:95%}.actions{gap:20px;flex-wrap:wrap;margin-top:34px}.button{display:inline-flex;align-items:center;gap:12px;border-radius:11px;padding:15px 21px;background:var(--mint);color:#092c2b;font-size:16px;font-weight:650}.button:hover{background:#caf8e8}.button svg{width:19px;height:19px}.line{font-size:16px;font-weight:550}.product{width:106%}.product img{width:100%;border-radius:13px;box-shadow:0 32px 75px -12px #0014169e,0 0 0 1px #d3f4ee54}.curves{position:absolute;width:105%;height:100%;left:0;bottom:0;pointer-events:none}.tag{letter-spacing:1.2px}.feature{padding:88px 0 74px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:14px 0 36px}h2{font-size:clamp(32px,3.2vw,48px);letter-spacing:-.045em;line-height:1.3}.section-title p,.copy p,.updates p,.caption{color:var(--muted);font-size:16px;line-height:1.9}.section-title p{max-width:470px}.showcase{display:grid;grid-template-columns:27fr 73fr;gap:4%;align-items:center}.steps{display:flex;flex-direction:column}.steps button{display:grid;grid-template-columns:32px auto;gap:10px;align-items:start;text-align:left;padding:19px 6px;border:0;border-top:1px solid var(--rule);background:transparent}.steps button:last-child{border-bottom:1px solid var(--rule)}.steps button small{font:500 13px/29px Consolas;color:#718783}.steps b{font-size:20px;line-height:1.5;display:block}.steps button span span{display:block;font-size:15px;line-height:1.7;color:var(--muted);margin-top:6px}.steps button[aria-pressed=true],.steps button:hover{color:var(--accent)}.steps button[aria-pressed=true]{border-top:2px solid var(--accent);padding-top:18px}.steps button[aria-pressed=true] small{color:var(--accent);font-weight:bold}.viewer{border-radius:19px;background:#dbeae6;padding:22px;display:flex;align-items:center;justify-content:center;aspect-ratio:1.52}.viewer img,.pair img{border-radius:8px;box-shadow:0 12px 30px -14px #05242255,0 0 0 1px #09292e17}.viewer img{object-fit:contain;width:100%}.caption{margin-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:14px}.caption a,.copy a,.end a,.examples a:hover{color:var(--accent);font-weight:650}.pair{display:grid;gap:4%;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule);padding:70px 0 80px}.pair article{min-width:0}.pair img{width:100%}.copy{padding:26px 0 4px}.copy h3{font-size:26px;letter-spacing:-.03em;margin-bottom:10px}.copy a{display:inline-block;margin-top:15px}.updates{background:#e7eee8;padding:68px 0}.news{display:grid;grid-template-columns:38% auto;gap:5%}.news h2{margin-top:14px}.news section{border-top:1px solid #b3c8bf;padding:23px 0}.news h3{font-size:20px;margin-bottom:9px}.news section:first-child{border:0;padding-top:0}.news section:last-child{padding-bottom:0}.end{margin-top:28px;display:flex;gap:26px;flex-wrap:wrap}footer .wrap{min-height:112px;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px;padding:26px 0}
+@media(max-width:1000px){.hero{grid-template-columns:1fr;padding:54px 0 65px;gap:44px}.product{width:100%}.headline p{max-width:550px}.links{gap:20px}.section-title{display:block}.section-title p{margin-top:12px}.showcase{display:flex;flex-direction:column;gap:22px}.steps{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;width:100%}.steps button:last-child{border-bottom:0}.news{display:block}.news h2{margin-bottom:30px}.pair{gap:40px;grid-template-columns:100%}.feature{padding:56px 0}.caption{flex-wrap:wrap}h1{font-size:clamp(44px,7.8vw,66px)}}
+@media(max-width:600px){.wrap{width:90%}nav{height:66px}.brand{font-size:21px;gap:8px}.brand img{width:31px;height:31px}.links{font-size:13px;gap:17px}.links a:first-child{display:none}.hero{padding:46px 0 48px;gap:40px}.eyebrow,.tag{font-size:12px;letter-spacing:.85px}.headline p{font-size:15px;max-width:none}.actions{margin-top:24px;gap:17px}.button,.line{font-size:14px}.button{padding:13px 14px}.steps button{display:block;padding:14px 0}.steps button[aria-pressed=true]{padding-top:13px}.steps button small{display:none}.steps b{font-size:17px}.steps button span span{font-size:13px}.viewer{padding:9px;border-radius:11px}.pair,.updates{padding:46px 0}.copy h3{font-size:23px}.section-title p,.copy p,.updates p{font-size:15px}.caption{font-size:13px}.product img,.pair img,.viewer img{border-radius:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+ .product{display:block;width:100%;aspect-ratio:1.42}
+.product img{position:absolute;height:auto}
+.product .behind{left:0;top:0;width:56%}
+.product .front{right:0;bottom:0;width:62%;box-shadow:0 36px 70px -10px #0010128c,0 0 0 1px #9dbcb966}
+.showcase{grid-template-columns:minmax(0,35fr) minmax(0,60fr);gap:7%;max-width:1040px;margin-inline:auto}
+.viewer{aspect-ratio:806/834;padding:12px}.viewer img{height:100%;object-fit:contain}
+.follow{display:block;margin:clamp(38px,6vw,86px) auto 0;max-width:1040px}
+.follow img{border-radius:12px;box-shadow:0 12px 40px -18px #14333644}
+.follow span{display:block;text-align:center;font-size:14px;color:var(--accent);margin-top:16px}
+@media(max-width:1000px){.showcase{gap:24px}.showcase figure{width:min(100%,590px)}.product{max-width:680px;margin:auto}}
+@media(max-width:600px){.viewer{padding:5px;border-radius:10px}.product img{border-radius:6px}.follow span{font-size:12px}}
+</style></head>
+<body>
+<header class="intro">
+<svg aria-hidden="true" class="curves" viewBox="0 0 1440 730" preserveAspectRatio="none" fill="none">
+<defs><pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#93ddc5" opacity=".15"/></pattern><linearGradient id="fade" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#fff"/></linearGradient><mask id="m"><path d="M0 0h1440v730H0z" fill="url(#fade)"/></mask></defs>
+<path d="M0 0h1440v730H0z" fill="url(#points)" mask="url(#m)"/>
+<path d="M-20 650C220 834 573 690 824 401S1250 195 1500 232" stroke="#8be5ca" opacity=".35" stroke-width="2"/>
+<path d="M-20 734C320 802 523 625 899 659S1291 589 1500 479" stroke="#f6b269" stroke-width="2" opacity=".45"/>
+<circle cx="597" cy="613" r="5" fill="#92ddcf"/><circle cx="130" cy="729" r="5" fill="#ecb86b"/>
+</svg>
+<div class="wrap"><nav><a class="brand" href="https://github.com/lixi210/Clarity-Release"><img src="../../mark.svg" alt="">Clarity</a>
+<div class="links"><a href="#tour">工作区</a><a href="#updates">更新内容</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.12">GitHub ↗</a></div></nav>
+<div class="hero"><div class="headline">
+<div class="eyebrow">CLARITY　0.6.12　/　WINDOWS</div>
+<h1>从一张表，<br><span>到一场汇报。</span></h1>
+<p>把销售流水交给 AI，看它核对数据、画趋势图、写简报。打开做好的演示稿，还能逐页接着改。</p>
+<div class="actions"><a class="button" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Windows 版</a><a class="line" href="../../?demo=slides">在线体验 ↗</a></div></div>
+<a class="product" href="../../?demo=slides" aria-label="体验演示稿编辑"><img class="behind" src="media/design.png" alt="图表设计面板"><img class="front" src="media/slides.png" alt="四区销售复盘，PPT 画布下方可切换幻灯片"></a></div></div></header>
+<main>
+<section class="wrap feature" id="tour"><div class="tag">01　/　可视化跟随</div>
+<div class="section-title"><h2>它做到哪，你就看到哪。</h2><p>打开聊天框里的小眼睛。核对数据时看工作表，画图时看图表，编辑演示稿时跟到当前页。你也可以随时接手。</p></div>
+<div class="showcase"><div class="steps" aria-label="切换工作台截图">
+<button aria-pressed="true" data-img="data" data-demo="data" data-alt="合成销售流水的字段、公式栏与原始数据"><small>01</small><span><b>核对原始数据</b><span>选中一个单元格，在公式栏核对数值。打开数据质量，看看哪条流水缺了客户评分。</span></span></button>
+<button aria-pressed="false" data-img="design" data-demo="design" data-alt="图表设计界面中的 X 轴、Y 轴、分组和样式面板"><small>02</small><span><b>调一调趋势图</b><span>按月汇总销售额，按区域分组。切换配色、调粗线条，让四个区域更容易区分。</span></span></button>
+<button aria-pressed="false" data-img="report" data-demo="report" data-alt="四区销售简报，正文上方为单行格式工具栏"><small>03</small><span><b>把发现写进简报</b><span>核对增长幅度，改一处小标题，调整正文排版。定稿后导出 Word 或 PDF。</span></span></button>
+<button aria-pressed="false" data-img="slides" data-demo="slides" data-alt="PPT 编辑器，上方为单行工具栏，底部横向排列四页幻灯片"><small>04</small><span><b>逐页调整演示稿</b><span>在底部缩略图中选一页，修改标题和图形。点击放映，看看观众会看到什么。</span></span></button>
+</div>
+<figure><a id="zoom" class="viewer" href="media/data.png" target="_blank" rel="noopener"><img id="demo-image" src="media/data.png" alt="合成销售流水的字段、公式栏与原始数据"></a>
+<figcaption class="caption"><span>合成销售数据 · 点击查看原图</span><a id="enter" href="../../?demo=data">打开工作表 ↗</a></figcaption></figure></div>
+<a class="follow" href="../../?demo=chart"><img loading="lazy" src="media/follow.png" alt="三个子 Agent 核对数据时，右边的看板正在绘图"><span>可视化跟随　/　查看四区销售趋势 ↗</span></a></section>
+<div class="wrap pair">
+<article><a href="media/team.png"><img loading="lazy" src="media/team.png" alt="查看子 Agent 的任务说明、操作和回答"></a><div class="copy"><h3>打开一个子 Agent，看它查了什么</h3><p>让不同的子 Agent 分头核对流水、趋势与订单。点击名字就能看到主任务交给它的要求、它用过的工具和结论，也能单独补充要求。</p></div></article>
+<article><a href="../../?demo=agent"><img loading="lazy" src="media/agent.png" alt="对话中直接操作离线待办应用"></a><div class="copy"><h3>做一个可以当场试用的小应用</h3><p>拿这个离线待办清单试试。添加一项任务，勾选完成，再看计数变化。网页预览和完整项目包都在原对话中。</p><a href="../../?demo=agent">试用待办示例 ↗</a></div></article></div>
+<section class="updates" id="updates"><div class="wrap news"><div><div class="tag">02　/　版本更新</div><h2>Clarity 0.6.12</h2></div><div>
+<section><h3>四套配色，深浅都可选</h3><p>在左上角一键切换外观。图表、数据工作台、报告和 PPT 的工具栏更紧凑，图表的线条和文字也更清晰。</p></section>
+<section><h3>直接说出你想做的操作</h3><p>试试“切换到深色，打开可视化操作，再把这份报告做成三页 PPT”。账号登录与兼容 API 均已修复部分场景下找不到编辑工具的问题。</p></section>
+<section><h3>新表能加入已有看板，交付后选对成果</h3><p>修复原看板引用其他聊天的数据时，新表被误报不存在的问题。切换步骤、重连或任务结束后，旧预览不再抢回画面。</p></section>
+<section><h3>在自己的电脑上使用</h3><p>支持 Windows 10 / 11 x64。已有用户可在设置里检查更新。桌面版支持 ChatGPT 账号或兼容 API，功能与用量以所选服务为准。网页体验使用合成数据和预设对话。</p></section>
+<div class="end"><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe">下载完整安装包 ↓</a><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/SHA256SUMS.txt">核对文件校验值 ↗</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="../../"><img src="../../mark.svg" alt="">Clarity</a><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题 ↗</a><a href="../../THIRD_PARTY_NOTICES.md">第三方许可</a></div></footer>
+<script>
+const buttons=[...document.querySelectorAll('.steps button')],image=document.querySelector('#demo-image');
+for (const [i,button] of buttons.entries()) button.addEventListener('click',()=>{
+ for (const b of buttons) b.setAttribute('aria-pressed',String(b===button));
+ image.alt=button.dataset.alt;image.src='media/'+button.dataset.img+'.png';
+ document.querySelector('#zoom').href=image.src;
+ const link=document.querySelector('#enter');
+ link.href='../../?demo='+button.dataset.demo;
+ link.textContent=['打开工作表 ↗','体验图表设计 ↗','打开示例报告 ↗','打开演示稿 ↗'][i];
+});
+</script>
+</body></html>

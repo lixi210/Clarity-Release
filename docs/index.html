@@ -1,9 +1,21 @@
 <!doctype html>
-<html lang="zh-CN" data-initial-theme="dark" data-initial-palette="teal" data-initial-workspace="__CLARITY_WORKSPACE__"><head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:; form-action 'none'; object-src 'none'; base-uri 'self'; frame-src 'self' blob: data:;"><base href="./"><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#f7f8f9"/><style>html{background:#f7f8f9;color:#25312f;color-scheme:light}html[data-theme="dark"]{background:#151c1d;color:#e3ece9;color-scheme:dark}</style><script>
+<html lang="zh-CN" data-initial-theme="dark" data-initial-palette="teal" data-initial-workspace="__CLARITY_WORKSPACE__"><head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:; form-action 'none'; object-src 'none'; base-uri 'self'; frame-src 'self' blob: data:;"><base href="./"><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#e2ecea"/>
+<style>
+  html { background:var(--bg,var(--boot-bg,#e2ecea)); color:var(--ink,#152e2c); color-scheme:light }
+  html[data-theme="dark"] { color:var(--ink,#deebe8); color-scheme:dark }
+  body { margin:0 }
+</style><script>
 (() => {
   const root = document.documentElement;
   const themes = ["light", "dark", "system"];
-  const palettes = ["teal", "blue", "violet", "amber"];
+  // Paint the saved palette before the bundled stylesheet arrives.
+  const backgrounds = {
+    teal: ["#e2ecea", "#101a1b"], amber: ["#eae4d9", "#1d1916"],
+    blue: ["#dce4ee", "#0e1621"], violet: ["#e4e3ee", "#181723"],
+  };
+  const accents = {teal:["#006b60","#7cdbca"],amber:["#924521","#f2bb81"],
+    blue:["#1c539c","#94c5ff"],violet:["#5945a4","#c5b6ff"]};
+  const palettes = Object.keys(backgrounds);
   let theme = root.dataset.initialTheme;
   let palette = root.dataset.initialPalette;
   if (!themes.includes(theme) || !palettes.includes(palette)) {
@@ -16,21 +28,22 @@
   if (!themes.includes(theme)) theme = "light";
   if (!palettes.includes(palette)) palette = "teal";
   const media = matchMedia("(prefers-color-scheme: dark)");
-  const apply = () => {
-    const dark = theme === "dark" || (theme === "system" && media.matches);
-    root.dataset.themePreference = theme;
+  const apply = dark => {
     root.dataset.theme = dark ? "dark" : "light";
-    root.dataset.palette = palette;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#151c1d" : "#f7f8f9");
+    const color = backgrounds[root.dataset.palette][dark ? 1 : 0];
+    root.style.setProperty("--boot-bg", color);
+    root.style.setProperty("--boot-accent", accents[root.dataset.palette][dark ? 1 : 0]);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", color);
   };
-  apply();
+  root.dataset.themePreference = theme;
+  root.dataset.palette = palette;
+  apply(theme === "dark" || (theme === "system" && media.matches));
   media.addEventListener?.("change", () => {
     if (root.dataset.themePreference !== "system") return;
-    root.dataset.theme = media.matches ? "dark" : "light";
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", media.matches ? "#151c1d" : "#f7f8f9");
+    apply(media.matches);
   });
 })();
-</script><title>Clarity 0.6.11 · 在线体验</title><meta name="description" content="体验 Clarity 0.6.11 工作台，数据与操作仅在当前浏览器中使用。"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./offline-bridge.js?v=0611-182"></script>
+</script><title>Clarity 0.6.12 · 在线体验</title><meta name="description" content="体验 Clarity 0.6.12 工作台，数据与操作仅在当前浏览器中使用。"><link rel="icon" type="image/svg+xml" href="./mark.svg"/>  <script src="./offline-bridge.js?v=0612-188"></script>
   <script type="module">
     try {
       const initialized = await window.clarityDemoReady;
@@ -38,7 +51,7 @@
       if (!workspaceId) throw new Error('在线演示缺少项目身份');
       document.documentElement.dataset.initialWorkspace = workspaceId;
       try { localStorage.setItem('campus-workspace', workspaceId); } catch {}
-      await import('./assets/app-D4eImhvO.js');
+      await import('./assets/app-D_u4T7Vh.js');
     } catch (error) {
       console.error('Clarity 在线演示初始化失败', error);
       document.getElementById('root').textContent = '在线演示暂时无法加载，请刷新后重试。';
@@ -47,6 +60,6 @@
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DD1OZmLC.js">
   <link rel="modulepreload" crossorigin href="./assets/editor-DqbUVtAQ.js">
   <link rel="modulepreload" crossorigin href="./assets/visualizations-CZpZDVAr.js">
-  <link rel="modulepreload" crossorigin href="./assets/legacyCharts-kqm3Puk1.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-CX9CJfRK.css">
+  <link rel="modulepreload" crossorigin href="./assets/legacyCharts-fu6k1Bjp.js">
+  <link rel="stylesheet" crossorigin href="./assets/app-BZgUwa37.css">
 </head><body><div id="root"></div></body></html>

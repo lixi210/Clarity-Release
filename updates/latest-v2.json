@@ -3,19 +3,29 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.11",
-  "published_at": "2026-12-22T07:42:17Z",
-  "notes": "修复账号和 API 模式下，开启持续模式后退出程序，再次打开并关闭持续模式时，原推理档位丢失的问题。任务完成后可自动收起执行过程，回复与文件保持可见。新聊天默认 512K。修复解除账号隔离后无法继续、Ultra 重复确认及额度刷新滞后。支持子 Agent 并行、工作空间轮换和表格自动识别，减少长对话与换号时重复发送历史。",
+  "version": "0.6.12",
+  "published_at": "2026-12-23T06:10:18Z",
+  "notes": "开启聊天框的小眼睛，工作区会跟随智能体切换。表格与报告直接显示，图表与 PPT 展示绘制过程，任务结束时立即显示已保存的内容。\n\n四套配色都支持深浅模式。调整图表设计区、工作表、报告和 PPT 的工具栏，改善窗口缩放和图表线条的可读性。\n\n修复部分账号和 API 对话找不到工作台工具、已有看板误报新表不存在、交付后仍停在旧表，以及重连时重复展示旧操作的问题。\n",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.11/Clarity_0.6.11_Setup_x64.exe",
-    "size": 472351462,
-    "sha256": "cef127e1220d466455f940102273a60113c08178c761f8ea8137e6a827a770d6"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_Setup_x64.exe",
+    "size": 469204674,
+    "sha256": "8d94a30c273b897221e4ca022900715d0e1b16d78df728bf271213921a87d68c"
   },
-  "release_manifest_sha256": "3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022",
-  "incrementals": [],
+  "release_manifest_sha256": "887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8",
+  "incrementals": [
+    {
+      "base_version": "0.6.11",
+      "base_manifest_sha256": "3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022",
+      "package": {
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.12/Clarity_0.6.12_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
+        "size": 14228467,
+        "sha256": "68a699fae17c28c012d09d16e157ce62db46f4586fa5b735d3cb585b4bfc0993"
+      }
+    }
+  ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "5kRQfawb5bHuptZ/Zv3WYLg9f+kcew9MFRAoCQGdaMqRg4qfeipYsCcZx4HBksKM9u7GWjKF+z1cp/xcgYpICg=="
+    "value": "c5ksSa4JI+SDdKX9Ee/JscPyAYGiIZgScqocWWIdcpeYLXX+u/tlhlG64wlVvxYXFv+tXW8by8GEsEC5OJAHBg=="
   }
 }
