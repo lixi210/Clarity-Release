@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.13",
-  "published_at": "2026-12-23T15:04:48Z",
-  "notes": "修复独立 API 受系统代理开关和失效端口影响的问题。ChatGPT 账号可自定义本机代理端口、一键恢复系统默认，并按需开启 TUN 检测。",
+  "version": "0.6.14",
+  "published_at": "2026-12-26T01:44:31Z",
+  "notes": "减少连续修改文档、调整计划时的缓存中断，优化启动和窗口缩放。修复部分任务过早结束、追问丢失工具、图片误入图表看板、成果卡重复及新聊天未沿用 512K 默认值等问题。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_Setup_x64.exe",
-    "size": 472345802,
-    "sha256": "7091abb757b61b224d36ec904a2be06842dd48585d13f6f354a67c0270d94e10"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_Setup_x64.exe",
+    "size": 472304731,
+    "sha256": "cf334eff6887991b2120b6415b02ffd983470eb8e39f154d2593980cc0bfb23d"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "JiEomGtMwdOerO2qUxhxhPOLsk02dkMHgRVNjpEtS5SWY4R6rOZXosTQQn5VruMCOF4u+GVKUQpcv28KvkoBAw=="
+    "value": "3lwJO2cyiA7v1riGlcK4DmDxRoihvIFCE7WfL5FKUt4Lej+6+83dc1VHVQWyosF/1KGbC6ltRaqYd8gHJ56WDg=="
   }
 }

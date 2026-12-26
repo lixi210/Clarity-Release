@@ -3,38 +3,47 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.13",
-  "published_at": "2026-12-23T15:04:48Z",
-  "notes": "修复独立 API 受系统代理开关和失效端口影响的问题。ChatGPT 账号可自定义本机代理端口、一键恢复系统默认，并按需开启 TUN 检测。",
+  "version": "0.6.14",
+  "published_at": "2026-12-26T01:44:31Z",
+  "notes": "减少连续修改文档、调整计划时的缓存中断，优化启动和窗口缩放。修复部分任务过早结束、追问丢失工具、图片误入图表看板、成果卡重复及新聊天未沿用 512K 默认值等问题。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_Setup_x64.exe",
-    "size": 472345802,
-    "sha256": "7091abb757b61b224d36ec904a2be06842dd48585d13f6f354a67c0270d94e10"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_Setup_x64.exe",
+    "size": 472304731,
+    "sha256": "cf334eff6887991b2120b6415b02ffd983470eb8e39f154d2593980cc0bfb23d"
   },
-  "release_manifest_sha256": "4fc8eb2a0254ebf5d98f9e35f46365a7931c3873f23009c06fe40f97616eb839",
+  "release_manifest_sha256": "2658ab506185c121e2e4f22c065fb05eca35b49e92678408c08d843065a0ef5c",
   "incrementals": [
     {
       "base_version": "0.6.11",
       "base_manifest_sha256": "3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
-        "size": 14248333,
-        "sha256": "b65fb7336f67f2993789fb340d5da9ba4984fc2aa628099d004fa18bc9cab9f8"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
+        "size": 15002849,
+        "sha256": "ad7b16a68d5dd6a112edfc13f18b2188cfa05d9006d66c4fde08cead5b45570d"
       }
     },
     {
       "base_version": "0.6.12",
       "base_manifest_sha256": "887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.13/Clarity_0.6.13_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_Setup_x64.exe",
-        "size": 13142981,
-        "sha256": "0c16c8df195d68861dd0bc2260ab211b6d681587dfa3106420d4994216d2850c"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_Setup_x64.exe",
+        "size": 14330539,
+        "sha256": "f5d554702754cc6e80383535415552351203c97c2498b28b3fc032ec60544ed6"
+      }
+    },
+    {
+      "base_version": "0.6.13",
+      "base_manifest_sha256": "4fc8eb2a0254ebf5d98f9e35f46365a7931c3873f23009c06fe40f97616eb839",
+      "package": {
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_from_0.6.13_4fc8eb2a0254ebf5d98f9e35f46365a7931c3873f23009c06fe40f97616eb839_Setup_x64.exe",
+        "size": 14330401,
+        "sha256": "1deb970bd1b151fcd4135b8c93c75d02ee75dabfee2edca71ba9b0ffbf6f1f83"
       }
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "Jmax8rkxHwrfSNirLjcginVvLzlXELRoXxENDMVhSraBUzhXjcosuUwNlMUZqXuuVp+p8kj+IhOqD7vgdO7VAw=="
+    "value": "Cc3Rn7+jO8PF0/NJN0C3WakKkVZ1iaurSuYBWiJPHH04JfX4SCuISnItqlvdTFP7vwOt+iLuIjtKW9ChV5alAw=="
   }
 }
