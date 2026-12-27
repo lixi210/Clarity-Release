@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.14",
-  "published_at": "2026-12-26T01:44:31Z",
-  "notes": "减少连续修改文档、调整计划时的缓存中断，优化启动和窗口缩放。修复部分任务过早结束、追问丢失工具、图片误入图表看板、成果卡重复及新聊天未沿用 512K 默认值等问题。",
+  "version": "0.6.15",
+  "published_at": "2026-12-27T00:14:20Z",
+  "notes": "改进长对话的缓存复用和上下文压缩，可逐次查看最近 16 次请求的缓存命中情况。优化 Ultra 档位切换、启动和文件预览，修复个人与团队工作空间重新授权、标题栏点击和文件拖放问题。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.14/Clarity_0.6.14_Setup_x64.exe",
-    "size": 472304731,
-    "sha256": "cf334eff6887991b2120b6415b02ffd983470eb8e39f154d2593980cc0bfb23d"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_Setup_x64.exe",
+    "size": 473800569,
+    "sha256": "aa7ec76bb22184bddd0484e4e3b41b5654d73946948e1346708b9cab242441e9"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "3lwJO2cyiA7v1riGlcK4DmDxRoihvIFCE7WfL5FKUt4Lej+6+83dc1VHVQWyosF/1KGbC6ltRaqYd8gHJ56WDg=="
+    "value": "iKBNW2SjguEggw4KMMuvjA+4t5w9ANP9x9RbduB2xfxqYlI117cGRK65fRsu2ZiQKWvl/4dLB+95LmmvkSiQAg=="
   }
 }
