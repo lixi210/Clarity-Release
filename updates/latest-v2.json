@@ -3,56 +3,38 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.15",
-  "published_at": "2026-12-27T00:14:20Z",
-  "notes": "改进长对话的缓存复用和上下文压缩，可逐次查看最近 16 次请求的缓存命中情况。优化 Ultra 档位切换、启动和文件预览，修复个人与团队工作空间重新授权、标题栏点击和文件拖放问题。",
+  "version": "0.6.16",
+  "published_at": "2026-12-27T17:02:52Z",
+  "notes": "长任务与上下文\n• 改善中途提问后重复回答、提前结束和继续时误建任务的问题。\n• 优先依据可核实的会话用量判断何时压缩，保留对话顺序、文件版本和操作结果。\n• 改善推理档位切换和连续工具调用时的缓存复用，支持查看逐次命中记录。\n\n成果与协作\n• 加强成果归属和读取范围核对，改善文件拖放、预览和独立文档编辑。\n• 子 Agent 可按授权选择可用模型、推理档位和权限范围。\n\n连接与窗口\n• 优化独立 API 直连、账号代理设置和原工作空间重新授权。\n• 改善启动、缩放和常用按钮的点击响应。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_Setup_x64.exe",
-    "size": 473800569,
-    "sha256": "aa7ec76bb22184bddd0484e4e3b41b5654d73946948e1346708b9cab242441e9"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_Setup_x64.exe",
+    "size": 474321975,
+    "sha256": "af191dbe79cc6918028edf542857e28563d9ece3d8a709192f000c28cd6097f5"
   },
-  "release_manifest_sha256": "62378b359670e762103013bfc2d68bda96fe5f8a340c2f5cc3e865e9da62b214",
+  "release_manifest_sha256": "0530bd3526e9fafded43ae8a60725f1ef82eb80e81a6ac1a88274a1c9b8c0304",
   "incrementals": [
-    {
-      "base_version": "0.6.14",
-      "base_manifest_sha256": "2658ab506185c121e2e4f22c065fb05eca35b49e92678408c08d843065a0ef5c",
-      "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_from_0.6.14_2658ab506185c121e2e4f22c065fb05eca35b49e92678408c08d843065a0ef5c_Setup_x64.exe",
-        "size": 14147626,
-        "sha256": "777f8385e05f156c724966f824cc75be916caa1af60328913e03b54c53615ae1"
-      }
-    },
-    {
-      "base_version": "0.6.13",
-      "base_manifest_sha256": "4fc8eb2a0254ebf5d98f9e35f46365a7931c3873f23009c06fe40f97616eb839",
-      "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_from_0.6.13_4fc8eb2a0254ebf5d98f9e35f46365a7931c3873f23009c06fe40f97616eb839_Setup_x64.exe",
-        "size": 15328912,
-        "sha256": "18258183c0cfe21d12c07a49102d006d446d6f98bdc916bdd94052c62f688d14"
-      }
-    },
     {
       "base_version": "0.6.12",
       "base_manifest_sha256": "887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_Setup_x64.exe",
-        "size": 15328764,
-        "sha256": "31c7bbe96053c0eef323af697e1c71269054c209401797b5082f2932c16a0aa3"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_Setup_x64.exe",
+        "size": 15630077,
+        "sha256": "e871e79b41eb4a5855b7cb97eaaa16bb921d6dde611e0212122988670d316a22"
       }
     },
     {
       "base_version": "0.6.11",
       "base_manifest_sha256": "3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
-        "size": 16004015,
-        "sha256": "c8af3d3bf1d9e863804eb7f794da729c9dd1e3d529d4f3f306929f8214552f2f"
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
+        "size": 16309353,
+        "sha256": "e3bfdd73720fca56422550a49344c246a784f4173e3f414954ebb9783be751e5"
       }
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "1vf5sz1mmbTklWWOSEzTU4zACZilkS9RXZ4s7SQfb7HHtHPc4o57ETDxIrVOguCHYh8LCUn7zeb0ZQFs2/hLBQ=="
+    "value": "Z3NdJLRNgC87gOEHF3vaULz0UAwrkFJaZnbdE1LxkYZA5RWuMJ3aATfHJZfEJK9VUZiXpKQ9Mng7Rb2KF73WBw=="
   }
 }

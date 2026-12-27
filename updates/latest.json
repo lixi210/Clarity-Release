@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.15",
-  "published_at": "2026-12-27T00:14:20Z",
-  "notes": "改进长对话的缓存复用和上下文压缩，可逐次查看最近 16 次请求的缓存命中情况。优化 Ultra 档位切换、启动和文件预览，修复个人与团队工作空间重新授权、标题栏点击和文件拖放问题。",
+  "version": "0.6.16",
+  "published_at": "2026-12-27T17:02:52Z",
+  "notes": "长任务与上下文\n• 改善中途提问后重复回答、提前结束和继续时误建任务的问题。\n• 优先依据可核实的会话用量判断何时压缩，保留对话顺序、文件版本和操作结果。\n• 改善推理档位切换和连续工具调用时的缓存复用，支持查看逐次命中记录。\n\n成果与协作\n• 加强成果归属和读取范围核对，改善文件拖放、预览和独立文档编辑。\n• 子 Agent 可按授权选择可用模型、推理档位和权限范围。\n\n连接与窗口\n• 优化独立 API 直连、账号代理设置和原工作空间重新授权。\n• 改善启动、缩放和常用按钮的点击响应。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_Setup_x64.exe",
-    "size": 473800569,
-    "sha256": "aa7ec76bb22184bddd0484e4e3b41b5654d73946948e1346708b9cab242441e9"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_Setup_x64.exe",
+    "size": 474321975,
+    "sha256": "af191dbe79cc6918028edf542857e28563d9ece3d8a709192f000c28cd6097f5"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "iKBNW2SjguEggw4KMMuvjA+4t5w9ANP9x9RbduB2xfxqYlI117cGRK65fRsu2ZiQKWvl/4dLB+95LmmvkSiQAg=="
+    "value": "aksRJ0aBdCpdVjqXGXY9BiA89+wuEwcPJulhbeFwoSgIWZmPosBUb+v+HJdZJ0MiNrftcXEi2ZHEodpu1DBFCQ=="
   }
 }

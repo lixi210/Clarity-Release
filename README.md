@@ -1,14 +1,14 @@
-[![Clarity 0.6.12 · 从一张表，到一场汇报。图表设计和演示文稿编辑。](assets/clarity-0.6.12.png)](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)
+[![Clarity · 从一张表，到一场汇报。图表设计和演示文稿编辑。](assets/clarity-0.6.12.png)](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)
 
 <div align="center">
 
 **Windows 桌面工作台　·　用对话做表格、图表、报告和演示稿，也能开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.15)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.16)
 
 </div>
 
-[**0.6.15 更新**](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.15)　改进长对话的缓存复用与上下文压缩，可逐次查看最近 16 次请求的缓存命中情况。优化 Ultra 档位切换、个人和团队空间重新授权、启动和文件预览。
+[**0.6.16 更新**](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.16)　改善长任务中途提问后重复回答和提前结束的问题。继续任务时核对断点，压缩时保留问答顺序，交付时核对文件版本。子 Agent 可分别选择可用模型、推理档位和权限范围。
 
 ## 一句话，做一份能继续改的月报
 
@@ -45,6 +45,6 @@
 - **桌面版**　支持 Windows 10 / 11 x64。安装后登录 ChatGPT 账号或配置兼容 API。可用模型与额度取决于所选服务。
 - **网络设置**　独立 API 默认直连。使用 ChatGPT 账号时，可在「系统网络与代理」中调整本机代理端口或要求启用 TUN。
 - **在线体验**　使用示例数据和预设对话，可以动手编辑，不调用个人模型。页面图片取自新版界面，任务演示使用本地模拟模型。
-- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/Clarity_0.6.15_Setup_x64.exe)。
+- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_Setup_x64.exe)。
 
-[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.15/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)
+[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)
