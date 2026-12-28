@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.16",
-  "published_at": "2026-12-27T17:02:52Z",
-  "notes": "长任务与上下文\n• 改善中途提问后重复回答、提前结束和继续时误建任务的问题。\n• 优先依据可核实的会话用量判断何时压缩，保留对话顺序、文件版本和操作结果。\n• 改善推理档位切换和连续工具调用时的缓存复用，支持查看逐次命中记录。\n\n成果与协作\n• 加强成果归属和读取范围核对，改善文件拖放、预览和独立文档编辑。\n• 子 Agent 可按授权选择可用模型、推理档位和权限范围。\n\n连接与窗口\n• 优化独立 API 直连、账号代理设置和原工作空间重新授权。\n• 改善启动、缩放和常用按钮的点击响应。",
+  "version": "0.6.17",
+  "published_at": "2026-12-28T16:12:04Z",
+  "notes": "PPT 可以插入和拖动音视频，报告随窗口宽度缩放，数据表在窄栏中保留可读列宽。切换工作区时保留聊天与编辑位置。普通悬浮提示跟随主题和界面缩放，图表提示继续跟随指针。\n推理滑杆根据服务商为当前模型提供的档位显示。改进中断续接和上下文压缩后的回执定位，修正缓存记录跨段归属。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.16/Clarity_0.6.16_Setup_x64.exe",
-    "size": 474321975,
-    "sha256": "af191dbe79cc6918028edf542857e28563d9ece3d8a709192f000c28cd6097f5"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.17/Clarity_0.6.17_Setup_x64.exe",
+    "size": 474678759,
+    "sha256": "f0905fd50232da28ca99ec3d52f8874d222d8cfc60abba1673905a33fe3fdd5f"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "aksRJ0aBdCpdVjqXGXY9BiA89+wuEwcPJulhbeFwoSgIWZmPosBUb+v+HJdZJ0MiNrftcXEi2ZHEodpu1DBFCQ=="
+    "value": "WyPKzTT8jFTabbu+XhtURkFpkLGa10C25T5yEZ8lvKzIDDfOu9YpgMPYxEZOBjtAbDzj4A7qu+wvfb6LsPUWAQ=="
   }
 }
