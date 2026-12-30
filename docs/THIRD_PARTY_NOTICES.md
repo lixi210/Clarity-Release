@@ -2,6 +2,8 @@
 
 澄析的业务代码与界面独立实现，使用通用开源依赖。分发时须保留随依赖提供的 LICENSE、NOTICE、版权与归属文件。此文件不代替各依赖的完整许可证，也不改变其条款。
 
+上下文估算使用 OpenAI 的 [tiktoken](https://github.com/openai/tiktoken) 和 [cl100k_base 词表](https://openaipublic.blob.core.windows.net/encodings/cl100k_base.tiktoken)。随包词表按原始编号保存为 Base64 数组，分词规则来自 tiktoken 0.14.0。原始词表 SHA-256 为 `223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7`。
+
 前端包含 React、TypeScript、Vite、Vega、Vega-Lite、ECharts、ECharts GL、flint-chart、TipTap、Lucide、DOMPurify 等。后端包含 Flask、Pandas、DuckDB、NumPy、PyArrow、OpenPyXL、python-docx、ReportLab、pypdfium2、vl-convert-python 及数据库连接库。当前任务环境使用随包提供的 Windows Python、Node、Git 和按需启动的 Chromium，不携带或启动 QEMU、Docker 客体或 WSL 引导。组件由清单固定版本与 SHA-256。Windows 宿主使用 Microsoft WebView2 SDK；WebView2 Runtime 及其引导程序遵循微软随附条款。
 
 锁定的直接及间接依赖见 package-lock.json、requirements.txt 和成品中各包元数据。成品 licenses/index.json 列出包内许可证文件的位置。模型权重、外部推理引擎与云服务不随本程序提供，使用者需遵守自行选用产品的许可和服务条款。
@@ -164,7 +166,7 @@ SOFTWARE.
 
 Clarity uses [PyAV 19.1.0](https://github.com/PyAV-Org/PyAV/tree/v19.1.0) for local media decoding. The Windows installer links this module to the separate, replaceable FFmpeg n9.1-34-g0cad0744d7 shared libraries from [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-14-12-45). The dependency names in the staged PyAV extension were adjusted with delvewheel 1.13.4. The wheel's original codec DLL set is not distributed with the installer.
 
-FFmpeg is copyright the FFmpeg developers and is supplied under LGPL v3 or later. See licenses/ffmpeg for library configuration and license texts. Compatible DLLs may be substituted in runtime/python/Lib/site-packages/av.libs. Modification of these libraries and reverse engineering for debugging such changes are permitted. No warranty is provided. The [corresponding sources and build files](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.17/Clarity-media-sources.zip) accompany this release. See [FFmpeg licensing](https://ffmpeg.org/legal.html). The following license applies to PyAV.
+FFmpeg is copyright the FFmpeg developers and is supplied under LGPL v3 or later. See licenses/ffmpeg for library configuration and license texts. Compatible DLLs may be substituted in runtime/python/Lib/site-packages/av.libs. Modification of these libraries and reverse engineering for debugging such changes are permitted. No warranty is provided. The [corresponding sources and build files](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity-media-sources.zip) accompany this release. See [FFmpeg licensing](https://ffmpeg.org/legal.html). The following license applies to PyAV.
 
 ```
 Copyright retained by original committers. All rights reserved.

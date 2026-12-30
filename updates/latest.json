@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.17",
-  "published_at": "2026-12-28T16:12:04Z",
-  "notes": "PPT 可以插入和拖动音视频，报告随窗口宽度缩放，数据表在窄栏中保留可读列宽。切换工作区时保留聊天与编辑位置。普通悬浮提示跟随主题和界面缩放，图表提示继续跟随指针。\n推理滑杆根据服务商为当前模型提供的档位显示。改进中断续接和上下文压缩后的回执定位，修正缓存记录跨段归属。",
+  "version": "0.6.18",
+  "published_at": "2026-12-30T10:29:45Z",
+  "notes": "内置离线分词词表，修复冷启动时可能提前或重复压缩的问题。修复切换推理档位时改写旧任务指令、长任务恢复时遗漏压缩断点的问题，减少重复发送历史和文件内容。账号和 API 共用上下文、工具权限和续接规则。修复部分 API 只显示默认档、持续模式检测与请求不一致的问题。用量回执缺失时不再按零命中处理。 加快增量更新校验。安装时可在「浏览」里新建文件夹。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.17/Clarity_0.6.17_Setup_x64.exe",
-    "size": 474678759,
-    "sha256": "f0905fd50232da28ca99ec3d52f8874d222d8cfc60abba1673905a33fe3fdd5f"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_Setup_x64.exe",
+    "size": 475082065,
+    "sha256": "2c9db081b493b9cced05c51e0fc2782fef42753a90ee7a3d99b86c37db20a61a"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "WyPKzTT8jFTabbu+XhtURkFpkLGa10C25T5yEZ8lvKzIDDfOu9YpgMPYxEZOBjtAbDzj4A7qu+wvfb6LsPUWAQ=="
+    "value": "r9cnrPjDXmwkkDD8gZR5B/MDuUPJEi+1JYbiIob2JAXRSn3FLIRHZ/MoozfSHTmffqUHGFxji8Bt5r3IaD6JBw=="
   }
 }
