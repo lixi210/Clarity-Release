@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.19",
-  "published_at": "2027-01-01T05:24:49Z",
-  "notes": "支持在聊天里生成图片，也可通过 Images 接口编辑原图。修复成果预览只显示一条窄缝、连续追问或断流后重复回复、压缩后再次传入已答问题的情况。修复工具已经返回时插话可能多发一次模型请求的问题。提前显示已返回的公开文字，减少长回复被截断后的重试。稳定主任务与子任务的公共指令和工具顺序，保留各自的权限和历史。修复卸载列表版本滞后时部分增量更新失败的问题。",
+  "version": "0.6.20",
+  "published_at": "2027-01-01T09:48:59Z",
+  "notes": "切换账号或 API 后，可以用同名模型从原任务断点继续，修复界面和实际请求使用的连接、推理档位不一致的问题。修复流式回答重复显示、部分指令重复发送、已回答的追问在上下文压缩后再次出现的问题。支持在聊天中生成图片，通过 Images 接口编辑原图。修复成果预览不完整和部分增量更新失败的问题。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_Setup_x64.exe",
-    "size": 475093232,
-    "sha256": "40198b2fe01c42ea4166ffe45993575b626f73f6b317073ce5ade060c96f484f"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.20/Clarity_0.6.20_Setup_x64.exe",
+    "size": 475057493,
+    "sha256": "db4fb2e827d7b8835134a0f35f1651b01278e673d9ebaa018bf743d30657a423"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "ZtPA/EVQaXPcxH35Gg2guHrzeWSCfdYJwp6IGWBmWctsMLqO7y/oFYIDXjR7UtXw9yumImZs37ZO3UqujyCvBg=="
+    "value": "roVUP4jfjgqu1uozaWSyuhoeQfU3lipYezNMGR30hsrZvkoK+4un84IN+BjSD6aKT9LuxnODNVlLofJvn9czBg=="
   }
 }
