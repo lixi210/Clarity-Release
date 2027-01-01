@@ -4,11 +4,11 @@
 
 **Windows 桌面工作台　·　用对话做表格、图表、报告和演示稿，也能开发小应用。**
 
-[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.18)
+[**下载 Windows x64**](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_Setup_x64.exe)　　[**在线体验**](https://lixi210.github.io/Clarity-Release/)　　[新版导览](https://lixi210.github.io/Clarity-Release/updates/0.6.12/)　　[更新记录](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.19)
 
 </div>
 
-[**0.6.18 更新**](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.18)　切换推理档位时保留已完成的对话和工具结果，恢复长任务时沿用已核实的压缩断点。账号和 API 共用上下文与续接规则，修复部分 API 模型只显示默认档的问题。离线时也能准确加载分词词表，避免因估算偏高而重复压缩。增量更新加快文件校验，安装时可直接新建文件夹。
+[**0.6.19 更新**](https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.19)　用支持出图的模型直接生成图片，或附上原图进行编辑。修复长任务里追问和断流后重复回复、成果卡片预览不完整的问题。优化首段文字显示和上下文复用，减少长回复被截断后的重试。
 
 ## 一句话，做一份能继续改的月报
 
@@ -45,6 +45,6 @@
 - **桌面版**　支持 Windows 10 / 11 x64。安装后登录 ChatGPT 账号或配置兼容 API。可用模型与额度取决于所选服务。
 - **网络设置**　独立 API 默认直连。使用 ChatGPT 账号时，可在「系统网络与代理」中调整本机代理端口或要求启用 TUN。
 - **在线体验**　使用示例数据和预设对话，可以动手编辑，不调用个人模型。页面图片取自新版界面，任务演示使用本地模拟模型。
-- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_Setup_x64.exe)。
+- **已有用户**　在设置中检查更新。手动安装请下载[完整安装包](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_Setup_x64.exe)。
 
-[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)
+[反馈问题](https://github.com/lixi210/Clarity-Release/issues)　·　[文件校验](https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/SHA256SUMS.txt)　·　[第三方许可](docs/THIRD_PARTY_NOTICES.md)

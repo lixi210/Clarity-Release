@@ -3,56 +3,65 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.18",
-  "published_at": "2026-12-30T10:29:45Z",
-  "notes": "内置离线分词词表，修复冷启动时可能提前或重复压缩的问题。修复切换推理档位时改写旧任务指令、长任务恢复时遗漏压缩断点的问题，减少重复发送历史和文件内容。账号和 API 共用上下文、工具权限和续接规则。修复部分 API 只显示默认档、持续模式检测与请求不一致的问题。用量回执缺失时不再按零命中处理。 加快增量更新校验。安装时可在「浏览」里新建文件夹。",
+  "version": "0.6.19",
+  "published_at": "2027-01-01T05:24:49Z",
+  "notes": "支持在聊天里生成图片，也可通过 Images 接口编辑原图。修复成果预览只显示一条窄缝、连续追问或断流后重复回复、压缩后再次传入已答问题的情况。修复工具已经返回时插话可能多发一次模型请求的问题。提前显示已返回的公开文字，减少长回复被截断后的重试。稳定主任务与子任务的公共指令和工具顺序，保留各自的权限和历史。修复卸载列表版本滞后时部分增量更新失败的问题。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_Setup_x64.exe",
-    "size": 475082065,
-    "sha256": "2c9db081b493b9cced05c51e0fc2782fef42753a90ee7a3d99b86c37db20a61a"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_Setup_x64.exe",
+    "size": 475093232,
+    "sha256": "40198b2fe01c42ea4166ffe45993575b626f73f6b317073ce5ade060c96f484f"
   },
-  "release_manifest_sha256": "7205b776b631fa8c9cc17d433b0b3ae69656f4d352456e1f5006432e37e60829",
+  "release_manifest_sha256": "29359085e727f3f6502f79ab87477407d5e4b69629131e6ff7858ce3aa19485c",
   "incrementals": [
+    {
+      "base_version": "0.6.18",
+      "base_manifest_sha256": "7205b776b631fa8c9cc17d433b0b3ae69656f4d352456e1f5006432e37e60829",
+      "package": {
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_from_0.6.18_7205b776b631fa8c9cc17d433b0b3ae69656f4d352456e1f5006432e37e60829_Setup_x64.exe",
+        "size": 14392470,
+        "sha256": "5a73065db93b7dbfa4fb9a7922b71da06257cef826b696a5690df686d49081a2"
+      }
+    },
     {
       "base_version": "0.6.17",
       "base_manifest_sha256": "5b90357f41408fa28dc16177c8abed1a46560ff5253e7c0b4a5065ff59c8979c",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_from_0.6.17_5b90357f41408fa28dc16177c8abed1a46560ff5253e7c0b4a5065ff59c8979c_r2_Setup_x64.exe",
-        "sha256": "e48681d46591a361da207e8d819d38505b413f260a76e503dbdd51d7681775f8",
-        "size": 14685638
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_from_0.6.17_5b90357f41408fa28dc16177c8abed1a46560ff5253e7c0b4a5065ff59c8979c_Setup_x64.exe",
+        "size": 14810436,
+        "sha256": "23424f640d01b10f200585e55ec8d13706386815e9aa7d7c5483936178d344ed"
       }
     },
     {
       "base_version": "0.6.16",
       "base_manifest_sha256": "0530bd3526e9fafded43ae8a60725f1ef82eb80e81a6ac1a88274a1c9b8c0304",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_from_0.6.16_0530bd3526e9fafded43ae8a60725f1ef82eb80e81a6ac1a88274a1c9b8c0304_r2_Setup_x64.exe",
-        "sha256": "1a0e1cfb73027d6e66e80f944417a885ce0497d8dd7171379b5386364830e61e",
-        "size": 16939336
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_from_0.6.16_0530bd3526e9fafded43ae8a60725f1ef82eb80e81a6ac1a88274a1c9b8c0304_Setup_x64.exe",
+        "size": 17022717,
+        "sha256": "d3db68ec2d7c0dab9bdc142efbb2588ab8b490ef92456738cfba0823718042ee"
       }
     },
     {
       "base_version": "0.6.12",
       "base_manifest_sha256": "887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_r2_Setup_x64.exe",
-        "sha256": "9c60224f6d08698961ce1b90dd4ab6b88b61f462abe16bf17bdc1c3e17cb1f58",
-        "size": 18027731
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_from_0.6.12_887e4b28fea3c77e268b0aeffe2de87fbae220be63eb3c0d89bff6fb65e7b6c8_Setup_x64.exe",
+        "size": 18111987,
+        "sha256": "dd3fd206c73948f05c9eec67c735993fccc25f6fcfd6134dcec762ccc57651f5"
       }
     },
     {
       "base_version": "0.6.11",
       "base_manifest_sha256": "3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022",
       "package": {
-        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.18/Clarity_0.6.18_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_r2_Setup_x64.exe",
-        "sha256": "e185d218726dbf76a3e836cc2d491dafe7da7730bdc6649b3b8e3964dc0774d3",
-        "size": 18027928
+        "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.19/Clarity_0.6.19_from_0.6.11_3bbba4dd2c88824b595ef559efded69c148be831936ed925c83dfaea02408022_Setup_x64.exe",
+        "size": 18111759,
+        "sha256": "ca5a2d5116919bc1075941796bbc8fcfe494c0b13a632086c05a55aaab288240"
       }
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "UNlrw0E+yNXK/Mtz3HjFgH843urGqVvDbMTfmO/gIDnrCG3fhdEJ1RVDdSmlhzdLWemBoSqROX+Bhxz44uPDDg=="
+    "value": "GKw7INHBtIQSrcz6woFIjLXUuwSIlZw72dkYMZSEpc73CU4YOy7gRkRIEz8tPo4wlcTa0rl9qb4Q9j0sTDm5DQ=="
   }
 }
