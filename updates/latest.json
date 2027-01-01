@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.20",
-  "published_at": "2027-01-01T09:48:59Z",
-  "notes": "切换账号或 API 后，可以用同名模型从原任务断点继续，修复界面和实际请求使用的连接、推理档位不一致的问题。修复流式回答重复显示、部分指令重复发送、已回答的追问在上下文压缩后再次出现的问题。支持在聊天中生成图片，通过 Images 接口编辑原图。修复成果预览不完整和部分增量更新失败的问题。",
+  "version": "0.6.21",
+  "published_at": "2027-01-01T15:44:23Z",
+  "notes": "首段回复到达后更早显示，减少账号连接重复启动的等待。修复进展重复显示、切换连接后仍用旧模型设置、停止任务时漏记已收到的用量等问题。统一主任务和子任务的文件分页限制，减少工具重试。支持在聊天中生成和编辑图片，修复成果预览显示不全与部分增量更新失败。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.20/Clarity_0.6.20_Setup_x64.exe",
-    "size": 475057493,
-    "sha256": "db4fb2e827d7b8835134a0f35f1651b01278e673d9ebaa018bf743d30657a423"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.21/Clarity_0.6.21_Setup_x64.exe",
+    "size": 475070551,
+    "sha256": "ec3f88b6653ae14fa67e83f9905fb3f03be2f676977d0e35d6ef31d5b41e32e6"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "roVUP4jfjgqu1uozaWSyuhoeQfU3lipYezNMGR30hsrZvkoK+4un84IN+BjSD6aKT9LuxnODNVlLofJvn9czBg=="
+    "value": "2gl7nN/jVpJtYbK2xnvPwchnzuDMnPiAG2h1NgSUWEV4M7elkNxfbxTaJ+IVj7okDOvcvghjeYokfIXdKnZ8BQ=="
   }
 }
