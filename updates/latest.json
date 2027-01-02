@@ -3,17 +3,17 @@
   "product": "Clarity",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "0.6.21",
-  "published_at": "2027-01-01T15:44:23Z",
-  "notes": "首段回复到达后更早显示，减少账号连接重复启动的等待。修复进展重复显示、切换连接后仍用旧模型设置、停止任务时漏记已收到的用量等问题。统一主任务和子任务的文件分页限制，减少工具重试。支持在聊天中生成和编辑图片，修复成果预览显示不全与部分增量更新失败。",
+  "version": "0.6.22",
+  "published_at": "2027-01-02T10:53:29Z",
+  "notes": "修改文件时减少重复传入的内容，修复用量迟到被记到下一次请求、空记录覆盖缓存命中数的问题。账号和 API 统一工具参数检查、推理档位和成果复核。修复部分长任务意外中断、临时文件定位错误和进展重复显示。切换连接后可继续原任务。",
   "package": {
-    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.21/Clarity_0.6.21_Setup_x64.exe",
-    "size": 475070551,
-    "sha256": "ec3f88b6653ae14fa67e83f9905fb3f03be2f676977d0e35d6ef31d5b41e32e6"
+    "url": "https://github.com/lixi210/Clarity-Release/releases/download/v0.6.22/Clarity_0.6.22_Setup_x64.exe",
+    "size": 475102836,
+    "sha256": "b055c41716703d9ee713dc0eb99f939015f44e709065df867f9af616b1d6101e"
   },
   "signature": {
     "algorithm": "ed25519",
     "key_id": "clarity-release-2026-12",
-    "value": "2gl7nN/jVpJtYbK2xnvPwchnzuDMnPiAG2h1NgSUWEV4M7elkNxfbxTaJ+IVj7okDOvcvghjeYokfIXdKnZ8BQ=="
+    "value": "ke+ldP2nYg2hkzMRsOCSjuap+IlBOwZVzMW0LSxONYOxi2YnhnI5eYivqChalSSiR9RdVXg58FKqqCYOfILiAA=="
   }
 }

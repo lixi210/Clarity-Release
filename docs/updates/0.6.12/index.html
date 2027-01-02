@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="在 Clarity 里用对话整理工作表、绘制图表、编辑报告和 PPT。跟随智能体的操作，或随时接手。">
-<title>Clarity 0.6.21 · 从一张表到一场汇报</title>
+<title>Clarity 0.6.22 · 从一张表到一场汇报</title>
 <link rel="icon" href="../../mark.svg">
 <style>
 :root{--ink:#102e32;--deep:#09282c;--muted:#4a6666;--mint:#91ebce;--accent:#086e5f;--rule:#ccdbd6;--paper:#f6f8f3}
@@ -34,12 +34,12 @@
 <circle cx="597" cy="613" r="5" fill="#92ddcf"/><circle cx="130" cy="729" r="5" fill="#ecb86b"/>
 </svg>
 <div class="wrap"><nav><a class="brand" href="https://github.com/lixi210/Clarity-Release"><img src="../../mark.svg" alt="">Clarity</a>
-<div class="links"><a href="#tour">工作区</a><a href="#updates">更新内容</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.21">GitHub ↗</a></div></nav>
+<div class="links"><a href="#tour">工作区</a><a href="#updates">更新内容</a><a href="https://github.com/lixi210/Clarity-Release/releases/tag/v0.6.22">GitHub ↗</a></div></nav>
 <div class="hero"><div class="headline">
-<div class="eyebrow">CLARITY　0.6.21　/　WINDOWS</div>
+<div class="eyebrow">CLARITY　0.6.22　/　WINDOWS</div>
 <h1>从一张表，<br><span>到一场汇报。</span></h1>
 <p>把销售流水交给 AI，看它核对数据、画趋势图、写简报。打开做好的演示稿，还能逐页接着改。</p>
-<div class="actions"><a class="button" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.21/Clarity_0.6.21_Setup_x64.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Windows 版</a><a class="line" href="../../?demo=slides">在线体验 ↗</a></div></div>
+<div class="actions"><a class="button" href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.22/Clarity_0.6.22_Setup_x64.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Windows 版</a><a class="line" href="../../?demo=slides">在线体验 ↗</a></div></div>
 <a class="product" href="../../?demo=slides" aria-label="体验演示稿编辑"><img class="behind" src="media/design.png" alt="图表设计面板"><img class="front" src="media/slides.png" alt="四区销售复盘，PPT 画布下方可切换幻灯片"></a></div></div></header>
 <main>
 <section class="wrap feature" id="tour"><div class="tag">01　/　可视化跟随</div>
@@ -56,15 +56,14 @@
 <div class="wrap pair">
 <article><a href="media/team.png"><img loading="lazy" src="media/team.png" alt="查看子 Agent 的任务说明、操作和回答"></a><div class="copy"><h3>打开一个子 Agent，看它查了什么</h3><p>让不同的子 Agent 分头核对流水、趋势与订单。点击名字就能看到主任务交给它的要求、它用过的工具和结论，也能单独补充要求。</p></div></article>
 <article><a href="../../?demo=agent"><img loading="lazy" src="media/agent.png" alt="对话中直接操作离线待办应用"></a><div class="copy"><h3>做一个可以当场试用的小应用</h3><p>拿这个离线待办清单试试。添加一项任务，勾选完成，再看计数变化。网页预览和完整项目包都在原对话中。</p><a href="../../?demo=agent">试用待办示例 ↗</a></div></article></div>
-<section class="updates" id="updates"><div class="wrap news"><div><div class="tag">02　/　版本更新</div><h2>Clarity 0.6.21</h2></div><div>
-<section><h3>更早看到第一段回复</h3><p>账号和 API 都会尽早显示已收到的公开文字。账号就绪后，短时间内复用连接，减少发送前等待。修复同一条进展重复出现的问题。</p></section>
-<section><h3>停下任务也能核对用量</h3><p>停止持续任务时，保留已收到的用量。确认未发出的请求不再占用缓存图表。读取文件、列出目录和搜索内容时，主任务和子任务使用相同的分页限制。</p></section>
-<section><h3>切换连接，继续原任务</h3><p>从 API 切到账号后，可以直接使用同名模型继续，保留已经完成的步骤和工具结果。修复恢复任务时推理档位与界面选择不一致的问题。</p></section>
-<section><h3>在聊天里生成和编辑图片</h3><p>选择支持出图的模型，从输入框旁的「＋」选择「生成图片」。使用 Images 接口时可附上原图进行编辑。修复预览偶尔只显示一条窄缝的问题。</p></section>
-<section><h3>中途追问，继续手上的工作</h3><p>修复流式草稿和最终回答同时出现、断线恢复后重复显示的问题。工具参数较长时，已经返回的公开文字可以先显示出来。</p></section>
-<section><h3>长任务减少重复输入</h3><p>修复部分指令重复发送、上下文压缩后再次传入已答问题的情况。主任务和子任务各自保留权限、历史与断点。根据模型能力和剩余窗口分配输出空间，减少长回复被截断后的重试。</p></section>
+<section class="updates" id="updates"><div class="wrap news"><div><div class="tag">02　/　版本更新</div><h2>Clarity 0.6.22</h2></div><div>
+<section><h3>文件改一处，减少整份重复输入</h3><p>修改内容能够准确还原时，省去重复的文件对比。本地仍可查看完整改动和撤销记录。修复少量修改引发整份文件换行或编码变化的问题。</p></section>
+<section><h3>缓存回执记回原请求</h3><p>工具运行时也可以更新已收到的用量。迟到的更正归回原请求，停止时保留已有记录，缺少回执与实际零命中分开显示。</p></section>
+<section><h3>长任务出错后保留进度</h3><p>账号和 API 共用工具参数检查。可定位的参数错误交给模型修正，已成功的操作保留结果。主任务和子任务都能提前知道文件分页范围。</p></section>
+<section><h3>推理选择与成果复核</h3><p>设置、聊天和子任务按当前服务能力使用推理档位。修复部分连接下 Ultra 档位映射错误，多项检查时保留每项的真实结果。</p></section>
+<section><h3>切换连接，继续原任务</h3><p>尽早显示收到的公开回复，减少重复进展和连接启动等待。从 API 切换到账号后，可直接使用同名模型继续，保留原任务的工作目录和权限。</p></section>
 <section><h3>在自己的电脑上使用</h3><p>支持 Windows 10 / 11 x64。已有用户可在设置中检查更新。桌面版支持 ChatGPT 账号或兼容 API，功能与用量以所选服务为准。网页体验使用合成数据和预设对话。</p></section>
-<div class="end"><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.21/Clarity_0.6.21_Setup_x64.exe">下载完整安装包 ↓</a><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.21/SHA256SUMS.txt">核对文件校验值 ↗</a></div>
+<div class="end"><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.22/Clarity_0.6.22_Setup_x64.exe">下载完整安装包 ↓</a><a href="https://github.com/lixi210/Clarity-Release/releases/download/v0.6.22/SHA256SUMS.txt">核对文件校验值 ↗</a></div>
 </div></div></section>
 </main>
 <footer><div class="wrap"><a class="brand" href="../../"><img src="../../mark.svg" alt="">Clarity</a><a href="https://github.com/lixi210/Clarity-Release/issues">反馈问题 ↗</a><a href="../../THIRD_PARTY_NOTICES.md">第三方许可</a></div></footer>
